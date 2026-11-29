@@ -331,3 +331,112 @@ Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\F
 [2026-11-27 22:05:15] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
 Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
 [2026-11-27 22:05:15] Iniciando: Git Add All...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'STATUS.md', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'franquias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'lojas-proprias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'novo projeto/franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'novo projeto/franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDERR] warning: in the working copy of 'logs/execucao_agendada.log', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15] [CONCLUIDO] Git Add All
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15] Iniciando: Git Commit...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDOUT] [main 736805f] data(auto): varredura diaria pwr ate 2026-11-26 [execucao 22h]
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDOUT]  20 files changed, 33533 insertions(+), 33078 deletions(-)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-11-26).xlsx
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-11-26).xlsx
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15]   [STDOUT]  create mode 100644 logs/execucao_agendada.log
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15] [CONCLUIDO] Git Commit
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:15] Iniciando: Git Push Origin Main...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19]   [STDERR] To https://github.com/murilosporto-cpu/adt-extr-exceptions.git
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19]   [STDERR]    055217d..736805f  main -> main
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19] [CONCLUIDO] Git Push Origin Main
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19] [SUCESSO] Atualizacoes publicadas no GitHub e deploy disparado no Cloudflare Pages!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19]   ROTINA FINALIZADA COM SUCESSO ATE 2026-11-26 (102 DIAS)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-27 22:05:19] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[FIM_WRAPPER] Codigo de saida: 0 - 27/11/2026 22:05:19,38 
+============================================================ 
+[INICIO_WRAPPER] 28/11/2026 22:00:01,76 
+[2026-11-28 22:00:01] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01]   INICIANDO ROTINA DIARIA AUTOMATICA DE VARREDURA PWR E ATUALIZACAO
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01] --- ETAPA 1: Sincronizando com o Git remoto (git pull) ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01] Iniciando: Git Pull Rebase...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01]   [STDERR] error: cannot pull with rebase: You have unstaged changes.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01]   [STDERR] error: Please commit or stash them.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:01] [CONCLUIDO] Git Pull Rebase
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:02] Ontem: 2026-11-27
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:02] Datas selecionadas para varredura/backfill (10 datas): ['2026-11-27', '2026-11-26', '2026-11-25', '2026-11-24', '2026-11-23', '2026-11-22', '2026-11-21', '2026-11-20', '2026-11-19', '2026-11-18']
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:02] --- ETAPA 2: Executando varredura retroativa e extracao PWR ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:00:02] Iniciando: Varredura PWR para 10 datas...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:03] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:03] Nenhum arquivo .new.xlsx pendente de reconciliacao.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:03] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:03] Datas alvo: 10 datas (2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20, 2026-11-19, 2026-11-18)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:03] 1. Acessando portal PWR e autenticando...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:11] Login realizado com sucesso!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:11] Selecionando escopo 'All Stores (Stores)'...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:19] Confirmado escopo ativo: All Stores (Stores)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:19] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] --- VERIFICANDO KEYS SUMMARY ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:19] Navegando para Keys Summary...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-28 22:05:08]   [STDOUT] [22:00:27] [1/10] Verificando Keys Summary para 2026-11-27...
