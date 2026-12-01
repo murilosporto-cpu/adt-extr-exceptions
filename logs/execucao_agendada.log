@@ -885,3 +885,589 @@ Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\F
 [2026-11-29 22:05:41]   [STDOUT] [22:00:03] Nenhum arquivo .new.xlsx pendente de reconciliacao.
 Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
 [2026-11-29 22:05:41]   [STDOUT] [22:00:03] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:03] Datas alvo: 10 datas (2026-11-28, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20, 2026-11-19)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:03] 1. Acessando portal PWR e autenticando...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:11] Login realizado com sucesso!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:11] Selecionando escopo 'All Stores (Stores)'...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:19] Confirmado escopo ativo: All Stores (Stores)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:19] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] --- VERIFICANDO KEYS SUMMARY ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:19] Navegando para Keys Summary...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:28] [1/10] Verificando Keys Summary para 2026-11-28...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:38]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-28).new.xlsx (68,928 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:39] [2/10] Verificando Keys Summary para 2026-11-27...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:51]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-27).new.xlsx (72,953 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:00:52] [3/10] Verificando Keys Summary para 2026-11-26...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:03]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-26).new.xlsx (71,787 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:04] [4/10] Verificando Keys Summary para 2026-11-25...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:14]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-25).new.xlsx (71,673 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:15] [5/10] Verificando Keys Summary para 2026-11-24...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:26]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-24).new.xlsx (71,656 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:27] [6/10] Verificando Keys Summary para 2026-11-23...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:37]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-23).new.xlsx (70,328 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:38] [7/10] Verificando Keys Summary para 2026-11-22...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:50]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-22).new.xlsx (73,352 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:01:51] [8/10] Verificando Keys Summary para 2026-11-21...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:02]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-21).new.xlsx (73,722 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:03] [9/10] Verificando Keys Summary para 2026-11-20...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:14]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-20).new.xlsx (73,712 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:15] [10/10] Verificando Keys Summary para 2026-11-19...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:28]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-19).new.xlsx (73,712 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:29] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] --- VERIFICANDO KEYS SERVICE EXCEPTIONS ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:29] Navegando para Service Exceptions...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:41] [1/10] Verificando Service Exceptions para 2026-11-28...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:54]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-28).new.xlsx (62,701 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:02:55] [2/10] Verificando Service Exceptions para 2026-11-27...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:04]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-27).new.xlsx (62,701 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:05] [3/10] Verificando Service Exceptions para 2026-11-26...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:14]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-26).new.xlsx (62,562 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:15] [4/10] Verificando Service Exceptions para 2026-11-25...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:25]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-25).new.xlsx (61,981 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:26] [5/10] Verificando Service Exceptions para 2026-11-24...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:35]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-24).new.xlsx (61,717 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:36] [6/10] Verificando Service Exceptions para 2026-11-23...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:50]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-23).new.xlsx (60,331 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:03:51] [7/10] Verificando Service Exceptions para 2026-11-22...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:01]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-22).new.xlsx (63,877 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:02] [8/10] Verificando Service Exceptions para 2026-11-21...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:12]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-21).new.xlsx (64,697 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:13] [9/10] Verificando Service Exceptions para 2026-11-20...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:22]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-20).new.xlsx (64,449 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:23] [10/10] Verificando Service Exceptions para 2026-11-19...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:31]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-19).new.xlsx (63,626 bytes)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:33] Navegador finalizado com sucesso.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:33] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:33] Encontradas 10 datas com arquivos temporarios: 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:34] [2026-11-19] RECUPERADAS 2 LOJAS que subiram vendas:
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:34]    -> Loja 19927: 27 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:34]    -> Loja 215
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 173: 98 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:34]   -> Arquivos de 2026-11-19 atualizados na base!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:34] [2026-11-20] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:35] [2026-11-21] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:35] [2026-11-22] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:36] [2026-11-23] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:37] [2026-11-24] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:37] [2026-11-25] Nenhuma alteracao (mesmos dados). Descartando temporario.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38] [2026-11-26] RECUPERADAS 1 LOJAS que subiram vendas:
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19976: 36 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]   -> Arquivos de 2026-11-26 atualizados na base!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38] [2026-11-27] RECUPERADAS 34 LOJAS que subiram vendas:
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19540: 246 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19545: 86 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19553: 152 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19560: 180 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19580: 120 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19601: 117 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19609: 124 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19615: 94 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19648: 118 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19649: 131 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19657: 85 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19674: 142 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19741: 80 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19742: 60 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19755: 32 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19759: 19 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19842: 155 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19866: 70 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19872: 73 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19879: 82 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19910: 53 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19927: 32 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19930: 116 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19931: 69 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19936: 53 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19940: 95 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19943: 49 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19947: 203 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19951: 107 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19954: 26 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19959: 47 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19973: 42 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 19976: 62 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]    -> Loja 215
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 166: 116 pedidos recuperados!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:38]   -> Arquivos de 2026-11-27 atualizados na base!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:39] [2026-11-28] NOVO DIA adicionado a base com sucesso (18,181 pedidos)!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:39] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] === RESUMO GERAL DA VARREDURA ===
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:39] Total de lojas que subiram vendas tardiamente: 38
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:39] Total de pedidos adicionais recuperados: 3397
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:04:39] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] Reconstruindo data.json e data.js com os novos dados...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 1. Carregando mapeamentos de lojas...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]    -> Carregados 104 dias com sucesso.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]    -> Pendencias: 77 Franquias | 4 Lojas Proprias
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]   - Franquias:      franquias/index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT]   - Portal Geral:   index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41]   [STDOUT] [22:05:41] Paineis Franquias e Lojas Proprias atualizados com sucesso!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41] [CONCLUIDO] Varredura PWR para 10 datas
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41] --- ETAPA 3: Reconstruindo paineis e consolidando metricas ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:05:41] Iniciando: Atualizacao dos Paineis PWR...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] 1. Carregando mapeamentos de lojas...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]    -> Carregados 104 dias com sucesso.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]    -> Pendencias: 77 Franquias | 4 Lojas Proprias
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] 
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]   - Franquias:      franquias/index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT]   - Portal Geral:   index.html
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDOUT] ===========================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] [CONCLUIDO] Atualizacao dos Paineis PWR
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] --- ETAPA 4: Sincronizando espelho do projeto ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] Sincronizando arquivos de dados com a pasta novo projeto/...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] [CONCLUIDO] Sincronizacao com novo projeto/ realizada com sucesso.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] --- ETAPA 5: Atualizando STATUS.md de continuidade ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] [CONCLUIDO] STATUS.md atualizado com sucesso.
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] Iniciando: Git Add All...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'STATUS.md', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'franquias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'logs/execucao_agendada.log', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'lojas-proprias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'novo projeto/franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'novo projeto/franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] [CONCLUIDO] Git Add All
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:40] Iniciando: Git Commit...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41]   [STDOUT] [main 054274a] data(auto): varredura diaria pwr ate 2026-11-28 [execucao 22h]
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41]   [STDOUT]  24 files changed, 33168 insertions(+), 32835 deletions(-)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-11-28).xlsx
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-11-28).xlsx
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41] [CONCLUIDO] Git Commit
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:41] Iniciando: Git Push Origin Main...
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46]   [STDERR] To https://github.com/murilosporto-cpu/adt-extr-exceptions.git
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46]   [STDERR]    1912974..054274a  main -> main
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46] [CONCLUIDO] Git Push Origin Main
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46] [SUCESSO] Atualizacoes publicadas no GitHub e deploy disparado no Cloudflare Pages!
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46]   ROTINA FINALIZADA COM SUCESSO ATE 2026-11-28 (104 DIAS)
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[2026-11-29 22:06:46] ====================================================================
+Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\FRANQUIAS\\master mind\\cafe-com-pwr\\logs\\execucao_agendada.log'
+[FIM_WRAPPER] Codigo de saida: 0 - 29/11/2026 22:06:46,82 
+[2026-12-01 13:30:30] ====================================================================
+[2026-12-01 13:30:30]   INICIANDO ROTINA DIARIA AUTOMATICA DE VARREDURA PWR E ATUALIZACAO
+[2026-12-01 13:30:30] ====================================================================
+[2026-12-01 13:30:30] --- ETAPA 1: Sincronizando com o Git remoto (git pull) ---
+[2026-12-01 13:30:30] Iniciando: Git Pull Rebase...
+[2026-12-01 13:30:30]   [STDERR] error: cannot pull with rebase: You have unstaged changes.
+[2026-12-01 13:30:30]   [STDERR] error: Please commit or stash them.
+[2026-12-01 13:30:30] [CONCLUIDO] Git Pull Rebase
+[2026-12-01 13:30:31] Ontem: 2026-11-30
+[2026-12-01 13:30:31] Datas selecionadas para varredura/backfill (10 datas): ['2026-11-30', '2026-11-29', '2026-11-28', '2026-11-27', '2026-11-26', '2026-11-25', '2026-11-24', '2026-11-23', '2026-11-22', '2026-11-21']
+[2026-12-01 13:30:31] --- ETAPA 2: Executando varredura retroativa e extracao PWR ---
+[2026-12-01 13:30:31] Iniciando: Varredura PWR para 10 datas...
+[2026-12-01 13:35:12]   [STDOUT] [13:30:32] 
+[2026-12-01 13:35:12]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+[2026-12-01 13:35:12]   [STDOUT] [13:30:32] Nenhum arquivo .new.xlsx pendente de reconciliacao.
+[2026-12-01 13:35:12]   [STDOUT] [13:30:32] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
+[2026-12-01 13:35:12]   [STDOUT] [13:30:32] Datas alvo: 10 datas (2026-11-30, 2026-11-29, 2026-11-28, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21)
+[2026-12-01 13:35:12]   [STDOUT] [13:30:38] 1. Acessando portal PWR e autenticando...
+[2026-12-01 13:35:12]   [STDOUT] [13:30:50] Login realizado com sucesso!
+[2026-12-01 13:35:12]   [STDOUT] [13:30:50] Selecionando escopo 'All Stores (Stores)'...
+[2026-12-01 13:35:12]   [STDOUT] [13:30:59] Confirmado escopo ativo: All Stores (Stores)
+[2026-12-01 13:35:12]   [STDOUT] [13:30:59] 
+[2026-12-01 13:35:12]   [STDOUT] --- VERIFICANDO KEYS SUMMARY ---
+[2026-12-01 13:35:12]   [STDOUT] [13:30:59] Navegando para Keys Summary...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:07] [1/10] Verificando Keys Summary para 2026-11-30...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:17]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-30).new.xlsx (65,586 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:31:18] [2/10] Verificando Keys Summary para 2026-11-29...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:26]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-29).new.xlsx (73,086 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:31:27] [3/10] Verificando Keys Summary para 2026-11-28...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:36]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-28).new.xlsx (73,839 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:31:37] [4/10] Verificando Keys Summary para 2026-11-27...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:46]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-27).new.xlsx (73,709 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:31:47] [5/10] Verificando Keys Summary para 2026-11-26...
+[2026-12-01 13:35:12]   [STDOUT] [13:31:57]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-26).new.xlsx (72,199 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:31:58] [6/10] Verificando Keys Summary para 2026-11-25...
+[2026-12-01 13:35:12]   [STDOUT] [13:32:09]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-25).new.xlsx (71,908 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:32:10] [7/10] Verificando Keys Summary para 2026-11-24...
+[2026-12-01 13:35:12]   [STDOUT] [13:32:20]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-24).new.xlsx (71,903 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:32:21] [8/10] Verificando Keys Summary para 2026-11-23...
+[2026-12-01 13:35:12]   [STDOUT] [13:32:31]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-23).new.xlsx (70,518 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:32:32] [9/10] Verificando Keys Summary para 2026-11-22...
+[2026-12-01 13:35:12]   [STDOUT] [13:32:41]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-22).new.xlsx (73,650 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:32:42] [10/10] Verificando Keys Summary para 2026-11-21...
+[2026-12-01 13:35:12]   [STDOUT] [13:32:53]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-21).new.xlsx (73,976 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:32:54] 
+[2026-12-01 13:35:12]   [STDOUT] --- VERIFICANDO KEYS SERVICE EXCEPTIONS ---
+[2026-12-01 13:35:12]   [STDOUT] [13:32:54] Navegando para Service Exceptions...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:06] [1/10] Verificando Service Exceptions para 2026-11-30...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:16]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-30).new.xlsx (59,640 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:33:17] [2/10] Verificando Service Exceptions para 2026-11-29...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:25]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-29).new.xlsx (64,278 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:33:26] [3/10] Verificando Service Exceptions para 2026-11-28...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:35]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-28).new.xlsx (65,280 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:33:36] [4/10] Verificando Service Exceptions para 2026-11-27...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:45]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-27).new.xlsx (64,876 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:33:46] [5/10] Verificando Service Exceptions para 2026-11-26...
+[2026-12-01 13:35:12]   [STDOUT] [13:33:54]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-26).new.xlsx (62,682 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:33:55] [6/10] Verificando Service Exceptions para 2026-11-25...
+[2026-12-01 13:35:12]   [STDOUT] [13:34:04]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-25).new.xlsx (62,067 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:34:05] [7/10] Verificando Service Exceptions para 2026-11-24...
+[2026-12-01 13:35:12]   [STDOUT] [13:34:14]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-24).new.xlsx (61,797 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:34:15] [8/10] Verificando Service Exceptions para 2026-11-23...
+[2026-12-01 13:35:12]   [STDOUT] [13:34:23]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-23).new.xlsx (60,414 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:34:24] [9/10] Verificando Service Exceptions para 2026-11-22...
+[2026-12-01 13:35:12]   [STDOUT] [13:34:33]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-22).new.xlsx (64,020 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:34:34] [10/10] Verificando Service Exceptions para 2026-11-21...
+[2026-12-01 13:35:12]   [STDOUT] [13:34:42]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-21).new.xlsx (64,784 bytes)
+[2026-12-01 13:35:12]   [STDOUT] [13:34:43] Navegador finalizado com sucesso.
+[2026-12-01 13:35:12]   [STDOUT] [13:34:43] 
+[2026-12-01 13:35:12]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+[2026-12-01 13:35:12]   [STDOUT] [13:34:43] Encontradas 10 datas com arquivos temporarios: 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44] [2026-11-21] RECUPERADAS 3 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19536: 123 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19843: 78 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 174: 104 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]   -> Arquivos de 2026-11-21 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44] [2026-11-22] RECUPERADAS 3 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19536: 121 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19843: 101 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 174: 97 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]   -> Arquivos de 2026-11-22 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44] [2026-11-23] RECUPERADAS 3 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19618: 34 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19843: 26 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 170: 37 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]   -> Arquivos de 2026-11-23 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44] [2026-11-24] RECUPERADAS 3 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19618: 76 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 19843: 46 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 173: 55 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:44]   -> Arquivos de 2026-11-24 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-25] RECUPERADAS 3 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19618: 62 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19843: 38 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 172: 53 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]   -> Arquivos de 2026-11-25 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-26] RECUPERADAS 4 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19536: 64 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19618: 77 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19843: 43 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 173: 61 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]   -> Arquivos de 2026-11-26 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-27] RECUPERADAS 7 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19536: 160 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19565: 76 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19618: 141 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19694: 111 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19843: 64 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19961: 33 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 171: 115 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]   -> Arquivos de 2026-11-27 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-28] RECUPERADAS 37 LOJAS que subiram vendas:
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19520: 64 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19536: 161 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19550: 113 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19553: 143 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19565: 150 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19601: 134 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19609: 115 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19615: 46 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19618: 171 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19657: 110 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19693: 93 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19694: 128 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19730: 170 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19742: 91 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19756: 132 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19759: 23 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19788: 252 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19821: 117 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19843: 74 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19872: 91 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19879: 73 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19890: 72 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19927: 35 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19930: 135 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19931: 94 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19936: 51 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19940: 64 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19947: 157 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19951: 121 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19954: 28 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19959: 103 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19961: 47 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19962: 48 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19966: 48 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19973: 57 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 19976: 111 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]    -> Loja 215
+[2026-12-01 13:35:12]   [STDOUT] 169: 119 pedidos recuperados!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45]   -> Arquivos de 2026-11-28 atualizados na base!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-29] NOVO DIA adicionado a base com sucesso (20,730 pedidos)!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] [2026-11-30] NOVO DIA adicionado a base com sucesso (7,052 pedidos)!
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] 
+[2026-12-01 13:35:12]   [STDOUT] === RESUMO GERAL DA VARREDURA ===
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] Total de lojas que subiram vendas tardiamente: 65
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] Total de pedidos adicionais recuperados: 5737
+[2026-12-01 13:35:12]   [STDOUT] [13:34:45] 
+[2026-12-01 13:35:12]   [STDOUT] Reconstruindo data.json e data.js com os novos dados...
+[2026-12-01 13:35:12]   [STDOUT] ===========================================================
+[2026-12-01 13:35:12]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+[2026-12-01 13:35:12]   [STDOUT] ===========================================================
+[2026-12-01 13:35:12]   [STDOUT] 1. Carregando mapeamentos de lojas...
+[2026-12-01 13:35:12]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+[2026-12-01 13:35:12]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+[2026-12-01 13:35:12]   [STDOUT]    -> Carregados 106 dias com sucesso.
+[2026-12-01 13:35:12]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+[2026-12-01 13:35:12]   [STDOUT]    -> Pendencias: 85 Franquias | 5 Lojas Proprias
+[2026-12-01 13:35:12]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+[2026-12-01 13:35:12]   [STDOUT] 
+[2026-12-01 13:35:12]   [STDOUT] ===========================================================
+[2026-12-01 13:35:12]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+[2026-12-01 13:35:12]   [STDOUT]   - Franquias:      franquias/index.html
+[2026-12-01 13:35:12]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+[2026-12-01 13:35:12]   [STDOUT]   - Portal Geral:   index.html
+[2026-12-01 13:35:12]   [STDOUT] ===========================================================
+[2026-12-01 13:35:12]   [STDOUT] [13:35:12] Paineis Franquias e Lojas Proprias atualizados com sucesso!
+[2026-12-01 13:35:12] [CONCLUIDO] Varredura PWR para 10 datas
+[2026-12-01 13:35:12] --- ETAPA 3: Reconstruindo paineis e consolidando metricas ---
+[2026-12-01 13:35:12] Iniciando: Atualizacao dos Paineis PWR...
+[2026-12-01 13:35:39]   [STDOUT] ===========================================================
+[2026-12-01 13:35:39]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+[2026-12-01 13:35:39]   [STDOUT] ===========================================================
+[2026-12-01 13:35:39]   [STDOUT] 1. Carregando mapeamentos de lojas...
+[2026-12-01 13:35:39]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+[2026-12-01 13:35:39]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+[2026-12-01 13:35:39]   [STDOUT]    -> Carregados 106 dias com sucesso.
+[2026-12-01 13:35:39]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+[2026-12-01 13:35:39]   [STDOUT]    -> Pendencias: 85 Franquias | 5 Lojas Proprias
+[2026-12-01 13:35:39]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+[2026-12-01 13:35:39]   [STDOUT] 
+[2026-12-01 13:35:39]   [STDOUT] ===========================================================
+[2026-12-01 13:35:39]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+[2026-12-01 13:35:39]   [STDOUT]   - Franquias:      franquias/index.html
+[2026-12-01 13:35:39]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+[2026-12-01 13:35:39]   [STDOUT]   - Portal Geral:   index.html
+[2026-12-01 13:35:39]   [STDOUT] ===========================================================
+[2026-12-01 13:35:39] [CONCLUIDO] Atualizacao dos Paineis PWR
+[2026-12-01 13:35:39] --- ETAPA 4: Sincronizando espelho do projeto ---
+[2026-12-01 13:35:39] Sincronizando arquivos de dados com a pasta novo projeto/...
+[2026-12-01 13:35:39] [CONCLUIDO] Sincronizacao com novo projeto/ realizada com sucesso.
+[2026-12-01 13:35:39] --- ETAPA 5: Atualizando STATUS.md de continuidade ---
+[2026-12-01 13:35:39] [CONCLUIDO] STATUS.md atualizado com sucesso.
+[2026-12-01 13:35:39] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
+[2026-12-01 13:35:39] Iniciando: Git Add All...

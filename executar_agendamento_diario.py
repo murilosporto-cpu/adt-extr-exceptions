@@ -14,6 +14,8 @@ def log(msg):
     timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
     formatted = f'[{timestamp}] {msg}'
     print(formatted, flush=True)
+    if os.environ.get('WRAPPER_LOGGING') == '1':
+        return
     try:
         with open(LOG_FILE, 'a', encoding='utf-8') as f:
             f.write(formatted + '\n')
