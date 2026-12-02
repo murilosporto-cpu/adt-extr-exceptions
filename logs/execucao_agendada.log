@@ -1471,3 +1471,54 @@ Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\F
 [2026-12-01 13:35:39] [CONCLUIDO] STATUS.md atualizado com sucesso.
 [2026-12-01 13:35:39] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
 [2026-12-01 13:35:39] Iniciando: Git Add All...
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'EXECUTAR_AGENDAMENTO_DIARIO.bat', LF will be replaced by CRLF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'STATUS.md', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'franquias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'logs/execucao_agendada.log', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'lojas-proprias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'novo projeto/franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'novo projeto/franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-01 13:35:39] [CONCLUIDO] Git Add All
+[2026-12-01 13:35:39] Iniciando: Git Commit...
+[2026-12-01 13:35:40]   [STDOUT] [main 7a9f02f] data(auto): varredura diaria pwr ate 2026-11-30 [execucao 22h]
+[2026-12-01 13:35:40]   [STDOUT]  38 files changed, 33516 insertions(+), 33811 deletions(-)
+[2026-12-01 13:35:40]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-11-29).xlsx
+[2026-12-01 13:35:40]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-11-30).xlsx
+[2026-12-01 13:35:40]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-11-29).xlsx
+[2026-12-01 13:35:40]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-11-30).xlsx
+[2026-12-01 13:35:40] [CONCLUIDO] Git Commit
+[2026-12-01 13:35:40] Iniciando: Git Push Origin Main...
+[2026-12-01 13:35:47]   [STDERR] To https://github.com/murilosporto-cpu/adt-extr-exceptions.git
+[2026-12-01 13:35:47]   [STDERR]    054274a..7a9f02f  main -> main
+[2026-12-01 13:35:47] [CONCLUIDO] Git Push Origin Main
+[2026-12-01 13:35:47] [SUCESSO] Atualizacoes publicadas no GitHub e deploy disparado no Cloudflare Pages!
+[2026-12-01 13:35:47] ====================================================================
+[2026-12-01 13:35:47]   ROTINA FINALIZADA COM SUCESSO ATE 2026-11-30 (106 DIAS)
+[2026-12-01 13:35:47] ====================================================================
+============================================================ 
+[INICIO_WRAPPER] 01/12/2026 22:00:03,23 
+[2026-12-01 22:00:03] ====================================================================
+[2026-12-01 22:00:03]   INICIANDO ROTINA DIARIA AUTOMATICA DE VARREDURA PWR E ATUALIZACAO
+[2026-12-01 22:00:03] ====================================================================
+[2026-12-01 22:00:03] --- ETAPA 1: Sincronizando com o Git remoto (git pull) ---
+[2026-12-01 22:00:03] Iniciando: Git Pull Rebase...
+[2026-12-01 22:00:03]   [STDERR] error: cannot pull with rebase: You have unstaged changes.
+[2026-12-01 22:00:03]   [STDERR] error: Please commit or stash them.
+[2026-12-01 22:00:03] [CONCLUIDO] Git Pull Rebase
+[2026-12-01 22:00:09] Ontem: 2026-11-30
+[2026-12-01 22:00:09] Datas selecionadas para varredura/backfill (10 datas): ['2026-11-30', '2026-11-29', '2026-11-28', '2026-11-27', '2026-11-26', '2026-11-25', '2026-11-24', '2026-11-23', '2026-11-22', '2026-11-21']
+[2026-12-01 22:00:09] --- ETAPA 2: Executando varredura retroativa e extracao PWR ---
+[2026-12-01 22:00:09] Iniciando: Varredura PWR para 10 datas...
+[2026-12-01 22:07:57]   [STDOUT] [22:00:11] 
+[2026-12-01 22:07:57]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+[2026-12-01 22:07:57]   [STDOUT] [22:00:11] Nenhum arquivo .new.xlsx pendente de reconciliacao.
+[2026-12-01 22:07:57]   [STDOUT] [22:00:11] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
+[2026-12-01 22:07:57]   [STDOUT] [22:00:11] Datas alvo: 10 datas (2026-11-30, 2026-11-29, 2026-11-28, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21)
+[2026-12-01 22:07:57]   [STDOUT] [22:00:24] 1. Acessando portal PWR e autenticando...
+[2026-12-01 22:07:57]   [STDOUT] [22:00:45] Login realizado com sucesso!

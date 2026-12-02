@@ -1,7 +1,7 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-01 13:35 (Execução Automática Agendada - 22h00)
+- **Data/Hora**: 2026-12-01 22:08 (Execução Automática Agendada - 22h00)
 - **O que foi feito**:
   - Rotina de agendamento diário executada com sucesso.
   - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-11-30) e janela móvel de segurança de 10 dias.
