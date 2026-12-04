@@ -1693,3 +1693,219 @@ Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\F
 [2026-12-02 22:06:08]   [STDOUT] [22:00:07] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
 [2026-12-02 22:06:08]   [STDOUT] [22:00:07] Datas alvo: 10 datas (2026-12-01, 2026-11-30, 2026-11-29, 2026-11-28, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22)
 [2026-12-02 22:06:08]   [STDOUT] [22:00:15] 1. Acessando portal PWR e autenticando...
+[2026-12-02 22:06:08]   [STDOUT] [22:00:32] Login realizado com sucesso!
+[2026-12-02 22:06:08]   [STDOUT] [22:00:32] Selecionando escopo 'All Stores (Stores)'...
+[2026-12-02 22:06:08]   [STDOUT] [22:00:41] Confirmado escopo ativo: All Stores (Stores)
+[2026-12-02 22:06:08]   [STDOUT] [22:00:41] 
+[2026-12-02 22:06:08]   [STDOUT] --- VERIFICANDO KEYS SUMMARY ---
+[2026-12-02 22:06:08]   [STDOUT] [22:00:41] Navegando para Keys Summary...
+[2026-12-02 22:06:08]   [STDOUT] [22:00:49] [1/10] Verificando Keys Summary para 2026-12-01...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:00]   -> Salvo: Keys Summary - All Stores (Stores) (2026-12-01).new.xlsx (67,443 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:01] [2/10] Verificando Keys Summary para 2026-11-30...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:12]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-30).new.xlsx (70,936 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:13] [3/10] Verificando Keys Summary para 2026-11-29...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:23]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-29).new.xlsx (73,567 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:24] [4/10] Verificando Keys Summary para 2026-11-28...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:35]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-28).new.xlsx (73,856 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:36] [5/10] Verificando Keys Summary para 2026-11-27...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:45]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-27).new.xlsx (73,719 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:46] [6/10] Verificando Keys Summary para 2026-11-26...
+[2026-12-02 22:06:08]   [STDOUT] [22:01:56]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-26).new.xlsx (72,208 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:01:57] [7/10] Verificando Keys Summary para 2026-11-25...
+[2026-12-02 22:06:08]   [STDOUT] [22:02:06]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-25).new.xlsx (72,028 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:02:07] [8/10] Verificando Keys Summary para 2026-11-24...
+[2026-12-02 22:06:08]   [STDOUT] [22:02:19]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-24).new.xlsx (72,030 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:02:20] [9/10] Verificando Keys Summary para 2026-11-23...
+[2026-12-02 22:06:08]   [STDOUT] [22:02:30]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-23).new.xlsx (70,619 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:02:31] [10/10] Verificando Keys Summary para 2026-11-22...
+[2026-12-02 22:06:08]   [STDOUT] [22:02:42]   -> Salvo: Keys Summary - All Stores (Stores) (2026-11-22).new.xlsx (73,656 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:02:43] 
+[2026-12-02 22:06:08]   [STDOUT] --- VERIFICANDO KEYS SERVICE EXCEPTIONS ---
+[2026-12-02 22:06:08]   [STDOUT] [22:02:43] Navegando para Service Exceptions...
+[2026-12-02 22:06:08]   [STDOUT] [22:02:56] [1/10] Verificando Service Exceptions para 2026-12-01...
+[2026-12-02 22:06:08]   [STDOUT] [22:03:06]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-12-01).new.xlsx (60,379 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:03:07] [2/10] Verificando Service Exceptions para 2026-11-30...
+[2026-12-02 22:06:08]   [STDOUT] [22:03:18]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-30).new.xlsx (61,566 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:03:19] [3/10] Verificando Service Exceptions para 2026-11-29...
+[2026-12-02 22:06:08]   [STDOUT] [22:03:28]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-29).new.xlsx (64,452 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:03:29] [4/10] Verificando Service Exceptions para 2026-11-28...
+[2026-12-02 22:06:08]   [STDOUT] [22:03:40]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-28).new.xlsx (65,279 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:03:41] [5/10] Verificando Service Exceptions para 2026-11-27...
+[2026-12-02 22:06:08]   [STDOUT] [22:03:50]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-27).new.xlsx (64,876 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:03:51] [6/10] Verificando Service Exceptions para 2026-11-26...
+[2026-12-02 22:06:08]   [STDOUT] [22:04:01]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-26).new.xlsx (62,682 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:04:02] [7/10] Verificando Service Exceptions para 2026-11-25...
+[2026-12-02 22:06:08]   [STDOUT] [22:04:11]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-25).new.xlsx (62,086 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:04:12] [8/10] Verificando Service Exceptions para 2026-11-24...
+[2026-12-02 22:06:08]   [STDOUT] [22:04:22]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-24).new.xlsx (61,814 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:04:23] [9/10] Verificando Service Exceptions para 2026-11-23...
+[2026-12-02 22:06:08]   [STDOUT] [22:04:32]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-23).new.xlsx (60,429 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:04:33] [10/10] Verificando Service Exceptions para 2026-11-22...
+[2026-12-02 22:06:08]   [STDOUT] [22:04:42]   -> Salvo: KEYS Service Exceptions - All Stores (Stores) (2026-11-22).new.xlsx (64,020 bytes)
+[2026-12-02 22:06:08]   [STDOUT] [22:04:43] Navegador finalizado com sucesso.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:43] 
+[2026-12-02 22:06:08]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+[2026-12-02 22:06:08]   [STDOUT] [22:04:43] Encontradas 10 datas com arquivos temporarios: 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01
+[2026-12-02 22:06:08]   [STDOUT] [22:04:46] [2026-11-22] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:47] [2026-11-23] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:48] [2026-11-24] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:48] [2026-11-25] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:49] [2026-11-26] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:50] [2026-11-27] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:50] [2026-11-28] Nenhuma alteracao (mesmos dados). Descartando temporario.
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51] [2026-11-29] RECUPERADAS 4 LOJAS que subiram vendas:
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51]    -> Loja 19547: 85 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51]    -> Loja 19560: 226 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51]    -> Loja 19927: 45 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51]    -> Loja 215
+[2026-12-02 22:06:08]   [STDOUT] 167: 117 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:51]   -> Arquivos de 2026-11-29 atualizados na base!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] [2026-11-30] RECUPERADAS 36 LOJAS que subiram vendas:
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19524: 41 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19547: 38 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19553: 73 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19560: 122 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19565: 48 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19596: 41 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19601: 48 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19609: 30 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19615: 33 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19618: 54 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19623: 24 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19648: 30 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19649: 46 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19657: 36 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19666: 80 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19694: 75 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19715: 71 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19745: 51 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19759: 14 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19763: 1 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19785: 29 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19794: 53 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19866: 24 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19868: 39 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19872: 38 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19891: 39 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19910: 26 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19930: 88 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19931: 48 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19940: 57 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19954: 19 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19959: 21 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19961: 17 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19973: 27 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 19976: 54 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]    -> Loja 215
+[2026-12-02 22:06:08]   [STDOUT] 169: 48 pedidos recuperados!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52]   -> Arquivos de 2026-11-30 atualizados na base!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] [2026-12-01] NOVO DIA adicionado a base com sucesso (9,716 pedidos)!
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] 
+[2026-12-02 22:06:08]   [STDOUT] === RESUMO GERAL DA VARREDURA ===
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] Total de lojas que subiram vendas tardiamente: 41
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] Total de pedidos adicionais recuperados: 2056
+[2026-12-02 22:06:08]   [STDOUT] [22:04:52] 
+[2026-12-02 22:06:08]   [STDOUT] Reconstruindo data.json e data.js com os novos dados...
+[2026-12-02 22:06:08]   [STDOUT] ===========================================================
+[2026-12-02 22:06:08]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+[2026-12-02 22:06:08]   [STDOUT] ===========================================================
+[2026-12-02 22:06:08]   [STDOUT] 1. Carregando mapeamentos de lojas...
+[2026-12-02 22:06:08]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+[2026-12-02 22:06:08]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+[2026-12-02 22:06:08]   [STDOUT]    -> Carregados 107 dias com sucesso.
+[2026-12-02 22:06:08]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+[2026-12-02 22:06:08]   [STDOUT]    -> Pendencias: 80 Franquias | 6 Lojas Proprias
+[2026-12-02 22:06:08]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+[2026-12-02 22:06:08]   [STDOUT] 
+[2026-12-02 22:06:08]   [STDOUT] ===========================================================
+[2026-12-02 22:06:08]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+[2026-12-02 22:06:08]   [STDOUT]   - Franquias:      franquias/index.html
+[2026-12-02 22:06:08]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+[2026-12-02 22:06:08]   [STDOUT]   - Portal Geral:   index.html
+[2026-12-02 22:06:08]   [STDOUT] ===========================================================
+[2026-12-02 22:06:08]   [STDOUT] [22:06:08] Paineis Franquias e Lojas Proprias atualizados com sucesso!
+[2026-12-02 22:06:08] [CONCLUIDO] Varredura PWR para 10 datas
+[2026-12-02 22:06:08] --- ETAPA 3: Reconstruindo paineis e consolidando metricas ---
+[2026-12-02 22:06:08] Iniciando: Atualizacao dos Paineis PWR...
+[2026-12-02 22:07:10]   [STDOUT] ===========================================================
+[2026-12-02 22:07:10]   [STDOUT]        ATUALIZACAO DE PAINEIS PWR - DOMINOS PIZZA
+[2026-12-02 22:07:10]   [STDOUT] ===========================================================
+[2026-12-02 22:07:10]   [STDOUT] 1. Carregando mapeamentos de lojas...
+[2026-12-02 22:07:10]   [STDOUT]    -> Franquias: 195 lojas | Lojas Proprias: 22 lojas
+[2026-12-02 22:07:10]   [STDOUT] 2. Lendo planilhas de relatorios diarios em dados_all_stores/...
+[2026-12-02 22:07:10]   [STDOUT]    -> Carregados 107 dias com sucesso.
+[2026-12-02 22:07:10]   [STDOUT] 3. Auditando lojas com dias faltantes (Backfill)...
+[2026-12-02 22:07:10]   [STDOUT]    -> Pendencias: 80 Franquias | 6 Lojas Proprias
+[2026-12-02 22:07:10]   [STDOUT] 4. Consolidando metricas e gerando data.json / data.js...
+[2026-12-02 22:07:10]   [STDOUT] 
+[2026-12-02 22:07:10]   [STDOUT] ===========================================================
+[2026-12-02 22:07:10]   [STDOUT]   [SUCESSO] PAINEIS ATUALIZADOS COM SUCESSO!
+[2026-12-02 22:07:10]   [STDOUT]   - Franquias:      franquias/index.html
+[2026-12-02 22:07:10]   [STDOUT]   - Lojas Proprias: lojas-proprias/index.html
+[2026-12-02 22:07:10]   [STDOUT]   - Portal Geral:   index.html
+[2026-12-02 22:07:10]   [STDOUT] ===========================================================
+[2026-12-02 22:07:10] [CONCLUIDO] Atualizacao dos Paineis PWR
+[2026-12-02 22:07:10] --- ETAPA 4: Sincronizando espelho do projeto ---
+[2026-12-02 22:07:10] Sincronizando arquivos de dados com a pasta novo projeto/...
+[2026-12-02 22:07:10] [CONCLUIDO] Sincronizacao com novo projeto/ realizada com sucesso.
+[2026-12-02 22:07:10] --- ETAPA 5: Atualizando STATUS.md de continuidade ---
+[2026-12-02 22:07:10] [CONCLUIDO] STATUS.md atualizado com sucesso.
+[2026-12-02 22:07:10] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
+[2026-12-02 22:07:10] Iniciando: Git Add All...
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'STATUS.md', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'franquias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'logs/execucao_agendada.log', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'lojas-proprias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'novo projeto/franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'novo projeto/franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-02 22:07:11] [CONCLUIDO] Git Add All
+[2026-12-02 22:07:11] Iniciando: Git Commit...
+[2026-12-02 22:07:11]   [STDOUT] [main cbad25b] data(auto): varredura diaria pwr ate 2026-12-01 [execucao 22h]
+[2026-12-02 22:07:11]   [STDOUT]  22 files changed, 31765 insertions(+), 31994 deletions(-)
+[2026-12-02 22:07:11]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-12-01).xlsx
+[2026-12-02 22:07:11]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-12-01).xlsx
+[2026-12-02 22:07:11] [CONCLUIDO] Git Commit
+[2026-12-02 22:07:11] Iniciando: Git Push Origin Main...
+[2026-12-02 22:07:15]   [STDERR] To https://github.com/murilosporto-cpu/adt-extr-exceptions.git
+[2026-12-02 22:07:15]   [STDERR]    721041c..cbad25b  main -> main
+[2026-12-02 22:07:15] [CONCLUIDO] Git Push Origin Main
+[2026-12-02 22:07:15] [SUCESSO] Atualizacoes publicadas no GitHub e deploy disparado no Cloudflare Pages!
+[2026-12-02 22:07:15] ====================================================================
+[2026-12-02 22:07:15]   ROTINA FINALIZADA COM SUCESSO ATE 2026-12-01 (107 DIAS)
+[2026-12-02 22:07:15] ====================================================================
+[FIM_WRAPPER] Codigo de saida: 0 - 02/12/2026 22:07:16,25 
+============================================================ 
+[INICIO_WRAPPER] 03/12/2026 22:00:02,34 
+[2026-12-03 22:00:02] ====================================================================
+[2026-12-03 22:00:02]   INICIANDO ROTINA DIARIA AUTOMATICA DE VARREDURA PWR E ATUALIZACAO
+[2026-12-03 22:00:02] ====================================================================
+[2026-12-03 22:00:02] --- ETAPA 1: Sincronizando com o Git remoto (git pull) ---
+[2026-12-03 22:00:02] Iniciando: Git Pull Rebase...
+[2026-12-03 22:00:02]   [STDERR] error: cannot pull with rebase: You have unstaged changes.
+[2026-12-03 22:00:02]   [STDERR] error: Please commit or stash them.
+[2026-12-03 22:00:02] [CONCLUIDO] Git Pull Rebase
+[2026-12-03 22:00:05] Ontem: 2026-12-02
+[2026-12-03 22:00:05] Datas selecionadas para varredura/backfill (10 datas): ['2026-12-02', '2026-12-01', '2026-11-30', '2026-11-29', '2026-11-28', '2026-11-27', '2026-11-26', '2026-11-25', '2026-11-24', '2026-11-23']
+[2026-12-03 22:00:05] --- ETAPA 2: Executando varredura retroativa e extracao PWR ---
+[2026-12-03 22:00:05] Iniciando: Varredura PWR para 10 datas...
+[2026-12-03 22:07:15]   [STDOUT] [22:00:06] 
+[2026-12-03 22:07:15]   [STDOUT] --- RECONCILIANDO ARQUIVOS (.new.xlsx) ---
+[2026-12-03 22:07:15]   [STDOUT] [22:00:06] Nenhum arquivo .new.xlsx pendente de reconciliacao.
+[2026-12-03 22:07:15]   [STDOUT] [22:00:06] === INICIANDO VARREDURA DE SUBIDA TARDIA NO PWR ===
+[2026-12-03 22:07:15]   [STDOUT] [22:00:06] Datas alvo: 10 datas (2026-12-02, 2026-12-01, 2026-11-30, 2026-11-29, 2026-11-28, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23)
+[2026-12-03 22:07:15]   [STDOUT] [22:00:14] 1. Acessando portal PWR e autenticando...
+[2026-12-03 22:07:15]   [STDOUT] [22:00:30] Login realizado com sucesso!
+[2026-12-03 22:07:15]   [STDOUT] [22:00:30] Selecionando escopo 'All Stores (Stores)'...
+[2026-12-03 22:07:15]   [STDOUT] [22:00:39] Confirmado escopo ativo: All Stores (Stores)
+[2026-12-03 22:07:15]   [STDOUT] [22:00:39] 
+[2026-12-03 22:07:15]   [STDOUT] --- VERIFICANDO KEYS SUMMARY ---
+[2026-12-03 22:07:15]   [STDOUT] [22:00:39] Navegando para Keys Summary...
+[2026-12-03 22:07:15]   [STDOUT] [22:00:47] [1/10] Verificando Keys Summary para 2026-12-02...
+[2026-12-03 22:07:15]   [STDOUT] [22:00:56]   -> Salvo: Keys Summary - All Stores (Stores) (2026-12-02).new.xlsx (66,622 bytes)
+[2026-12-03 22:07:15]   [STDOUT] [22:00:57] [2/10] Verificando Keys Summary para 2026-12-01...
