@@ -1,16 +1,20 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-05 15:01
+- **Data/Hora**: 2026-12-05 22:05 (Execução Automática Agendada - 22h00)
 - **O que foi feito**:
-  - Desabilitada a tarefa agendada `Dominos_PWR_Varredura_Diaria` no notebook (`MURILOPORTO`) para evitar conflitos de Git/OneDrive com o novo desktop dedicado.
-  - Última varredura registrada: base histórica consolidada com **109 dias** (até `2026-12-03`).
+  - Rotina de agendamento diário executada com sucesso.
+  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-04) e janela móvel de segurança de 10 dias.
+  - Base histórica consolidada com **110 dias** (última data: 2026-12-04).
+  - Métricas e relatórios reconciliados: `data.json`, `data.js` e cache-busting atualizados.
+  - Dados sincronizados para a pasta espelho `novo projeto/`.
+  - Publicação automática enviada para o GitHub e Cloudflare Pages via push na branch `main`.
 - **Estado atual do código**:
-  - Base de dados 100% atualizada e reconciliada até 2026-12-03.
-  - Agendamento local no notebook (`MURILOPORTO`) **Desativado**; execução automática às 22h00 transferida para o computador desktop dedicado.
+  - Base de dados 100% atualizada e reconciliada até 2026-12-04.
+  - Rotina diária das 22h00 ativa e operando de forma autônoma.
   - Site em produção atualizado: https://adt-extr-exceptions.pages.dev/
 - **Qual é o próximo passo exato**:
-  - Acompanhar a execução automática diária pelo novo desktop dedicado às 22h00.
+  - Próxima execução automática agendada para amanhã às 22h00 via Agendador de Tarefas do Windows (Tarefa: `Dominos_PWR_Varredura_Diaria`).
 
 ---
 
