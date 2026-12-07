@@ -1,16 +1,16 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-05 22:05 (Execução Automática Agendada - 22h00)
+- **Data/Hora**: 2026-12-06 22:05 (Execução Automática Agendada - 22h00)
 - **O que foi feito**:
   - Rotina de agendamento diário executada com sucesso.
-  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-04) e janela móvel de segurança de 10 dias.
-  - Base histórica consolidada com **110 dias** (última data: 2026-12-04).
+  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-05) e janela móvel de segurança de 10 dias.
+  - Base histórica consolidada com **111 dias** (última data: 2026-12-05).
   - Métricas e relatórios reconciliados: `data.json`, `data.js` e cache-busting atualizados.
   - Dados sincronizados para a pasta espelho `novo projeto/`.
   - Publicação automática enviada para o GitHub e Cloudflare Pages via push na branch `main`.
 - **Estado atual do código**:
-  - Base de dados 100% atualizada e reconciliada até 2026-12-04.
+  - Base de dados 100% atualizada e reconciliada até 2026-12-05.
   - Rotina diária das 22h00 ativa e operando de forma autônoma.
   - Site em produção atualizado: https://adt-extr-exceptions.pages.dev/
 - **Qual é o próximo passo exato**:
