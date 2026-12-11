@@ -154,15 +154,17 @@ def calcular_backfill(daily_data, mapping, is_corp=False):
     
     for sid in sorted(target_ids):
         info = mapping[sid]
+        opened_at = info.get('openedAt')
+        relevant_days = [d for d in ALL_DAYS if not opened_at or d >= opened_at]
         missing_days = []
-        for dia in ALL_DAYS:
+        for dia in relevant_days:
             day_orders = 0
             if dia in daily_data and sid in daily_data[dia]:
                 day_orders = daily_data[dia][sid]['orders']
             if day_orders == 0:
                 missing_days.append(dia)
                 
-        if 0 < len(missing_days) < len(ALL_DAYS):
+        if 0 < len(missing_days) < len(relevant_days):
             formatted_days = [d[8:10] + '/' + d[5:7] for d in missing_days]
             missing_list.append({
                 'storeId': sid,
