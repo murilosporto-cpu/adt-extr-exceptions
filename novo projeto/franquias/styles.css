@@ -612,10 +612,29 @@ tr:hover td {
     text-align: left;
 }
 
+.kpi-critical-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.55rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #64748b;
+    padding-bottom: 0.1rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    margin-bottom: 0.05rem;
+}
+
+.kpi-critical-header .kpi-critical-vals span {
+    min-width: 44px;
+    text-align: center;
+}
+
 .kpi-critical-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.4rem;
     font-size: 0.65rem;
     font-weight: 700;
     color: #475569;
@@ -629,13 +648,40 @@ tr:hover td {
     max-width: 115px;
 }
 
-.kpi-critical-item span:last-child {
+.kpi-critical-item span:last-child:not(.kpi-critical-vals) {
     color: var(--danger-color);
     font-size: 0.62rem;
     font-weight: 800;
     background-color: var(--danger-bg);
     padding: 0.02rem 0.25rem;
     border-radius: 4px;
+}
+
+.kpi-critical-vals {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+.kpi-val-acum,
+.kpi-val-sem {
+    font-size: 0.62rem;
+    font-weight: 800;
+    padding: 0.02rem 0.25rem;
+    border-radius: 4px;
+    min-width: 44px;
+    text-align: center;
+}
+
+.kpi-val-acum {
+    color: var(--danger-color);
+    background-color: var(--danger-bg);
+}
+
+.kpi-val-sem {
+    color: #1e40af;
+    background-color: #dbeafe;
 }
 
 /* Otimizações do PNG para visualização no Celular (Modo Exportação) */
@@ -678,9 +724,20 @@ tr:hover td {
     max-width: 140px !important;
 }
 
-.export-mode .kpi-critical-item span:last-child {
+.export-mode .kpi-critical-item span:last-child:not(.kpi-critical-vals),
+.export-mode .kpi-val-acum,
+.export-mode .kpi-val-sem {
     font-size: 0.72rem !important;
     padding: 0.05rem 0.35rem !important;
+    min-width: 50px !important;
+}
+
+.export-mode .kpi-critical-header {
+    font-size: 0.65rem !important;
+}
+
+.export-mode .kpi-critical-header .kpi-critical-vals span {
+    min-width: 50px !important;
 }
 
 .export-mode table {

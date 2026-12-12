@@ -10404,3 +10404,31 @@ Erro ao gravar log: [Errno 13] Permission denied: 'c:\\Users\\muril\\OneDrive\\F
 [2026-12-11 22:05:36] [CONCLUIDO] STATUS.md atualizado com sucesso.
 [2026-12-11 22:05:36] --- ETAPA 6: Publicando atualizacoes no GitHub e Cloudflare Pages ---
 [2026-12-11 22:05:36] Iniciando: Git Add All...
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'STATUS.md', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'franquias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'logs/execucao_agendada.log', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'lojas-proprias/monthly_history.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'novo projeto/franquias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'novo projeto/franquias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/data.json', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37]   [STDERR] warning: in the working copy of 'novo projeto/lojas-proprias/index.html', CRLF will be replaced by LF the next time Git touches it
+[2026-12-11 22:05:37] [CONCLUIDO] Git Add All
+[2026-12-11 22:05:37] Iniciando: Git Commit...
+[2026-12-11 22:05:38]   [STDOUT] [main fd12ad8] data(auto): varredura diaria pwr ate 2026-12-10 [execucao 22h]
+[2026-12-11 22:05:38]   [STDOUT]  20 files changed, 33365 insertions(+), 32021 deletions(-)
+[2026-12-11 22:05:38]   [STDOUT]  create mode 100644 dados_all_stores/KEYS Service Exceptions - All Stores (Stores) (2026-12-10).xlsx
+[2026-12-11 22:05:38]   [STDOUT]  create mode 100644 dados_all_stores/Keys Summary - All Stores (Stores) (2026-12-10).xlsx
+[2026-12-11 22:05:38] [CONCLUIDO] Git Commit
+[2026-12-11 22:05:38] Iniciando: Git Push Origin Main...
+[2026-12-11 22:05:41]   [STDERR] To https://github.com/murilosporto-cpu/adt-extr-exceptions.git
+[2026-12-11 22:05:41]   [STDERR]    85a4221..fd12ad8  main -> main
+[2026-12-11 22:05:41] [CONCLUIDO] Git Push Origin Main
+[2026-12-11 22:05:41] [SUCESSO] Atualizacoes publicadas no GitHub e deploy disparado no Cloudflare Pages!
+[2026-12-11 22:05:41] ====================================================================
+[2026-12-11 22:05:41]   ROTINA FINALIZADA COM SUCESSO ATE 2026-12-10 (116 DIAS)
+[2026-12-11 22:05:41] ====================================================================
+[FIM_WRAPPER] Codigo de saida: 0 - 11/12/2026 22:05:41,89 

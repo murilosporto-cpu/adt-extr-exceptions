@@ -574,19 +574,31 @@ document.addEventListener('DOMContentLoaded', () => {
         // Renderizar Lojas Críticas (ADT > 40 e Extremes > 20%)
         const criticalAdtList = document.getElementById('kpi-adt-critical');
         const criticalExtList = document.getElementById('kpi-extremes-critical');
+        const currentWeek = weeks.length > 0 ? weeks[weeks.length - 1] : null;
+        const semLabel = currentWeek ? `Sem. ${currentWeek}` : 'Sem.';
 
         // Filtrar e Ordenar
         const criticalAdt = rowsData.filter(r => r.adtVal > 40).sort((a, b) => b.adtVal - a.adtVal);
         const criticalExt = rowsData.filter(r => r.extVal > 0.20).sort((a, b) => b.extVal - a.extVal);
 
         if (criticalAdt.length > 0) {
-            let html = '';
+            let html = `
+                <div class="kpi-critical-header">
+                    <span>Loja</span>
+                    <span class="kpi-critical-vals"><span>Acum</span><span>${semLabel}</span></span>
+                </div>
+            `;
             criticalAdt.forEach(r => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
+                const wData = currentWeek && adtWeeksMap[currentWeek] ? adtWeeksMap[currentWeek][r.storeId] : null;
+                const semAdtText = (wData && wData.adt > 0) ? `${wData.adt.toFixed(1)}m` : '--';
                 html += `
                     <div class="kpi-critical-item">
-                        <span>${cleanName}</span>
-                        <span>${r.adtVal.toFixed(1)}m</span>
+                        <span class="kpi-critical-name">${cleanName}</span>
+                        <span class="kpi-critical-vals">
+                            <span class="kpi-val-acum">${r.adtVal.toFixed(1)}m</span>
+                            <span class="kpi-val-sem">${semAdtText}</span>
+                        </span>
                     </div>
                 `;
             });
@@ -598,13 +610,23 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (criticalExt.length > 0) {
-            let html = '';
+            let html = `
+                <div class="kpi-critical-header">
+                    <span>Loja</span>
+                    <span class="kpi-critical-vals"><span>Acum</span><span>${semLabel}</span></span>
+                </div>
+            `;
             criticalExt.forEach(r => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
+                const wData = currentWeek && adtWeeksMap[currentWeek] ? adtWeeksMap[currentWeek][r.storeId] : null;
+                const semExtText = (wData && wData.extreme > 0) ? `${(wData.extreme * 100).toFixed(1)}%` : '--';
                 html += `
                     <div class="kpi-critical-item">
-                        <span>${cleanName}</span>
-                        <span>${(r.extVal * 100).toFixed(1)}%</span>
+                        <span class="kpi-critical-name">${cleanName}</span>
+                        <span class="kpi-critical-vals">
+                            <span class="kpi-val-acum">${(r.extVal * 100).toFixed(1)}%</span>
+                            <span class="kpi-val-sem">${semExtText}</span>
+                        </span>
                     </div>
                 `;
             });
@@ -919,16 +941,28 @@ document.addEventListener('DOMContentLoaded', () => {
         // Renderizar Lojas Críticas (Exceptions > 50%)
         const criticalExcList = document.getElementById('kpi-exceptions-critical');
         const criticalExc = rowsData.filter(r => r.excPct > 0.50).sort((a, b) => b.excPct - a.excPct);
+        const currentExcWeek = weeks.length > 0 ? weeks[weeks.length - 1] : null;
+        const semExcLabel = currentExcWeek ? `Sem. ${currentExcWeek}` : 'Sem.';
 
         if (criticalExc.length > 0) {
-            let html = '';
+            let html = `
+                <div class="kpi-critical-header">
+                    <span>Loja</span>
+                    <span class="kpi-critical-vals"><span>Acum</span><span>${semExcLabel}</span></span>
+                </div>
+            `;
             criticalExc.forEach(r => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
                 const pctVal = r.excPct * 100;
+                const wData = currentExcWeek && excWeeksMap[currentExcWeek] ? excWeeksMap[currentExcWeek][r.storeId] : null;
+                const semExcText = (wData && wData.exceptions > 0) ? `${(wData.exceptions * 100).toFixed(1)}%` : '--';
                 html += `
                     <div class="kpi-critical-item">
-                        <span>${cleanName}</span>
-                        <span>${pctVal.toFixed(1)}%</span>
+                        <span class="kpi-critical-name">${cleanName}</span>
+                        <span class="kpi-critical-vals">
+                            <span class="kpi-val-acum">${pctVal.toFixed(1)}%</span>
+                            <span class="kpi-val-sem">${semExcText}</span>
+                        </span>
                     </div>
                 `;
             });

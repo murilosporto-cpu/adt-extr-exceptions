@@ -1,20 +1,18 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-11 22:05 (Execução Automática Agendada - 22h00)
+- **Data/Hora**: 2026-12-12 09:35
 - **O que foi feito**:
-  - Rotina de agendamento diário executada com sucesso.
-  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-10) e janela móvel de segurança de 10 dias.
-  - Base histórica consolidada com **116 dias** (última data: 2026-12-10).
-  - Métricas e relatórios reconciliados: `data.json`, `data.js` e cache-busting atualizados.
-  - Dados sincronizados para a pasta espelho `novo projeto/`.
-  - Publicação automática enviada para o GitHub e Cloudflare Pages via push na branch `main`.
+  - Adicionada a coluna da **semana atual** (`Sem. XX a XX`) nos cards críticos da aba Semanal (**Média ADT**, **Extremes %** e **Service Exceptions %**) em Franquias e Lojas Próprias (`app.js` e `styles.css`), mantendo exatamente o mesmo filtro de lojas críticas do acumulado (`ADT > 40 min`, `Extremes > 20%`, `Exceptions > 50%`).
+  - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
+  - Base histórica consolidada com **116 dias** (última data: `2026-12-10`).
 - **Estado atual do código**:
-  - Base de dados 100% atualizada e reconciliada até 2026-12-10.
-  - Rotina diária das 22h00 ativa e operando de forma autônoma.
-  - Site em produção atualizado: https://adt-extr-exceptions.pages.dev/
+  - Base de dados 100% atualizada e reconciliada até `2026-12-10`.
+  - Cards críticos exibindo Acumulado + Semana Atual lado a lado.
+  - Agendamento local no notebook (`MURILOPORTO`) **Desativado**; execução automática às 22h00 operando pelo desktop dedicado.
+  - Site em produção: https://adt-extr-exceptions.pages.dev/
 - **Qual é o próximo passo exato**:
-  - Próxima execução automática agendada para amanhã às 22h00 via Agendador de Tarefas do Windows (Tarefa: `Dominos_PWR_Varredura_Diaria`).
+  - Acompanhar a próxima execução automática pelo desktop às 22h00.
 
 ---
 
