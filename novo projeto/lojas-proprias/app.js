@@ -1852,6 +1852,17 @@ document.addEventListener('DOMContentLoaded', () => {
             rawData.adt.weeks[prevWeek].forEach(r => { prevWeekMap[r.storeId] = r; });
         }
 
+        const excAcumMap = {};
+        ((rawData.exceptions && rawData.exceptions.acumulado) || []).forEach(r => { excAcumMap[r.storeId] = r; });
+        const excCurrWeekMap = {};
+        if (currWeek && rawData.exceptions && rawData.exceptions.weeks && rawData.exceptions.weeks[currWeek]) {
+            rawData.exceptions.weeks[currWeek].forEach(r => { excCurrWeekMap[r.storeId] = r; });
+        }
+        const excPrevWeekMap = {};
+        if (prevWeek && rawData.exceptions && rawData.exceptions.weeks && rawData.exceptions.weeks[prevWeek]) {
+            rawData.exceptions.weeks[prevWeek].forEach(r => { excPrevWeekMap[r.storeId] = r; });
+        }
+
         // Identificar Consultor / Coordenador selecionado
         const consSelect = document.getElementById('filter-consultant');
         const consLabelEl = document.querySelector('label[for="filter-consultant"]');
@@ -1875,15 +1886,36 @@ document.addEventListener('DOMContentLoaded', () => {
         const endDay = (latestParts.length === 3) ? latestParts[2] : '--';
         const periodLabel = (endDay === '01') ? `Dia 01 de ${monthName}` : `01 a ${endDay} de ${monthName}`;
 
-        // Calcular evolução da carteira (Semana Atual vs Semana Anterior)
+        // Badges conforme regras de tempo (nunca dá ✅ se ainda estiver acima da regra!)
+        const getAdtBadge = (v) => (v < 25 ? '✅' : (v <= 31 ? '⚠️' : (v <= 40 ? '🟡' : '🔴')));
+        const getExtBadge = (pct) => (pct < 2 ? '✅' : (pct < 10 ? '⚠️' : (pct <= 20 ? '🟡' : '🔴')));
+        const getExcBadge = (pct) => (pct < 10 ? '✅' : (pct < 25 ? '⚠️' : (pct <= 40 ? '🟡' : '🔴')));
+
+        const formatDeltaTxt = (cur, prev, unit) => {
+            if (cur === null || prev === null) return '';
+            const diff = cur - prev;
+            if (Math.abs(diff) < 0.05) return 'estável vs sem. ant.';
+            return diff < 0
+                ? `${diff.toFixed(1)}${unit} vs sem. ant.`
+                : `+${diff.toFixed(1)}${unit} vs sem. ant.`;
+        };
+
+        // Calcular evolução da carteira e listas críticas (ADT e Service Exceptions)
         let currOrders = 0, currAdtW = 0, currExtW = 0;
         let prevOrders = 0, prevAdtW = 0, prevExtW = 0;
+        let currDelv = 0, currExcCnt = 0;
+        let prevDelv = 0, prevExcCnt = 0;
+
         const extremos40 = [];
         const superior31 = [];
+        const excCritico40 = [];
+        const excAlerta10 = [];
 
         storeIds.forEach(sid => {
             const st = rawData.stores[sid];
             if (!st) return;
+            const cleanName = st.name.replace(/domino[s]?'?\s*/gi, '').trim();
+
             const cW = currWeekMap[sid];
             if (cW && cW.orders > 0) {
                 currOrders += cW.orders;
@@ -1897,30 +1929,48 @@ document.addEventListener('DOMContentLoaded', () => {
                 prevExtW += (pW.extreme || 0) * pW.orders;
             }
             const ac = acumMap[sid];
-            if (!ac || !ac.adt) return;
-            const item = {
-                id: sid,
-                name: st.name.replace(/domino[s]?'?\s*/gi, '').trim(),
-                adt: ac.adt,
-                ext: ac.extreme || 0,
-                semCurr: (cW && cW.adt > 0) ? cW.adt : null,
-                semPrev: (pW && pW.adt > 0) ? pW.adt : null
-            };
-            if (ac.adt > 40) extremos40.push(item);
-            else if (ac.adt > 31) superior31.push(item);
+            if (ac && ac.adt) {
+                const item = {
+                    id: sid,
+                    name: cleanName,
+                    adt: ac.adt,
+                    ext: ac.extreme || 0,
+                    semCurr: (cW && cW.adt > 0) ? cW.adt : null,
+                    semPrev: (pW && pW.adt > 0) ? pW.adt : null
+                };
+                if (ac.adt > 40) extremos40.push(item);
+                else if (ac.adt > 31) superior31.push(item);
+            }
+
+            const ecW = excCurrWeekMap[sid];
+            if (ecW && ecW.delvOrders > 0) {
+                currDelv += ecW.delvOrders;
+                currExcCnt += ecW.exceptionsCount || 0;
+            }
+            const epW = excPrevWeekMap[sid];
+            if (epW && epW.delvOrders > 0) {
+                prevDelv += epW.delvOrders;
+                prevExcCnt += epW.exceptionsCount || 0;
+            }
+            const eAc = excAcumMap[sid];
+            if (eAc && eAc.exceptions > 0) {
+                const excPct = eAc.exceptions * 100;
+                const eItem = {
+                    id: sid,
+                    name: cleanName,
+                    excPct,
+                    semCurr: (ecW && ecW.delvOrders > 0) ? (ecW.exceptions * 100) : null,
+                    semPrev: (epW && epW.delvOrders > 0) ? (epW.exceptions * 100) : null
+                };
+                if (excPct > 40) excCritico40.push(eItem);
+                else if (excPct >= 10) excAlerta10.push(eItem);
+            }
         });
 
         extremos40.sort((a, b) => b.adt - a.adt);
         superior31.sort((a, b) => b.adt - a.adt);
-
-        const formatDeltaAdt = (cur, prev) => {
-            if (cur === null || prev === null) return '';
-            const diff = cur - prev;
-            if (Math.abs(diff) < 0.05) return '➖ estável vs sem. ant.';
-            return diff < 0
-                ? `✅ ${diff.toFixed(1)}m vs sem. ant.`
-                : `🔴 +${diff.toFixed(1)}m vs sem. ant.`;
-        };
+        excCritico40.sort((a, b) => b.excPct - a.excPct);
+        excAlerta10.sort((a, b) => b.excPct - a.excPct);
 
         const lines = [];
         lines.push('Bom dia a todos!!!');
@@ -1934,46 +1984,73 @@ document.addEventListener('DOMContentLoaded', () => {
             const avgPrevAdt = prevAdtW / prevOrders;
             const avgCurrExt = (currExtW / currOrders) * 100;
             const avgPrevExt = (prevExtW / prevOrders) * 100;
-            const dExt = avgCurrExt - avgPrevExt;
-            const extTrend = Math.abs(dExt) < 0.05
-                ? '➖ estável'
-                : (dExt < 0 ? `✅ ${dExt.toFixed(1)} p.p.` : `🔴 +${dExt.toFixed(1)} p.p.`);
+
             lines.push(`📊 *Evolução da Carteira (Sem. ${currWeek} vs Sem. ${prevWeek}):*`);
-            lines.push(`• ADT: ${avgCurrAdt.toFixed(1)}m (${formatDeltaAdt(avgCurrAdt, avgPrevAdt)})`);
-            lines.push(`• Extremes: ${avgCurrExt.toFixed(1)}% (${extTrend} vs sem. ant.)`);
+            lines.push(`• ADT: ${avgCurrAdt.toFixed(1)}m ${getAdtBadge(avgCurrAdt)} (${formatDeltaTxt(avgCurrAdt, avgPrevAdt, 'm')})`);
+            lines.push(`• Extremes: ${avgCurrExt.toFixed(1)}% ${getExtBadge(avgCurrExt)} (${formatDeltaTxt(avgCurrExt, avgPrevExt, ' p.p.')})`);
+            if (currDelv > 0 && prevDelv > 0) {
+                const avgCurrExc = (currExcCnt / currDelv) * 100;
+                const avgPrevExc = (prevExcCnt / prevDelv) * 100;
+                lines.push(`• Service Exceptions: ${avgCurrExc.toFixed(1)}% ${getExcBadge(avgCurrExc)} (${formatDeltaTxt(avgCurrExc, avgPrevExc, ' p.p.')})`);
+            }
             lines.push('');
         }
 
-        lines.push('Pessoal, reforço a necessidade de atenção total aos resultados de ADT e EXTREMOS.');
+        lines.push('Pessoal, reforço a necessidade de atenção total aos resultados de ADT, EXTREMOS e SERVICE EXCEPTIONS.');
         lines.push('');
-        lines.push('Peço foco especial nas lojas que estão com ADT superior a 31 minutos e, principalmente, nas lojas com ADT extremo (acima de 40 minutos) ⚠️');
+        lines.push('Peço foco especial nas lojas fora das regras de tempo (acima de 31/40 min) e com Service Exceptions acima de 10% ⚠️');
         lines.push('');
 
-        const formatStoreLine = (emoji, it) => {
-            const semPart = it.semCurr !== null
-                ? ` | Sem: ${it.semCurr.toFixed(1)}m${it.semPrev !== null ? ` (${formatDeltaAdt(it.semCurr, it.semPrev)})` : ''}`
-                : ' | Sem: --';
+        const formatAdtLine = (emoji, it) => {
+            let semPart = ' | Sem: --';
+            if (it.semCurr !== null) {
+                const badge = getAdtBadge(it.semCurr);
+                const delta = it.semPrev !== null ? ` (${formatDeltaTxt(it.semCurr, it.semPrev, 'm')})` : '';
+                semPart = ` | Sem: ${it.semCurr.toFixed(1)}m ${badge}${delta}`;
+            }
             return `* ${emoji} ${it.id} - ${it.name}: ${it.adt.toFixed(1)}m (Extremes: ${(it.ext * 100).toFixed(1)}%)${semPart}`;
+        };
+
+        const formatExcLine = (emoji, it) => {
+            let semPart = ' | Sem: --';
+            if (it.semCurr !== null) {
+                const badge = getExcBadge(it.semCurr);
+                const delta = it.semPrev !== null ? ` (${formatDeltaTxt(it.semCurr, it.semPrev, ' p.p.')})` : '';
+                semPart = ` | Sem: ${it.semCurr.toFixed(1)}% ${badge}${delta}`;
+            }
+            return `* ${emoji} ${it.id} - ${it.name}: ${it.excPct.toFixed(1)}%${semPart}`;
         };
 
         if (extremos40.length > 0) {
             lines.push(`🚨 Lojas com ADT Extremo (acima de 40 minutos) - ${extremos40.length}:`);
-            extremos40.forEach(it => lines.push(formatStoreLine('🔴', it)));
+            extremos40.forEach(it => lines.push(formatAdtLine('🔴', it)));
             lines.push('');
         }
 
         if (superior31.length > 0) {
             lines.push(`⚠️ Lojas com ADT Superior a 31 minutos - ${superior31.length}:`);
-            superior31.forEach(it => lines.push(formatStoreLine('🟡', it)));
+            superior31.forEach(it => lines.push(formatAdtLine('🟡', it)));
             lines.push('');
         }
 
-        if (extremos40.length === 0 && superior31.length === 0) {
-            lines.push('✅ Parabéns! Nenhuma loja com ADT acima de 31 minutos no acumulado.');
+        if (excCritico40.length > 0) {
+            lines.push(`🚫 Lojas com Service Exceptions Crítico (acima de 40%) - ${excCritico40.length}:`);
+            excCritico40.forEach(it => lines.push(formatExcLine('🔴', it)));
             lines.push('');
         }
 
-        lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esse indicador e garantir uma melhor experiência aos nossos clientes.');
+        if (excAlerta10.length > 0) {
+            lines.push(`⚠️ Lojas com Service Exceptions Fora da Meta (10% a 40%) - ${excAlerta10.length}:`);
+            excAlerta10.forEach(it => lines.push(formatExcLine('🟡', it)));
+            lines.push('');
+        }
+
+        if (extremos40.length === 0 && superior31.length === 0 && excCritico40.length === 0 && excAlerta10.length === 0) {
+            lines.push('✅ Parabéns! Todas as lojas dentro das regras de ADT e Service Exceptions no acumulado.');
+            lines.push('');
+        }
+
+        lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esses indicadores e garantir uma melhor experiência aos nossos clientes.');
         lines.push('');
         lines.push('Conto com o apoio de todos 🍕');
         lines.push('');

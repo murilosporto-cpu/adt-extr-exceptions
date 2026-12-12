@@ -1,11 +1,10 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-12 09:54
+- **Data/Hora**: 2026-12-12 10:24
 - **O que foi feito**:
-  - Adicionado botão **Copiar WhatsApp** no cabeçalho dos painéis (**Franquias** e **Lojas Próprias**) para gerar e copiar com 1 clique a mensagem pronta para o WhatsApp, respeitando o Consultor/Coordenador selecionado.
-  - Mensagem inclui: evolução ponderada da carteira (Semana Atual vs Semana Anterior), listas dinâmicas de lojas no acumulado (`> 40m` e `> 31m`) com evolução individual vs semana anterior, e bloco de metas.
-  - Também aplicada a coluna da semana atual nos cards críticos da aba Semanal.
+  - Refinada a regra de sinalização na mensagem do botão **Copiar WhatsApp** (Franquias e Lojas Próprias): lojas e carteira só recebem `✅` quando estão dentro da meta ideal (`ADT < 25m`, `Extremes < 2%`, `Service Exceptions < 10%`); caso contrário, recebem `⚠️`, `🟡` ou `🔴` mesmo quando melhoraram em relação à semana anterior.
+  - Adicionado **Service Exceptions** na **Evolução da Carteira** e nas seções de lojas fora da meta (`> 40%` crítico e `10% a 40%` alerta) da mensagem WhatsApp.
   - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até `2026-12-10` (116 dias).
