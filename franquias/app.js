@@ -1915,6 +1915,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const superior31 = [];
         const excCritico40 = [];
         const excAlerta10 = [];
+        const lojasNaMeta = [];
+        let lojasComDadosCount = 0;
 
         storeIds.forEach(sid => {
             const st = rawData.stores[sid];
@@ -1934,6 +1936,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 prevExtW += (pW.extreme || 0) * pW.orders;
             }
             const ac = acumMap[sid];
+            const eAc = excAcumMap[sid];
+            if ((ac && ac.adt) || (eAc && eAc.delvOrders > 0)) {
+                lojasComDadosCount++;
+            }
             if (ac && ac.adt) {
                 const item = {
                     id: sid,
@@ -1957,7 +1963,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 prevDelv += epW.delvOrders;
                 prevExcCnt += epW.exceptionsCount || 0;
             }
-            const eAc = excAcumMap[sid];
             if (eAc && eAc.exceptions > 0) {
                 const excPct = eAc.exceptions * 100;
                 const eItem = {
@@ -1970,12 +1975,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (excPct > 40) excCritico40.push(eItem);
                 else if (excPct >= 10) excAlerta10.push(eItem);
             }
+            const adtOk = !ac || !ac.adt || ac.adt <= 31;
+            const excOk = !eAc || (eAc.exceptions * 100) < 10;
+            if (ac && ac.adt && adtOk && excOk) {
+                lojasNaMeta.push({
+                    id: sid,
+                    name: cleanName,
+                    adt: ac.adt,
+                    ext: ac.extreme || 0,
+                    excPct: eAc ? (eAc.exceptions * 100) : 0,
+                    semCurr: (cW && cW.adt > 0) ? cW.adt : null,
+                    semPrev: (pW && pW.adt > 0) ? pW.adt : null
+                });
+            }
         });
 
         extremos40.sort((a, b) => b.adt - a.adt);
         superior31.sort((a, b) => b.adt - a.adt);
         excCritico40.sort((a, b) => b.excPct - a.excPct);
         excAlerta10.sort((a, b) => b.excPct - a.excPct);
+        lojasNaMeta.sort((a, b) => a.adt - b.adt);
 
         const lines = [];
         lines.push('Bom dia a todos!!!');
@@ -2059,12 +2078,34 @@ document.addEventListener('DOMContentLoaded', () => {
             lines.push('');
         }
 
+            if (selectedFranq && lojasComDadosCount >= 2 && lojasNaMeta.length > 0) {
+                lines.push(`✅ Lojas Dentro das Regras - ${lojasNaMeta.length}:`);
+                lojasNaMeta.forEach(it => {
+                    const semPart = it.semCurr !== null
+                        ? ` | Sem: ${it.semCurr.toFixed(1)}m ${getAdtBadge(it.semCurr)}${it.semPrev !== null ? ` (${formatDeltaTxt(it.semCurr, it.semPrev, 'm')})` : ''}`
+                        : ' | Sem: --';
+                    lines.push(`* ✅ ${it.id} - ${it.name}: ${it.adt.toFixed(1)}m (Extremes: ${(it.ext * 100).toFixed(1)}% | Except.: ${it.excPct.toFixed(1)}%)${semPart}`);
+                });
+                lines.push('');
+            }
+
             lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esse indicador e garantir uma melhor experiência aos nossos clientes.');
             lines.push('');
             lines.push('Conto com o apoio de todos 🍕');
         } else {
             lines.push('✅ Parabéns pelo resultado! Todas as lojas estão dentro das regras de ADT (abaixo de 31 min) e Service Exceptions (abaixo de 10%) no acumulado.');
             lines.push('');
+            if (lojasComDadosCount >= 2 && lojasNaMeta.length > 0) {
+                lines.push(`📊 *Desempenho por Loja (${lojasNaMeta.length} lojas):*`);
+                lojasNaMeta.forEach(it => {
+                    const semPart = it.semCurr !== null
+                        ? ` | Sem: ${it.semCurr.toFixed(1)}m ${getAdtBadge(it.semCurr)}${it.semPrev !== null ? ` (${formatDeltaTxt(it.semCurr, it.semPrev, 'm')})` : ''}`
+                        : ' | Sem: --';
+                    lines.push(`* ✅ ${it.id} - ${it.name}: ${it.adt.toFixed(1)}m (Extremes: ${(it.ext * 100).toFixed(1)}% | Except.: ${it.excPct.toFixed(1)}%)${semPart}`);
+                });
+                lines.push('');
+            }
+
             lines.push('Seguimos focados na manutenção desses tempos e na busca contínua pela meta ideal (ADT < 25 min e Extremes < 2%), garantindo sempre a melhor experiência aos nossos clientes.');
             lines.push('');
             lines.push('Continuem com o excelente trabalho 🍕👏');
