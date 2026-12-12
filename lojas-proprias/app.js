@@ -378,6 +378,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         // 2. Renderizar cabeçalhos e linhas
+        window.__lastFilteredStores = storesToShow;
         renderAdtTable(storesToShow);
         renderExceptionsTable(storesToShow);
         renderMonthly(storesToShow);
@@ -1828,6 +1829,192 @@ document.addEventListener('DOMContentLoaded', () => {
             input.value = '';
             input.focus();
         }
+    }
+
+    // ==========================================
+    // GERADOR DE MENSAGEM WHATSAPP (1 CLIQUE)
+    // ==========================================
+    function buildWhatsappMessage() {
+        if (!rawData || !rawData.adt) return '';
+        const storeIds = window.__lastFilteredStores || Object.keys(rawData.stores || {});
+        const weeks = rawData.weeks || [];
+        const currWeek = weeks.length >= 1 ? weeks[weeks.length - 1] : null;
+        const prevWeek = weeks.length >= 2 ? weeks[weeks.length - 2] : null;
+
+        const acumMap = {};
+        (rawData.adt.acumulado || []).forEach(r => { acumMap[r.storeId] = r; });
+        const currWeekMap = {};
+        if (currWeek && rawData.adt.weeks && rawData.adt.weeks[currWeek]) {
+            rawData.adt.weeks[currWeek].forEach(r => { currWeekMap[r.storeId] = r; });
+        }
+        const prevWeekMap = {};
+        if (prevWeek && rawData.adt.weeks && rawData.adt.weeks[prevWeek]) {
+            rawData.adt.weeks[prevWeek].forEach(r => { prevWeekMap[r.storeId] = r; });
+        }
+
+        // Identificar Consultor / Coordenador selecionado
+        const consSelect = document.getElementById('filter-consultant');
+        const consLabelEl = document.querySelector('label[for="filter-consultant"]');
+        const roleLabel = consLabelEl ? consLabelEl.textContent.trim() : 'Coordenador';
+        const selectedVal = consSelect ? consSelect.value : 'all';
+        const selectedName = (consSelect && selectedVal !== 'all')
+            ? consSelect.options[consSelect.selectedIndex].text.trim()
+            : null;
+
+        // Período do acumulado do mês mais recente
+        const MONTH_PT = {
+            '01': 'Janeiro', '02': 'Fevereiro', '03': 'Março', '04': 'Abril',
+            '05': 'Maio', '06': 'Junho', '07': 'Julho', '08': 'Agosto',
+            '09': 'Setembro', '10': 'Outubro', '11': 'Novembro', '12': 'Dezembro'
+        };
+        const latestDateStr = (rawData.backfillPeriod && rawData.backfillPeriod.latestDate)
+            ? rawData.backfillPeriod.latestDate
+            : (rawData.updatedAt ? rawData.updatedAt.slice(0, 10) : '');
+        const latestParts = latestDateStr.split('-');
+        const monthName = (latestParts.length === 3) ? (MONTH_PT[latestParts[1]] || 'Mês Atual') : 'Mês Atual';
+        const endDay = (latestParts.length === 3) ? latestParts[2] : '--';
+        const periodLabel = (endDay === '01') ? `Dia 01 de ${monthName}` : `01 a ${endDay} de ${monthName}`;
+
+        // Calcular evolução da carteira (Semana Atual vs Semana Anterior)
+        let currOrders = 0, currAdtW = 0, currExtW = 0;
+        let prevOrders = 0, prevAdtW = 0, prevExtW = 0;
+        const extremos40 = [];
+        const superior31 = [];
+
+        storeIds.forEach(sid => {
+            const st = rawData.stores[sid];
+            if (!st) return;
+            const cW = currWeekMap[sid];
+            if (cW && cW.orders > 0) {
+                currOrders += cW.orders;
+                currAdtW += (cW.adt || 0) * cW.orders;
+                currExtW += (cW.extreme || 0) * cW.orders;
+            }
+            const pW = prevWeekMap[sid];
+            if (pW && pW.orders > 0) {
+                prevOrders += pW.orders;
+                prevAdtW += (pW.adt || 0) * pW.orders;
+                prevExtW += (pW.extreme || 0) * pW.orders;
+            }
+            const ac = acumMap[sid];
+            if (!ac || !ac.adt) return;
+            const item = {
+                id: sid,
+                name: st.name.replace(/domino[s]?'?\s*/gi, '').trim(),
+                adt: ac.adt,
+                ext: ac.extreme || 0,
+                semCurr: (cW && cW.adt > 0) ? cW.adt : null,
+                semPrev: (pW && pW.adt > 0) ? pW.adt : null
+            };
+            if (ac.adt > 40) extremos40.push(item);
+            else if (ac.adt > 31) superior31.push(item);
+        });
+
+        extremos40.sort((a, b) => b.adt - a.adt);
+        superior31.sort((a, b) => b.adt - a.adt);
+
+        const formatDeltaAdt = (cur, prev) => {
+            if (cur === null || prev === null) return '';
+            const diff = cur - prev;
+            if (Math.abs(diff) < 0.05) return '➖ estável vs sem. ant.';
+            return diff < 0
+                ? `✅ ${diff.toFixed(1)}m vs sem. ant.`
+                : `🔴 +${diff.toFixed(1)}m vs sem. ant.`;
+        };
+
+        const lines = [];
+        lines.push('Bom dia a todos!!!');
+        lines.push('');
+        const scopeTag = selectedName ? ` | ${roleLabel}: ${selectedName}` : '';
+        lines.push(`Tempos de Serviço | ${periodLabel} na coluna acumulado${scopeTag}`);
+        lines.push('');
+
+        if (currOrders > 0 && prevOrders > 0) {
+            const avgCurrAdt = currAdtW / currOrders;
+            const avgPrevAdt = prevAdtW / prevOrders;
+            const avgCurrExt = (currExtW / currOrders) * 100;
+            const avgPrevExt = (prevExtW / prevOrders) * 100;
+            const dExt = avgCurrExt - avgPrevExt;
+            const extTrend = Math.abs(dExt) < 0.05
+                ? '➖ estável'
+                : (dExt < 0 ? `✅ ${dExt.toFixed(1)} p.p.` : `🔴 +${dExt.toFixed(1)} p.p.`);
+            lines.push(`📊 *Evolução da Carteira (Sem. ${currWeek} vs Sem. ${prevWeek}):*`);
+            lines.push(`• ADT: ${avgCurrAdt.toFixed(1)}m (${formatDeltaAdt(avgCurrAdt, avgPrevAdt)})`);
+            lines.push(`• Extremes: ${avgCurrExt.toFixed(1)}% (${extTrend} vs sem. ant.)`);
+            lines.push('');
+        }
+
+        lines.push('Pessoal, reforço a necessidade de atenção total aos resultados de ADT e EXTREMOS.');
+        lines.push('');
+        lines.push('Peço foco especial nas lojas que estão com ADT superior a 31 minutos e, principalmente, nas lojas com ADT extremo (acima de 40 minutos) ⚠️');
+        lines.push('');
+
+        const formatStoreLine = (emoji, it) => {
+            const semPart = it.semCurr !== null
+                ? ` | Sem: ${it.semCurr.toFixed(1)}m${it.semPrev !== null ? ` (${formatDeltaAdt(it.semCurr, it.semPrev)})` : ''}`
+                : ' | Sem: --';
+            return `* ${emoji} ${it.id} - ${it.name}: ${it.adt.toFixed(1)}m (Extremes: ${(it.ext * 100).toFixed(1)}%)${semPart}`;
+        };
+
+        if (extremos40.length > 0) {
+            lines.push(`🚨 Lojas com ADT Extremo (acima de 40 minutos) - ${extremos40.length}:`);
+            extremos40.forEach(it => lines.push(formatStoreLine('🔴', it)));
+            lines.push('');
+        }
+
+        if (superior31.length > 0) {
+            lines.push(`⚠️ Lojas com ADT Superior a 31 minutos - ${superior31.length}:`);
+            superior31.forEach(it => lines.push(formatStoreLine('🟡', it)));
+            lines.push('');
+        }
+
+        if (extremos40.length === 0 && superior31.length === 0) {
+            lines.push('✅ Parabéns! Nenhuma loja com ADT acima de 31 minutos no acumulado.');
+            lines.push('');
+        }
+
+        lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esse indicador e garantir uma melhor experiência aos nossos clientes.');
+        lines.push('');
+        lines.push('Conto com o apoio de todos 🍕');
+        lines.push('');
+        lines.push('Apenas para Recordar:');
+        lines.push('');
+        lines.push('ADT IDEAL = 25 MINUTOS');
+        lines.push('EXTREMES = 2%');
+        lines.push('LOAD TIME = 2:59 MINUTOS');
+        lines.push('WAIT TIME = 5 MINUTOS');
+        lines.push('OTD = 15 MINUTOS');
+        lines.push('EXCEPTIONS = ABAIXO DE 10%');
+
+        return lines.join('\n');
+    }
+
+    const btnCopyWhatsapp = document.getElementById('btn-copy-whatsapp');
+    if (btnCopyWhatsapp) {
+        btnCopyWhatsapp.addEventListener('click', async () => {
+            const msg = buildWhatsappMessage();
+            if (!msg) return;
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(msg);
+                } else {
+                    const ta = document.createElement('textarea');
+                    ta.value = msg;
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(ta);
+                }
+                const origText = btnCopyWhatsapp.textContent;
+                btnCopyWhatsapp.textContent = '✅ Copiado!';
+                setTimeout(() => { btnCopyWhatsapp.textContent = origText; }, 2500);
+            } catch (e) {
+                console.error('Erro ao copiar mensagem WhatsApp:', e);
+                alert('Não foi possível copiar automaticamente.');
+            }
+        });
     }
 
     if (enterBtn) {

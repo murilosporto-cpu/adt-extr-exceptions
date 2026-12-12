@@ -1,14 +1,15 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-12 09:35
+- **Data/Hora**: 2026-12-12 09:54
 - **O que foi feito**:
-  - Adicionada a coluna da **semana atual** (`Sem. XX a XX`) nos cards críticos da aba Semanal (**Média ADT**, **Extremes %** e **Service Exceptions %**) em Franquias e Lojas Próprias (`app.js` e `styles.css`), mantendo exatamente o mesmo filtro de lojas críticas do acumulado (`ADT > 40 min`, `Extremes > 20%`, `Exceptions > 50%`).
+  - Adicionado botão **Copiar WhatsApp** no cabeçalho dos painéis (**Franquias** e **Lojas Próprias**) para gerar e copiar com 1 clique a mensagem pronta para o WhatsApp, respeitando o Consultor/Coordenador selecionado.
+  - Mensagem inclui: evolução ponderada da carteira (Semana Atual vs Semana Anterior), listas dinâmicas de lojas no acumulado (`> 40m` e `> 31m`) com evolução individual vs semana anterior, e bloco de metas.
+  - Também aplicada a coluna da semana atual nos cards críticos da aba Semanal.
   - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
-  - Base histórica consolidada com **116 dias** (última data: `2026-12-10`).
 - **Estado atual do código**:
-  - Base de dados 100% atualizada e reconciliada até `2026-12-10`.
-  - Cards críticos exibindo Acumulado + Semana Atual lado a lado.
+  - Base de dados 100% atualizada e reconciliada até `2026-12-10` (116 dias).
+  - Botão **Copiar WhatsApp** e cards críticos (Acumulado + Semana Atual) operacionais em Franquias e Lojas Próprias.
   - Agendamento local no notebook (`MURILOPORTO`) **Desativado**; execução automática às 22h00 operando pelo desktop dedicado.
   - Site em produção: https://adt-extr-exceptions.pages.dev/
 - **Qual é o próximo passo exato**:
