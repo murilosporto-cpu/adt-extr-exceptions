@@ -1,12 +1,12 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-12 10:57
+- **Data/Hora**: 2026-12-12 18:55
 - **O que foi feito**:
-  - Adicionada visibilidade individual das lojas na meta na mensagem do botão **Copiar WhatsApp** quando o franqueado (ou filtro) possui **2 ou mais lojas**:
-    - Se todas as lojas estão dentro das regras (`>= 2` lojas): exibe `📊 *Desempenho por Loja (N lojas):*` com ADT, Extremes, Service Exceptions e Semana Atual de cada loja.
-    - Se o franqueado selecionado (`>= 2` lojas) tem cenário misto (algumas fora e outras dentro): exibe também `✅ Lojas Dentro das Regras - N:` para dar visibilidade completa da rede dele.
-  - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
+  - Atualizada a carteira de lojas por consultor de Franquias a partir de `franquias/lojas por consultor dez 26.xlsx`:
+    - **51 lojas** atualizadas com nova alocação de consultor/status (`FERNANDO NETO` redistribuído para `MARÍLIA`, ajustes entre `MARÍLIA`, `MUNIZ`, `ALAN`, `LEANDRO`, `MURILO`, `ERICK APARECIDO` e `PRISCILA`).
+    - **5 novas lojas ativas** adicionadas (`19971`, `19975`, `19976`, `19980`, `19937`), totalizando **201 lojas** em `franquias/stores_mapping.json`.
+  - Painéis recalculados via `atualizar_painel.py` e sincronizados com `novo projeto/`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até `2026-12-10` (116 dias).
   - Botão **Copiar WhatsApp** e cards críticos (Acumulado + Semana Atual) operacionais em Franquias e Lojas Próprias.
