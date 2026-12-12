@@ -1863,13 +1863,18 @@ document.addEventListener('DOMContentLoaded', () => {
             rawData.exceptions.weeks[prevWeek].forEach(r => { excPrevWeekMap[r.storeId] = r; });
         }
 
-        // Identificar Consultor / Coordenador selecionado
+        // Identificar Consultor / Coordenador e Franqueado selecionados
         const consSelect = document.getElementById('filter-consultant');
         const consLabelEl = document.querySelector('label[for="filter-consultant"]');
         const roleLabel = consLabelEl ? consLabelEl.textContent.trim() : 'Consultor';
         const selectedVal = consSelect ? consSelect.value : 'all';
         const selectedName = (consSelect && selectedVal !== 'all')
             ? consSelect.options[consSelect.selectedIndex].text.trim()
+            : null;
+
+        const franqSelect = document.getElementById('filter-franchisee');
+        const selectedFranq = (franqSelect && franqSelect.value !== 'all')
+            ? franqSelect.options[franqSelect.selectedIndex].text.trim()
             : null;
 
         // Período do acumulado do mês mais recente
@@ -1975,7 +1980,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const lines = [];
         lines.push('Bom dia a todos!!!');
         lines.push('');
-        const scopeTag = selectedName ? ` | ${roleLabel}: ${selectedName}` : '';
+        let scopeTag = selectedName ? ` | ${roleLabel}: ${selectedName}` : '';
+        if (selectedFranq) scopeTag += ` | Franqueado: ${selectedFranq}`;
         lines.push(`Tempos de Serviço | ${periodLabel} na coluna acumulado${scopeTag}`);
         lines.push('');
 
@@ -1996,10 +2002,12 @@ document.addEventListener('DOMContentLoaded', () => {
             lines.push('');
         }
 
-        lines.push('Pessoal, reforço a necessidade de atenção total aos resultados de ADT, EXTREMOS e SERVICE EXCEPTIONS.');
-        lines.push('');
-        lines.push('Peço foco especial nas lojas fora das regras de tempo (acima de 31/40 min) e com Service Exceptions acima de 10% ⚠️');
-        lines.push('');
+        const hasOffenders = (
+            extremos40.length > 0 ||
+            superior31.length > 0 ||
+            excCritico40.length > 0 ||
+            excAlerta10.length > 0
+        );
 
         const formatAdtLine = (emoji, it) => {
             let semPart = ' | Sem: --';
@@ -2020,6 +2028,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             return `* ${emoji} ${it.id} - ${it.name}: ${it.excPct.toFixed(1)}%${semPart}`;
         };
+
+        if (hasOffenders) {
+            lines.push('Pessoal, reforço a necessidade de atenção total aos resultados de ADT, EXTREMOS e SERVICE EXCEPTIONS.');
+            lines.push('');
+            lines.push('Peço foco especial nas lojas fora das regras de tempo (acima de 31/40 min) e com Service Exceptions acima de 10% ⚠️');
+            lines.push('');
 
         if (extremos40.length > 0) {
             lines.push(`🚨 Lojas com ADT Extremo (acima de 40 minutos) - ${extremos40.length}:`);
@@ -2045,14 +2059,16 @@ document.addEventListener('DOMContentLoaded', () => {
             lines.push('');
         }
 
-        if (extremos40.length === 0 && superior31.length === 0 && excCritico40.length === 0 && excAlerta10.length === 0) {
-            lines.push('✅ Parabéns! Todas as lojas dentro das regras de ADT e Service Exceptions no acumulado.');
+            lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esse indicador e garantir uma melhor experiência aos nossos clientes.');
             lines.push('');
+            lines.push('Conto com o apoio de todos 🍕');
+        } else {
+            lines.push('✅ Parabéns pelo resultado! Todas as lojas estão dentro das regras de ADT (abaixo de 31 min) e Service Exceptions (abaixo de 10%) no acumulado.');
+            lines.push('');
+            lines.push('Seguimos focados na manutenção desses tempos e na busca contínua pela meta ideal (ADT < 25 min e Extremes < 2%), garantindo sempre a melhor experiência aos nossos clientes.');
+            lines.push('');
+            lines.push('Continuem com o excelente trabalho 🍕👏');
         }
-
-        lines.push('Precisamos atuar rapidamente nos planos de ação para recuperar esses indicadores e garantir uma melhor experiência aos nossos clientes.');
-        lines.push('');
-        lines.push('Conto com o apoio de todos 🍕');
         lines.push('');
         lines.push('Apenas para Recordar:');
         lines.push('');

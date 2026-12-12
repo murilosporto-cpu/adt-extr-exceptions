@@ -1,10 +1,12 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-12 10:24
+- **Data/Hora**: 2026-12-12 10:52
 - **O que foi feito**:
-  - Refinada a regra de sinalização na mensagem do botão **Copiar WhatsApp** (Franquias e Lojas Próprias): lojas e carteira só recebem `✅` quando estão dentro da meta ideal (`ADT < 25m`, `Extremes < 2%`, `Service Exceptions < 10%`); caso contrário, recebem `⚠️`, `🟡` ou `🔴` mesmo quando melhoraram em relação à semana anterior.
-  - Adicionado **Service Exceptions** na **Evolução da Carteira** e nas seções de lojas fora da meta (`> 40%` crítico e `10% a 40%` alerta) da mensagem WhatsApp.
+  - Refinada a lógica do botão **Copiar WhatsApp** (Franquias e Lojas Próprias) para diferenciar automaticamente os dois cenários:
+    - Quando **há lojas fora das regras**: mantém o alerta de atenção e plano de ação de recuperação.
+    - Quando **todas as lojas estão dentro das regras** (`ADT <= 31m` e `Exceptions < 10%`): envia mensagem de **parabéns e manutenção dos tempos**, removendo o texto contraditório de cobrança.
+  - Adicionado também o nome do **Franqueado** no cabeçalho da mensagem quando o filtro de franqueado é utilizado.
   - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até `2026-12-10` (116 dias).
