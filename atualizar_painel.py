@@ -265,32 +265,21 @@ def gerar_painel(mapping, daily_data, backfill_list, is_corp=False):
     if 'adt' not in monthly_data: monthly_data['adt'] = {}
     if 'exceptions' not in monthly_data: monthly_data['exceptions'] = {}
     
-    # 1. Consolidar Setembro completo (01 a 30 de Setembro)
-    set_days = [d for d in ALL_DAYS if d.startswith('2026-09-')]
-    if set_days:
-        adt_set, exc_set = calcular_metricas_dias(target_ids, daily_data, set_days)
-        monthly_data['adt']['set'] = adt_set
-        monthly_data['exceptions']['set'] = exc_set
-        if 'set' not in monthly_data['months']:
-            monthly_data['months'].append('set')
-            
-    # 2. Consolidar Outubro completo (01 a 31 de Outubro)
-    out_days = [d for d in ALL_DAYS if d.startswith('2026-10-')]
-    if out_days:
-        adt_out, exc_out = calcular_metricas_dias(target_ids, daily_data, out_days)
-        monthly_data['adt']['out'] = adt_out
-        monthly_data['exceptions']['out'] = exc_out
-        if 'out' not in monthly_data['months']:
-            monthly_data['months'].append('out')
-
-    # 3. Consolidar Novembro em andamento (a partir do dia 01 de Novembro)
-    nov_days = [d for d in ALL_DAYS if d.startswith('2026-11-')]
-    if nov_days:
-        adt_nov, exc_nov = calcular_metricas_dias(target_ids, daily_data, nov_days)
-        monthly_data['adt']['nov'] = adt_nov
-        monthly_data['exceptions']['nov'] = exc_nov
-        if 'nov' not in monthly_data['months']:
-            monthly_data['months'].append('nov')
+    # Consolidar meses de Setembro a Dezembro a partir das planilhas diarias
+    meses_dinamicos = [
+        ('2026-09-', 'set'),
+        ('2026-10-', 'out'),
+        ('2026-11-', 'nov'),
+        ('2026-12-', 'dez'),
+    ]
+    for prefix, mes_key in meses_dinamicos:
+        m_days = [d for d in ALL_DAYS if d.startswith(prefix)]
+        if m_days:
+            adt_m, exc_m = calcular_metricas_dias(target_ids, daily_data, m_days)
+            monthly_data['adt'][mes_key] = adt_m
+            monthly_data['exceptions'][mes_key] = exc_m
+            if mes_key not in monthly_data['months']:
+                monthly_data['months'].append(mes_key)
             
     # Salvar historico mensal atualizado
     with open(hist_file, 'w', encoding='utf-8') as f:
