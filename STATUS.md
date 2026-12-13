@@ -1,19 +1,20 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-12 18:55
+- **Data/Hora**: 2026-12-12 22:05 (Execução Automática Agendada - 22h00)
 - **O que foi feito**:
-  - Atualizada a carteira de lojas por consultor de Franquias a partir de `franquias/lojas por consultor dez 26.xlsx`:
-    - **51 lojas** atualizadas com nova alocação de consultor/status (`FERNANDO NETO` redistribuído para `MARÍLIA`, ajustes entre `MARÍLIA`, `MUNIZ`, `ALAN`, `LEANDRO`, `MURILO`, `ERICK APARECIDO` e `PRISCILA`).
-    - **5 novas lojas ativas** adicionadas (`19971`, `19975`, `19976`, `19980`, `19937`), totalizando **201 lojas** em `franquias/stores_mapping.json`.
-  - Painéis recalculados via `atualizar_painel.py` e sincronizados com `novo projeto/`.
+  - Rotina de agendamento diário executada com sucesso.
+  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-11) e janela móvel de segurança de 10 dias.
+  - Base histórica consolidada com **117 dias** (última data: 2026-12-11).
+  - Métricas e relatórios reconciliados: `data.json`, `data.js` e cache-busting atualizados.
+  - Dados sincronizados para a pasta espelho `novo projeto/`.
+  - Publicação automática enviada para o GitHub e Cloudflare Pages via push na branch `main`.
 - **Estado atual do código**:
-  - Base de dados 100% atualizada e reconciliada até `2026-12-10` (116 dias).
-  - Botão **Copiar WhatsApp** e cards críticos (Acumulado + Semana Atual) operacionais em Franquias e Lojas Próprias.
-  - Agendamento local no notebook (`MURILOPORTO`) **Desativado**; execução automática às 22h00 operando pelo desktop dedicado.
-  - Site em produção: https://adt-extr-exceptions.pages.dev/
+  - Base de dados 100% atualizada e reconciliada até 2026-12-11.
+  - Rotina diária das 22h00 ativa e operando de forma autônoma.
+  - Site em produção atualizado: https://adt-extr-exceptions.pages.dev/
 - **Qual é o próximo passo exato**:
-  - Acompanhar a próxima execução automática pelo desktop às 22h00.
+  - Próxima execução automática agendada para amanhã às 22h00 via Agendador de Tarefas do Windows (Tarefa: `Dominos_PWR_Varredura_Diaria`).
 
 ---
 
