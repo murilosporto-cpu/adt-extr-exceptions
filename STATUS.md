@@ -1,14 +1,12 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-17 08:44
+- **Data/Hora**: 2026-12-17 16:07
 - **O que foi feito**:
-  - Aplicada regra de cores condicional na coluna da **semana atual** dentro dos cards críticos da aba Semanal (**Média ADT**, **Extremes %** e **Service Exceptions %**):
-    - **Verde**: semana atual melhor que o acumulado **e** abaixo do limite do card (`< 40m` ADT, `< 20%` Extremes, `< 50%` Exceptions).
-    - **Amarelo**: semana atual melhor que o acumulado, porém **ainda >= limite** do card.
-    - **Vermelho**: semana atual pior ou igual ao acumulado.
-  - Corrigido seletor CSS descendente em `.kpi-critical-item` para filho direto (`> span:last-child:not(.kpi-critical-vals)`).
-  - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
+  - Adicionado o novo consultor **`VICTOR MÁXIMO`** a partir de `franquias/lojas por consultor 17dez26 .xlsx`:
+    - **32 lojas** transferidas de `MARÍLIA` para **`VICTOR MÁXIMO`**.
+    - Preservado o ajuste manual do franqueado `Daniel Carvalho` na loja `19896`.
+  - Painéis recalculados (121 dias consolidados até `2026-12-15`), cache-busting renovado e arquivos sincronizados para `novo projeto/`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até 2026-12-15.
   - Rotina diária das 22h00 ativa e operando de forma autônoma.
