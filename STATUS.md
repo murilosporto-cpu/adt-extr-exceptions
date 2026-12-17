@@ -1,12 +1,14 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-17 07:22
+- **Data/Hora**: 2026-12-17 08:44
 - **O que foi feito**:
-  - Corrigidos os franqueados em `franquias/stores_mapping.json`:
-    - `19730` (DOMINOS CUIABA) e `19794` (DOMINOS CUIABA GOIABEIRAS): unificados em **`Cinara e Jorge`**.
-    - `19752` (DOMINOS PORTO VELHO): restaurado para **`Valdir`**.
-  - Painéis recalculados (121 dias consolidados até `2026-12-15`), cache-busting renovado e arquivos sincronizados para `novo projeto/`.
+  - Aplicada regra de cores condicional na coluna da **semana atual** dentro dos cards críticos da aba Semanal (**Média ADT**, **Extremes %** e **Service Exceptions %**):
+    - **Verde**: semana atual melhor que o acumulado **e** abaixo do limite do card (`< 40m` ADT, `< 20%` Extremes, `< 50%` Exceptions).
+    - **Amarelo**: semana atual melhor que o acumulado, porém **ainda >= limite** do card.
+    - **Vermelho**: semana atual pior ou igual ao acumulado.
+  - Corrigido seletor CSS descendente em `.kpi-critical-item` para filho direto (`> span:last-child:not(.kpi-critical-vals)`).
+  - Arquivos sincronizados para `novo projeto/` e cache-busting renovado via `atualizar_painel.py`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até 2026-12-15.
   - Rotina diária das 22h00 ativa e operando de forma autônoma.

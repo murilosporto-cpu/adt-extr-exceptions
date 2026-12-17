@@ -581,6 +581,12 @@ document.addEventListener('DOMContentLoaded', () => {
         // Filtrar e Ordenar
         const criticalAdt = rowsData.filter(r => r.adtVal > 40).sort((a, b) => b.adtVal - a.adtVal);
         const criticalExt = rowsData.filter(r => r.extVal > 0.20).sort((a, b) => b.extVal - a.extVal);
+        const getCriticalSemClass = (semVal, acumVal, limit) => {
+            if (!semVal || semVal <= 0) return 'kpi-sem-neutral';
+            if (semVal < acumVal && semVal < limit) return 'kpi-sem-green';
+            if (semVal < acumVal) return 'kpi-sem-yellow';
+            return 'kpi-sem-red';
+        };
 
         if (criticalAdt.length > 0) {
             let html = `
@@ -592,13 +598,15 @@ document.addEventListener('DOMContentLoaded', () => {
             criticalAdt.forEach(r => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
                 const wData = currentWeek && adtWeeksMap[currentWeek] ? adtWeeksMap[currentWeek][r.storeId] : null;
-                const semAdtText = (wData && wData.adt > 0) ? `${wData.adt.toFixed(1)}m` : '--';
+                const semAdtVal = (wData && wData.adt > 0) ? wData.adt : 0;
+                const semAdtText = semAdtVal > 0 ? `${semAdtVal.toFixed(1)}m` : '--';
+                const semCls = getCriticalSemClass(semAdtVal, r.adtVal, 40);
                 html += `
                     <div class="kpi-critical-item">
                         <span class="kpi-critical-name">${cleanName}</span>
                         <span class="kpi-critical-vals">
                             <span class="kpi-val-acum">${r.adtVal.toFixed(1)}m</span>
-                            <span class="kpi-val-sem">${semAdtText}</span>
+                            <span class="kpi-val-sem ${semCls}">${semAdtText}</span>
                         </span>
                     </div>
                 `;
@@ -620,13 +628,15 @@ document.addEventListener('DOMContentLoaded', () => {
             criticalExt.forEach(r => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
                 const wData = currentWeek && adtWeeksMap[currentWeek] ? adtWeeksMap[currentWeek][r.storeId] : null;
-                const semExtText = (wData && wData.extreme > 0) ? `${(wData.extreme * 100).toFixed(1)}%` : '--';
+                const semExtVal = (wData && wData.extreme > 0) ? wData.extreme : 0;
+                const semExtText = semExtVal > 0 ? `${(semExtVal * 100).toFixed(1)}%` : '--';
+                const semCls = getCriticalSemClass(semExtVal, r.extVal, 0.20);
                 html += `
                     <div class="kpi-critical-item">
                         <span class="kpi-critical-name">${cleanName}</span>
                         <span class="kpi-critical-vals">
                             <span class="kpi-val-acum">${(r.extVal * 100).toFixed(1)}%</span>
-                            <span class="kpi-val-sem">${semExtText}</span>
+                            <span class="kpi-val-sem ${semCls}">${semExtText}</span>
                         </span>
                     </div>
                 `;
@@ -956,13 +966,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 const cleanName = r.store.name.replace(/domino[s]?'?\s*/gi, '').trim();
                 const pctVal = r.excPct * 100;
                 const wData = currentExcWeek && excWeeksMap[currentExcWeek] ? excWeeksMap[currentExcWeek][r.storeId] : null;
-                const semExcText = (wData && wData.exceptions > 0) ? `${(wData.exceptions * 100).toFixed(1)}%` : '--';
+                const semExcVal = (wData && wData.exceptions > 0) ? wData.exceptions : 0;
+                const semExcText = semExcVal > 0 ? `${(semExcVal * 100).toFixed(1)}%` : '--';
+                const semCls = semExcVal <= 0
+                    ? 'kpi-sem-neutral'
+                    : (semExcVal < r.excPct && semExcVal < 0.50
+                        ? 'kpi-sem-green'
+                        : (semExcVal < r.excPct ? 'kpi-sem-yellow' : 'kpi-sem-red'));
                 html += `
                     <div class="kpi-critical-item">
                         <span class="kpi-critical-name">${cleanName}</span>
                         <span class="kpi-critical-vals">
                             <span class="kpi-val-acum">${pctVal.toFixed(1)}%</span>
-                            <span class="kpi-val-sem">${semExcText}</span>
+                            <span class="kpi-val-sem ${semCls}">${semExcText}</span>
                         </span>
                     </div>
                 `;

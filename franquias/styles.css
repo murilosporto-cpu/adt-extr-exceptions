@@ -641,14 +641,14 @@ tr:hover td {
     padding: 0.05rem 0;
 }
 
-.kpi-critical-item span:first-child {
+.kpi-critical-item > span:first-child {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 115px;
 }
 
-.kpi-critical-item span:last-child:not(.kpi-critical-vals) {
+.kpi-critical-item > span:last-child:not(.kpi-critical-vals) {
     color: var(--danger-color);
     font-size: 0.62rem;
     font-weight: 800;
@@ -682,6 +682,26 @@ tr:hover td {
 .kpi-val-sem {
     color: #1e40af;
     background-color: #dbeafe;
+}
+
+.kpi-val-sem.kpi-sem-green {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+.kpi-val-sem.kpi-sem-yellow {
+    color: #a16207;
+    background-color: #fef3c7;
+}
+
+.kpi-val-sem.kpi-sem-red {
+    color: var(--danger-color);
+    background-color: var(--danger-bg);
+}
+
+.kpi-val-sem.kpi-sem-neutral {
+    color: #64748b;
+    background-color: #f1f5f9;
 }
 
 /* Otimizações do PNG para visualização no Celular (Modo Exportação) */
@@ -720,11 +740,11 @@ tr:hover td {
     padding: 0.1rem 0 !important;
 }
 
-.export-mode .kpi-critical-item span:first-child {
+.export-mode .kpi-critical-item > span:first-child {
     max-width: 140px !important;
 }
 
-.export-mode .kpi-critical-item span:last-child:not(.kpi-critical-vals),
+.export-mode .kpi-critical-item > span:last-child:not(.kpi-critical-vals),
 .export-mode .kpi-val-acum,
 .export-mode .kpi-val-sem {
     font-size: 0.72rem !important;
