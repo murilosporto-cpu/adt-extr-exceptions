@@ -1,14 +1,12 @@
 # STATUS DO PROJETO - DOMINO'S PIZZA (CAFÉ COM PWR)
 
 ## 📌 Último Status / Onde Parou
-- **Data/Hora**: 2026-12-16 22:05 (Execução Automática Agendada - 22h00)
+- **Data/Hora**: 2026-12-17 07:22
 - **O que foi feito**:
-  - Rotina de agendamento diário executada com sucesso.
-  - Varredura retroativa e extração do portal PWR realizadas cobrindo o dia anterior (2026-12-15) e janela móvel de segurança de 10 dias.
-  - Base histórica consolidada com **121 dias** (última data: 2026-12-15).
-  - Métricas e relatórios reconciliados: `data.json`, `data.js` e cache-busting atualizados.
-  - Dados sincronizados para a pasta espelho `novo projeto/`.
-  - Publicação automática enviada para o GitHub e Cloudflare Pages via push na branch `main`.
+  - Corrigidos os franqueados em `franquias/stores_mapping.json`:
+    - `19730` (DOMINOS CUIABA) e `19794` (DOMINOS CUIABA GOIABEIRAS): unificados em **`Cinara e Jorge`**.
+    - `19752` (DOMINOS PORTO VELHO): restaurado para **`Valdir`**.
+  - Painéis recalculados (121 dias consolidados até `2026-12-15`), cache-busting renovado e arquivos sincronizados para `novo projeto/`.
 - **Estado atual do código**:
   - Base de dados 100% atualizada e reconciliada até 2026-12-15.
   - Rotina diária das 22h00 ativa e operando de forma autônoma.
