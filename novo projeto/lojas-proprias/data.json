@@ -159,87 +159,93 @@
     "23 a 29",
     "30 a 06",
     "07 a 13",
-    "14 a 17"
+    "14 a 18"
   ],
   "adt": {
     "acumulado": [
       {
-        "storeId": "19562",
-        "adt": 33.14,
-        "extreme": 0.212,
-        "orders": 1098
-      },
-      {
-        "storeId": "19515",
-        "adt": 27.3,
-        "extreme": 0.0932,
-        "orders": 2043
-      },
-      {
-        "storeId": "19704",
-        "adt": 25.44,
-        "extreme": 0.0476,
-        "orders": 2017
-      },
-      {
-        "storeId": "19720",
-        "adt": 38.46,
-        "extreme": 0.2687,
-        "orders": 828
+        "storeId": "19512",
+        "adt": 24.31,
+        "extreme": 0.0255,
+        "orders": 1455
       },
       {
         "storeId": "19504",
-        "adt": 25.94,
-        "extreme": 0.0923,
-        "orders": 1471
+        "adt": 26.34,
+        "extreme": 0.1019,
+        "orders": 1559
       },
       {
-        "storeId": "19518",
-        "adt": 22.96,
-        "extreme": 0.019,
-        "orders": 2574
+        "storeId": "19562",
+        "adt": 33.06,
+        "extreme": 0.201,
+        "orders": 1197
       },
       {
-        "storeId": "19508",
-        "adt": 27.75,
-        "extreme": 0.0499,
-        "orders": 1367
-      },
-      {
-        "storeId": "19844",
-        "adt": 24.42,
-        "extreme": 0.0235,
-        "orders": 1375
-      },
-      {
-        "storeId": "19714",
-        "adt": 23.76,
-        "extreme": 0.059,
-        "orders": 1545
+        "storeId": "19561",
+        "adt": 25.59,
+        "extreme": 0.0503,
+        "orders": 1141
       },
       {
         "storeId": "19505",
-        "adt": 22.71,
-        "extreme": 0.0097,
-        "orders": 1595
+        "adt": 22.69,
+        "extreme": 0.009,
+        "orders": 1710
       },
       {
-        "storeId": "19635",
-        "adt": 23.63,
-        "extreme": 0.0049,
-        "orders": 1108
-      },
-      {
-        "storeId": "19511",
-        "adt": 23.85,
-        "extreme": 0.0407,
-        "orders": 1765
+        "storeId": "19748",
+        "adt": 20.13,
+        "extreme": 0.0,
+        "orders": 823
       },
       {
         "storeId": "19526",
-        "adt": 23.02,
-        "extreme": 0.0148,
-        "orders": 1113
+        "adt": 22.84,
+        "extreme": 0.0138,
+        "orders": 1189
+      },
+      {
+        "storeId": "19515",
+        "adt": 27.46,
+        "extreme": 0.0972,
+        "orders": 2166
+      },
+      {
+        "storeId": "19518",
+        "adt": 23.0,
+        "extreme": 0.0191,
+        "orders": 2728
+      },
+      {
+        "storeId": "19560",
+        "adt": 33.57,
+        "extreme": 0.2612,
+        "orders": 2401
+      },
+      {
+        "storeId": "19704",
+        "adt": 25.73,
+        "extreme": 0.0528,
+        "orders": 2191
+      },
+      {
+        "storeId": "19844",
+        "adt": 24.59,
+        "extreme": 0.0244,
+        "orders": 1488
+      },
+      {
+        "storeId": "19665",
+        "adt": 27.35,
+        "extreme": 0.1397,
+        "orders": 1122
+      },
+      {
+        "storeId": "19509",
+        "adt": 31.21,
+        "extreme": 0.132,
+        "orders": 2040
       },
       {
         "storeId": "19507",
@@ -248,73 +254,55 @@
         "orders": 1016
       },
       {
+        "storeId": "19511",
+        "adt": 23.67,
+        "extreme": 0.0384,
+        "orders": 1880
+      },
+      {
+        "storeId": "19508",
+        "adt": 27.88,
+        "extreme": 0.0554,
+        "orders": 1578
+      },
+      {
+        "storeId": "19720",
+        "adt": 39.3,
+        "extreme": 0.2718,
+        "orders": 897
+      },
+      {
         "storeId": "19519",
-        "adt": 23.14,
-        "extreme": 0.0296,
-        "orders": 3579
-      },
-      {
-        "storeId": "19665",
-        "adt": 26.08,
-        "extreme": 0.1067,
-        "orders": 1040
-      },
-      {
-        "storeId": "19509",
-        "adt": 31.67,
-        "extreme": 0.1408,
-        "orders": 1889
+        "adt": 22.82,
+        "extreme": 0.0278,
+        "orders": 3816
       },
       {
         "storeId": "19894",
-        "adt": 24.6,
-        "extreme": 0.0387,
-        "orders": 1622
+        "adt": 24.87,
+        "extreme": 0.0412,
+        "orders": 1737
       },
       {
-        "storeId": "19512",
-        "adt": 24.44,
-        "extreme": 0.0262,
-        "orders": 1344
+        "storeId": "19635",
+        "adt": 23.63,
+        "extreme": 0.0045,
+        "orders": 1203
       },
       {
-        "storeId": "19561",
-        "adt": 25.28,
-        "extreme": 0.0455,
-        "orders": 1047
-      },
-      {
-        "storeId": "19560",
-        "adt": 33.74,
-        "extreme": 0.2615,
-        "orders": 2233
+        "storeId": "19714",
+        "adt": 23.76,
+        "extreme": 0.059,
+        "orders": 1545
       }
     ],
     "weeks": {
       "23 a 29": [
         {
-          "storeId": "19562",
-          "adt": 32.87,
-          "extreme": 0.2036,
-          "orders": 501
-        },
-        {
-          "storeId": "19515",
-          "adt": 25.32,
-          "extreme": 0.0116,
-          "orders": 801
-        },
-        {
-          "storeId": "19704",
-          "adt": 24.94,
-          "extreme": 0.0513,
-          "orders": 856
-        },
-        {
-          "storeId": "19720",
-          "adt": 24.11,
-          "extreme": 0.0664,
-          "orders": 327
+          "storeId": "19512",
+          "adt": 24.95,
+          "extreme": 0.0312,
+          "orders": 581
         },
         {
           "storeId": "19504",
@@ -323,28 +311,16 @@
           "orders": 598
         },
         {
-          "storeId": "19518",
-          "adt": 28.02,
-          "extreme": 0.1512,
-          "orders": 980
+          "storeId": "19562",
+          "adt": 32.87,
+          "extreme": 0.2036,
+          "orders": 501
         },
         {
-          "storeId": "19508",
-          "adt": 25.98,
-          "extreme": 0.0107,
-          "orders": 432
-        },
-        {
-          "storeId": "19844",
-          "adt": 28.34,
-          "extreme": 0.1396,
-          "orders": 536
-        },
-        {
-          "storeId": "19714",
-          "adt": 23.94,
-          "extreme": 0.04,
-          "orders": 660
+          "storeId": "19561",
+          "adt": 30.16,
+          "extreme": 0.1406,
+          "orders": 403
         },
         {
           "storeId": "19505",
@@ -353,28 +329,40 @@
           "orders": 683
         },
         {
-          "storeId": "19635",
-          "adt": 24.68,
-          "extreme": 0.0114,
-          "orders": 475
-        },
-        {
-          "storeId": "19511",
-          "adt": 23.74,
-          "extreme": 0.006,
-          "orders": 675
-        },
-        {
           "storeId": "19526",
           "adt": 25.02,
           "extreme": 0.0054,
           "orders": 452
         },
         {
-          "storeId": "19519",
-          "adt": 25.3,
-          "extreme": 0.0501,
-          "orders": 1381
+          "storeId": "19515",
+          "adt": 25.32,
+          "extreme": 0.0116,
+          "orders": 801
+        },
+        {
+          "storeId": "19518",
+          "adt": 28.02,
+          "extreme": 0.1512,
+          "orders": 980
+        },
+        {
+          "storeId": "19560",
+          "adt": 36.21,
+          "extreme": 0.3255,
+          "orders": 938
+        },
+        {
+          "storeId": "19704",
+          "adt": 24.94,
+          "extreme": 0.0513,
+          "orders": 856
+        },
+        {
+          "storeId": "19844",
+          "adt": 28.34,
+          "extreme": 0.1396,
+          "orders": 536
         },
         {
           "storeId": "19665",
@@ -389,54 +377,54 @@
           "orders": 779
         },
         {
+          "storeId": "19511",
+          "adt": 23.74,
+          "extreme": 0.006,
+          "orders": 675
+        },
+        {
+          "storeId": "19508",
+          "adt": 25.98,
+          "extreme": 0.0107,
+          "orders": 432
+        },
+        {
+          "storeId": "19720",
+          "adt": 24.11,
+          "extreme": 0.0664,
+          "orders": 327
+        },
+        {
+          "storeId": "19519",
+          "adt": 25.3,
+          "extreme": 0.0501,
+          "orders": 1381
+        },
+        {
           "storeId": "19894",
           "adt": 22.52,
           "extreme": 0.021,
           "orders": 703
         },
         {
-          "storeId": "19512",
-          "adt": 24.95,
-          "extreme": 0.0312,
-          "orders": 581
+          "storeId": "19635",
+          "adt": 24.68,
+          "extreme": 0.0114,
+          "orders": 475
         },
         {
-          "storeId": "19561",
-          "adt": 30.16,
-          "extreme": 0.1406,
-          "orders": 403
-        },
-        {
-          "storeId": "19560",
-          "adt": 36.21,
-          "extreme": 0.3255,
-          "orders": 938
+          "storeId": "19714",
+          "adt": 23.94,
+          "extreme": 0.04,
+          "orders": 660
         }
       ],
       "30 a 06": [
         {
-          "storeId": "19562",
-          "adt": 34.39,
-          "extreme": 0.2306,
-          "orders": 454
-        },
-        {
-          "storeId": "19515",
-          "adt": 28.46,
-          "extreme": 0.0888,
-          "orders": 884
-        },
-        {
-          "storeId": "19704",
-          "adt": 23.94,
-          "extreme": 0.0353,
-          "orders": 830
-        },
-        {
-          "storeId": "19720",
-          "adt": 24.57,
-          "extreme": 0.0846,
-          "orders": 342
+          "storeId": "19512",
+          "adt": 24.42,
+          "extreme": 0.0127,
+          "orders": 553
         },
         {
           "storeId": "19504",
@@ -445,28 +433,16 @@
           "orders": 604
         },
         {
-          "storeId": "19518",
-          "adt": 23.09,
-          "extreme": 0.0298,
-          "orders": 1084
+          "storeId": "19562",
+          "adt": 34.39,
+          "extreme": 0.2306,
+          "orders": 454
         },
         {
-          "storeId": "19508",
-          "adt": 29.7,
-          "extreme": 0.1057,
-          "orders": 560
-        },
-        {
-          "storeId": "19844",
-          "adt": 25.01,
-          "extreme": 0.0152,
-          "orders": 562
-        },
-        {
-          "storeId": "19714",
-          "adt": 24.87,
-          "extreme": 0.0926,
-          "orders": 698
+          "storeId": "19561",
+          "adt": 24.94,
+          "extreme": 0.0263,
+          "orders": 424
         },
         {
           "storeId": "19505",
@@ -475,28 +451,40 @@
           "orders": 647
         },
         {
-          "storeId": "19635",
-          "adt": 24.04,
-          "extreme": 0.0041,
-          "orders": 458
-        },
-        {
-          "storeId": "19511",
-          "adt": 24.19,
-          "extreme": 0.0737,
-          "orders": 744
-        },
-        {
           "storeId": "19526",
           "adt": 21.18,
           "extreme": 0.0,
           "orders": 467
         },
         {
-          "storeId": "19519",
-          "adt": 24.83,
-          "extreme": 0.0439,
-          "orders": 1461
+          "storeId": "19515",
+          "adt": 28.46,
+          "extreme": 0.0888,
+          "orders": 884
+        },
+        {
+          "storeId": "19518",
+          "adt": 23.09,
+          "extreme": 0.0298,
+          "orders": 1084
+        },
+        {
+          "storeId": "19560",
+          "adt": 30.02,
+          "extreme": 0.2125,
+          "orders": 953
+        },
+        {
+          "storeId": "19704",
+          "adt": 23.94,
+          "extreme": 0.0353,
+          "orders": 830
+        },
+        {
+          "storeId": "19844",
+          "adt": 25.01,
+          "extreme": 0.0152,
+          "orders": 562
         },
         {
           "storeId": "19665",
@@ -511,54 +499,54 @@
           "orders": 891
         },
         {
+          "storeId": "19511",
+          "adt": 24.19,
+          "extreme": 0.0737,
+          "orders": 744
+        },
+        {
+          "storeId": "19508",
+          "adt": 29.7,
+          "extreme": 0.1057,
+          "orders": 560
+        },
+        {
+          "storeId": "19720",
+          "adt": 24.57,
+          "extreme": 0.0846,
+          "orders": 342
+        },
+        {
+          "storeId": "19519",
+          "adt": 24.83,
+          "extreme": 0.0439,
+          "orders": 1461
+        },
+        {
           "storeId": "19894",
           "adt": 24.68,
           "extreme": 0.0558,
           "orders": 685
         },
         {
-          "storeId": "19512",
-          "adt": 24.42,
-          "extreme": 0.0127,
-          "orders": 553
+          "storeId": "19635",
+          "adt": 24.04,
+          "extreme": 0.0041,
+          "orders": 458
         },
         {
-          "storeId": "19561",
-          "adt": 24.94,
-          "extreme": 0.0263,
-          "orders": 424
-        },
-        {
-          "storeId": "19560",
-          "adt": 30.02,
-          "extreme": 0.2125,
-          "orders": 953
+          "storeId": "19714",
+          "adt": 24.87,
+          "extreme": 0.0926,
+          "orders": 698
         }
       ],
       "07 a 13": [
         {
-          "storeId": "19562",
-          "adt": 30.58,
-          "extreme": 0.1489,
-          "orders": 449
-        },
-        {
-          "storeId": "19515",
-          "adt": 28.35,
-          "extreme": 0.1254,
-          "orders": 800
-        },
-        {
-          "storeId": "19704",
-          "adt": 26.58,
-          "extreme": 0.0634,
-          "orders": 895
-        },
-        {
-          "storeId": "19720",
-          "adt": 45.7,
-          "extreme": 0.329,
-          "orders": 332
+          "storeId": "19512",
+          "adt": 25.08,
+          "extreme": 0.034,
+          "orders": 581
         },
         {
           "storeId": "19504",
@@ -567,28 +555,16 @@
           "orders": 600
         },
         {
-          "storeId": "19518",
-          "adt": 22.42,
-          "extreme": 0.005,
-          "orders": 1035
+          "storeId": "19562",
+          "adt": 30.58,
+          "extreme": 0.1489,
+          "orders": 449
         },
         {
-          "storeId": "19508",
-          "adt": 26.49,
-          "extreme": 0.006,
-          "orders": 581
-        },
-        {
-          "storeId": "19844",
-          "adt": 23.84,
-          "extreme": 0.0204,
-          "orders": 551
-        },
-        {
-          "storeId": "19714",
-          "adt": 21.37,
-          "extreme": 0.0022,
-          "orders": 566
+          "storeId": "19561",
+          "adt": 25.25,
+          "extreme": 0.0656,
+          "orders": 439
         },
         {
           "storeId": "19505",
@@ -597,16 +573,10 @@
           "orders": 650
         },
         {
-          "storeId": "19635",
-          "adt": 23.17,
-          "extreme": 0.004,
-          "orders": 464
-        },
-        {
-          "storeId": "19511",
-          "adt": 22.63,
-          "extreme": 0.0155,
-          "orders": 711
+          "storeId": "19748",
+          "adt": 19.78,
+          "extreme": 0.0,
+          "orders": 434
         },
         {
           "storeId": "19526",
@@ -615,16 +585,34 @@
           "orders": 470
         },
         {
-          "storeId": "19507",
-          "adt": 22.1,
-          "extreme": 0.0037,
-          "orders": 714
+          "storeId": "19515",
+          "adt": 28.35,
+          "extreme": 0.1254,
+          "orders": 800
         },
         {
-          "storeId": "19519",
-          "adt": 22.58,
-          "extreme": 0.0216,
-          "orders": 1448
+          "storeId": "19518",
+          "adt": 22.42,
+          "extreme": 0.005,
+          "orders": 1035
+        },
+        {
+          "storeId": "19560",
+          "adt": 34.05,
+          "extreme": 0.2714,
+          "orders": 933
+        },
+        {
+          "storeId": "19704",
+          "adt": 26.58,
+          "extreme": 0.0634,
+          "orders": 895
+        },
+        {
+          "storeId": "19844",
+          "adt": 23.84,
+          "extreme": 0.0204,
+          "orders": 551
         },
         {
           "storeId": "19665",
@@ -639,108 +627,138 @@
           "orders": 690
         },
         {
+          "storeId": "19507",
+          "adt": 22.1,
+          "extreme": 0.0037,
+          "orders": 714
+        },
+        {
+          "storeId": "19511",
+          "adt": 22.63,
+          "extreme": 0.0155,
+          "orders": 711
+        },
+        {
+          "storeId": "19508",
+          "adt": 26.49,
+          "extreme": 0.006,
+          "orders": 581
+        },
+        {
+          "storeId": "19720",
+          "adt": 45.7,
+          "extreme": 0.329,
+          "orders": 332
+        },
+        {
+          "storeId": "19519",
+          "adt": 22.58,
+          "extreme": 0.0216,
+          "orders": 1448
+        },
+        {
           "storeId": "19894",
           "adt": 23.79,
           "extreme": 0.0172,
           "orders": 638
         },
         {
-          "storeId": "19512",
-          "adt": 25.08,
-          "extreme": 0.034,
-          "orders": 581
-        },
-        {
-          "storeId": "19561",
-          "adt": 25.25,
-          "extreme": 0.0656,
-          "orders": 439
-        },
-        {
-          "storeId": "19560",
-          "adt": 34.05,
-          "extreme": 0.2714,
-          "orders": 933
-        }
-      ],
-      "14 a 17": [
-        {
-          "storeId": "19562",
-          "adt": 34.26,
-          "extreme": 0.2571,
-          "orders": 239
-        },
-        {
-          "storeId": "19515",
-          "adt": 22.76,
-          "extreme": 0.036,
-          "orders": 429
-        },
-        {
-          "storeId": "19704",
-          "adt": 25.08,
-          "extreme": 0.0274,
-          "orders": 371
-        },
-        {
-          "storeId": "19720",
-          "adt": 49.83,
-          "extreme": 0.491,
-          "orders": 178
-        },
-        {
-          "storeId": "19504",
-          "adt": 28.32,
-          "extreme": 0.1111,
-          "orders": 298
-        },
-        {
-          "storeId": "19518",
-          "adt": 24.17,
-          "extreme": 0.0276,
-          "orders": 546
-        },
-        {
-          "storeId": "19508",
-          "adt": 25.52,
-          "extreme": 0.0164,
-          "orders": 272
-        },
-        {
-          "storeId": "19844",
-          "adt": 24.38,
-          "extreme": 0.0435,
-          "orders": 300
+          "storeId": "19635",
+          "adt": 23.17,
+          "extreme": 0.004,
+          "orders": 464
         },
         {
           "storeId": "19714",
-          "adt": 26.02,
-          "extreme": 0.0952,
-          "orders": 341
+          "adt": 21.37,
+          "extreme": 0.0022,
+          "orders": 566
+        }
+      ],
+      "14 a 18": [
+        {
+          "storeId": "19512",
+          "adt": 22.85,
+          "extreme": 0.0334,
+          "orders": 366
+        },
+        {
+          "storeId": "19504",
+          "adt": 29.33,
+          "extreme": 0.1444,
+          "orders": 386
+        },
+        {
+          "storeId": "19562",
+          "adt": 33.61,
+          "extreme": 0.2034,
+          "orders": 338
+        },
+        {
+          "storeId": "19561",
+          "adt": 26.76,
+          "extreme": 0.0597,
+          "orders": 311
         },
         {
           "storeId": "19505",
-          "adt": 22.99,
-          "extreme": 0.0039,
-          "orders": 336
+          "adt": 22.85,
+          "extreme": 0.0028,
+          "orders": 451
         },
         {
-          "storeId": "19635",
-          "adt": 23.9,
-          "extreme": 0.007,
-          "orders": 219
-        },
-        {
-          "storeId": "19511",
-          "adt": 25.39,
-          "extreme": 0.0195,
-          "orders": 356
+          "storeId": "19748",
+          "adt": 20.51,
+          "extreme": 0.0,
+          "orders": 389
         },
         {
           "storeId": "19526",
-          "adt": 27.67,
-          "extreme": 0.0647,
-          "orders": 212
+          "adt": 25.74,
+          "extreme": 0.0478,
+          "orders": 288
+        },
+        {
+          "storeId": "19515",
+          "adt": 24.26,
+          "extreme": 0.0627,
+          "orders": 552
+        },
+        {
+          "storeId": "19518",
+          "adt": 24.06,
+          "extreme": 0.0261,
+          "orders": 700
+        },
+        {
+          "storeId": "19560",
+          "adt": 37.84,
+          "extreme": 0.3204,
+          "orders": 637
+        },
+        {
+          "storeId": "19704",
+          "adt": 26.4,
+          "extreme": 0.055,
+          "orders": 545
+        },
+        {
+          "storeId": "19844",
+          "adt": 25.03,
+          "extreme": 0.0414,
+          "orders": 413
+        },
+        {
+          "storeId": "19665",
+          "adt": 31.59,
+          "extreme": 0.2432,
+          "orders": 292
+        },
+        {
+          "storeId": "19509",
+          "adt": 24.77,
+          "extreme": 0.0286,
+          "orders": 526
         },
         {
           "storeId": "19507",
@@ -749,46 +767,46 @@
           "orders": 302
         },
         {
+          "storeId": "19511",
+          "adt": 24.31,
+          "extreme": 0.0152,
+          "orders": 471
+        },
+        {
+          "storeId": "19508",
+          "adt": 27.06,
+          "extreme": 0.0527,
+          "orders": 483
+        },
+        {
+          "storeId": "19720",
+          "adt": 49.63,
+          "extreme": 0.4392,
+          "orders": 247
+        },
+        {
           "storeId": "19519",
-          "adt": 20.69,
-          "extreme": 0.016,
-          "orders": 756
-        },
-        {
-          "storeId": "19665",
-          "adt": 27.31,
-          "extreme": 0.1282,
-          "orders": 210
-        },
-        {
-          "storeId": "19509",
-          "adt": 24.74,
-          "extreme": 0.0352,
-          "orders": 375
+          "adt": 20.07,
+          "extreme": 0.0123,
+          "orders": 993
         },
         {
           "storeId": "19894",
-          "adt": 25.14,
-          "extreme": 0.0381,
-          "orders": 339
+          "adt": 26.01,
+          "extreme": 0.048,
+          "orders": 454
         },
         {
-          "storeId": "19512",
-          "adt": 23.02,
-          "extreme": 0.0405,
-          "orders": 255
+          "storeId": "19635",
+          "adt": 23.84,
+          "extreme": 0.0051,
+          "orders": 314
         },
         {
-          "storeId": "19561",
-          "adt": 25.76,
-          "extreme": 0.0402,
-          "orders": 217
-        },
-        {
-          "storeId": "19560",
-          "adt": 40.12,
-          "extreme": 0.3425,
-          "orders": 469
+          "storeId": "19714",
+          "adt": 26.02,
+          "extreme": 0.0952,
+          "orders": 341
         }
       ]
     }
@@ -796,95 +814,102 @@
   "exceptions": {
     "acumulado": [
       {
-        "storeId": "19562",
-        "exceptions": 0.1035,
-        "exceptionsCount": 86,
-        "delvOrders": 831,
-        "totalOrders": 1098
-      },
-      {
-        "storeId": "19515",
-        "exceptions": 0.1753,
-        "exceptionsCount": 267,
-        "delvOrders": 1523,
-        "totalOrders": 2043
-      },
-      {
-        "storeId": "19704",
-        "exceptions": 0.1654,
-        "exceptionsCount": 275,
-        "delvOrders": 1663,
-        "totalOrders": 2017
-      },
-      {
-        "storeId": "19720",
-        "exceptions": 0.3366,
-        "exceptionsCount": 204,
-        "delvOrders": 606,
-        "totalOrders": 828
+        "storeId": "19512",
+        "exceptions": 0.0224,
+        "exceptionsCount": 22,
+        "delvOrders": 982,
+        "totalOrders": 1455
       },
       {
         "storeId": "19504",
-        "exceptions": 0.0932,
-        "exceptionsCount": 98,
-        "delvOrders": 1051,
-        "totalOrders": 1471
+        "exceptions": 0.092,
+        "exceptionsCount": 103,
+        "delvOrders": 1119,
+        "totalOrders": 1559
       },
       {
-        "storeId": "19518",
-        "exceptions": 0.112,
-        "exceptionsCount": 177,
-        "delvOrders": 1581,
-        "totalOrders": 2574
+        "storeId": "19562",
+        "exceptions": 0.1014,
+        "exceptionsCount": 93,
+        "delvOrders": 917,
+        "totalOrders": 1197
       },
       {
-        "storeId": "19508",
-        "exceptions": 0.1117,
-        "exceptionsCount": 85,
-        "delvOrders": 761,
-        "totalOrders": 1367
-      },
-      {
-        "storeId": "19844",
-        "exceptions": 0.0317,
-        "exceptionsCount": 35,
-        "delvOrders": 1105,
-        "totalOrders": 1375
-      },
-      {
-        "storeId": "19714",
-        "exceptions": 0.0942,
-        "exceptionsCount": 115,
-        "delvOrders": 1221,
-        "totalOrders": 1545
+        "storeId": "19561",
+        "exceptions": 0.0588,
+        "exceptionsCount": 48,
+        "delvOrders": 817,
+        "totalOrders": 1141
       },
       {
         "storeId": "19505",
-        "exceptions": 0.0564,
-        "exceptionsCount": 70,
-        "delvOrders": 1241,
-        "totalOrders": 1595
+        "exceptions": 0.054,
+        "exceptionsCount": 72,
+        "delvOrders": 1333,
+        "totalOrders": 1710
       },
       {
-        "storeId": "19635",
-        "exceptions": 0.0357,
-        "exceptionsCount": 22,
-        "delvOrders": 617,
-        "totalOrders": 1108
-      },
-      {
-        "storeId": "19511",
-        "exceptions": 0.09,
-        "exceptionsCount": 113,
-        "delvOrders": 1255,
-        "totalOrders": 1765
+        "storeId": "19748",
+        "exceptions": 0.0433,
+        "exceptionsCount": 20,
+        "delvOrders": 462,
+        "totalOrders": 823
       },
       {
         "storeId": "19526",
-        "exceptions": 0.0592,
-        "exceptionsCount": 52,
-        "delvOrders": 879,
-        "totalOrders": 1113
+        "exceptions": 0.0586,
+        "exceptionsCount": 55,
+        "delvOrders": 939,
+        "totalOrders": 1189
+      },
+      {
+        "storeId": "19515",
+        "exceptions": 0.1819,
+        "exceptionsCount": 292,
+        "delvOrders": 1605,
+        "totalOrders": 2166
+      },
+      {
+        "storeId": "19518",
+        "exceptions": 0.108,
+        "exceptionsCount": 181,
+        "delvOrders": 1676,
+        "totalOrders": 2728
+      },
+      {
+        "storeId": "19560",
+        "exceptions": 0.2618,
+        "exceptionsCount": 466,
+        "delvOrders": 1780,
+        "totalOrders": 2401
+      },
+      {
+        "storeId": "19704",
+        "exceptions": 0.1563,
+        "exceptionsCount": 282,
+        "delvOrders": 1804,
+        "totalOrders": 2191
+      },
+      {
+        "storeId": "19844",
+        "exceptions": 0.0303,
+        "exceptionsCount": 36,
+        "delvOrders": 1189,
+        "totalOrders": 1488
+      },
+      {
+        "storeId": "19665",
+        "exceptions": 0.0564,
+        "exceptionsCount": 46,
+        "delvOrders": 816,
+        "totalOrders": 1122
+      },
+      {
+        "storeId": "19509",
+        "exceptions": 0.1453,
+        "exceptionsCount": 218,
+        "delvOrders": 1500,
+        "totalOrders": 2040
       },
       {
         "storeId": "19507",
@@ -894,84 +919,63 @@
         "totalOrders": 1016
       },
       {
+        "storeId": "19511",
+        "exceptions": 0.0895,
+        "exceptionsCount": 119,
+        "delvOrders": 1329,
+        "totalOrders": 1880
+      },
+      {
+        "storeId": "19508",
+        "exceptions": 0.1046,
+        "exceptionsCount": 91,
+        "delvOrders": 870,
+        "totalOrders": 1578
+      },
+      {
+        "storeId": "19720",
+        "exceptions": 0.348,
+        "exceptionsCount": 229,
+        "delvOrders": 658,
+        "totalOrders": 897
+      },
+      {
         "storeId": "19519",
-        "exceptions": 0.225,
-        "exceptionsCount": 510,
-        "delvOrders": 2267,
-        "totalOrders": 3579
-      },
-      {
-        "storeId": "19665",
-        "exceptions": 0.0573,
-        "exceptionsCount": 43,
-        "delvOrders": 750,
-        "totalOrders": 1040
-      },
-      {
-        "storeId": "19509",
-        "exceptions": 0.1523,
-        "exceptionsCount": 213,
-        "delvOrders": 1399,
-        "totalOrders": 1889
+        "exceptions": 0.2286,
+        "exceptionsCount": 553,
+        "delvOrders": 2419,
+        "totalOrders": 3816
       },
       {
         "storeId": "19894",
-        "exceptions": 0.1731,
-        "exceptionsCount": 206,
-        "delvOrders": 1190,
-        "totalOrders": 1622
+        "exceptions": 0.1717,
+        "exceptionsCount": 221,
+        "delvOrders": 1287,
+        "totalOrders": 1737
       },
       {
-        "storeId": "19512",
-        "exceptions": 0.024,
-        "exceptionsCount": 22,
-        "delvOrders": 915,
-        "totalOrders": 1344
+        "storeId": "19635",
+        "exceptions": 0.0344,
+        "exceptionsCount": 23,
+        "delvOrders": 669,
+        "totalOrders": 1203
       },
       {
-        "storeId": "19561",
-        "exceptions": 0.0587,
-        "exceptionsCount": 44,
-        "delvOrders": 749,
-        "totalOrders": 1047
-      },
-      {
-        "storeId": "19560",
-        "exceptions": 0.2724,
-        "exceptionsCount": 450,
-        "delvOrders": 1652,
-        "totalOrders": 2233
+        "storeId": "19714",
+        "exceptions": 0.0942,
+        "exceptionsCount": 115,
+        "delvOrders": 1221,
+        "totalOrders": 1545
       }
     ],
     "weeks": {
       "23 a 29": [
         {
-          "storeId": "19562",
-          "exceptions": 0.084,
-          "exceptionsCount": 33,
-          "delvOrders": 393,
-          "totalOrders": 501
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.1464,
-          "exceptionsCount": 88,
-          "delvOrders": 601,
-          "totalOrders": 801
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.1131,
-          "exceptionsCount": 75,
-          "delvOrders": 663,
-          "totalOrders": 856
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.3791,
-          "exceptionsCount": 80,
-          "delvOrders": 211,
-          "totalOrders": 327
+          "storeId": "19512",
+          "exceptions": 0.0312,
+          "exceptionsCount": 13,
+          "delvOrders": 416,
+          "totalOrders": 581
         },
         {
           "storeId": "19504",
@@ -981,32 +985,18 @@
           "totalOrders": 598
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.1288,
-          "exceptionsCount": 84,
-          "delvOrders": 652,
-          "totalOrders": 980
+          "storeId": "19562",
+          "exceptions": 0.084,
+          "exceptionsCount": 33,
+          "delvOrders": 393,
+          "totalOrders": 501
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.125,
-          "exceptionsCount": 35,
-          "delvOrders": 280,
-          "totalOrders": 432
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0252,
-          "exceptionsCount": 11,
-          "delvOrders": 437,
-          "totalOrders": 536
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.0981,
-          "exceptionsCount": 52,
-          "delvOrders": 530,
-          "totalOrders": 660
+          "storeId": "19561",
+          "exceptions": 0.0238,
+          "exceptionsCount": 7,
+          "delvOrders": 294,
+          "totalOrders": 403
         },
         {
           "storeId": "19505",
@@ -1016,20 +1006,6 @@
           "totalOrders": 683
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0456,
-          "exceptionsCount": 12,
-          "delvOrders": 263,
-          "totalOrders": 475
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.0927,
-          "exceptionsCount": 46,
-          "delvOrders": 496,
-          "totalOrders": 675
-        },
-        {
           "storeId": "19526",
           "exceptions": 0.0681,
           "exceptionsCount": 25,
@@ -1037,11 +1013,39 @@
           "totalOrders": 452
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.2124,
-          "exceptionsCount": 182,
-          "delvOrders": 857,
-          "totalOrders": 1381
+          "storeId": "19515",
+          "exceptions": 0.1464,
+          "exceptionsCount": 88,
+          "delvOrders": 601,
+          "totalOrders": 801
+        },
+        {
+          "storeId": "19518",
+          "exceptions": 0.1288,
+          "exceptionsCount": 84,
+          "delvOrders": 652,
+          "totalOrders": 980
+        },
+        {
+          "storeId": "19560",
+          "exceptions": 0.324,
+          "exceptionsCount": 221,
+          "delvOrders": 682,
+          "totalOrders": 938
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.1131,
+          "exceptionsCount": 75,
+          "delvOrders": 663,
+          "totalOrders": 856
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0252,
+          "exceptionsCount": 11,
+          "delvOrders": 437,
+          "totalOrders": 536
         },
         {
           "storeId": "19665",
@@ -1058,6 +1062,34 @@
           "totalOrders": 779
         },
         {
+          "storeId": "19511",
+          "exceptions": 0.0927,
+          "exceptionsCount": 46,
+          "delvOrders": 496,
+          "totalOrders": 675
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.125,
+          "exceptionsCount": 35,
+          "delvOrders": 280,
+          "totalOrders": 432
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.3791,
+          "exceptionsCount": 80,
+          "delvOrders": 211,
+          "totalOrders": 327
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.2124,
+          "exceptionsCount": 182,
+          "delvOrders": 857,
+          "totalOrders": 1381
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.3531,
           "exceptionsCount": 185,
@@ -1065,55 +1097,27 @@
           "totalOrders": 703
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0312,
-          "exceptionsCount": 13,
-          "delvOrders": 416,
-          "totalOrders": 581
+          "storeId": "19635",
+          "exceptions": 0.0456,
+          "exceptionsCount": 12,
+          "delvOrders": 263,
+          "totalOrders": 475
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0238,
-          "exceptionsCount": 7,
-          "delvOrders": 294,
-          "totalOrders": 403
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.324,
-          "exceptionsCount": 221,
-          "delvOrders": 682,
-          "totalOrders": 938
+          "storeId": "19714",
+          "exceptions": 0.0981,
+          "exceptionsCount": 52,
+          "delvOrders": 530,
+          "totalOrders": 660
         }
       ],
       "30 a 06": [
         {
-          "storeId": "19562",
-          "exceptions": 0.1389,
-          "exceptionsCount": 50,
-          "delvOrders": 360,
-          "totalOrders": 454
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.1931,
-          "exceptionsCount": 124,
-          "delvOrders": 642,
-          "totalOrders": 884
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.2172,
-          "exceptionsCount": 154,
-          "delvOrders": 709,
-          "totalOrders": 830
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.3538,
-          "exceptionsCount": 92,
-          "delvOrders": 260,
-          "totalOrders": 342
+          "storeId": "19512",
+          "exceptions": 0.0355,
+          "exceptionsCount": 14,
+          "delvOrders": 394,
+          "totalOrders": 553
         },
         {
           "storeId": "19504",
@@ -1123,32 +1127,18 @@
           "totalOrders": 604
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.1206,
-          "exceptionsCount": 85,
-          "delvOrders": 705,
-          "totalOrders": 1084
+          "storeId": "19562",
+          "exceptions": 0.1389,
+          "exceptionsCount": 50,
+          "delvOrders": 360,
+          "totalOrders": 454
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.1208,
-          "exceptionsCount": 40,
-          "delvOrders": 331,
-          "totalOrders": 560
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0304,
-          "exceptionsCount": 14,
-          "delvOrders": 460,
-          "totalOrders": 562
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.1019,
-          "exceptionsCount": 55,
-          "delvOrders": 540,
-          "totalOrders": 698
+          "storeId": "19561",
+          "exceptions": 0.0592,
+          "exceptionsCount": 18,
+          "delvOrders": 304,
+          "totalOrders": 424
         },
         {
           "storeId": "19505",
@@ -1158,20 +1148,6 @@
           "totalOrders": 647
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0407,
-          "exceptionsCount": 10,
-          "delvOrders": 246,
-          "totalOrders": 458
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.0795,
-          "exceptionsCount": 41,
-          "delvOrders": 516,
-          "totalOrders": 744
-        },
-        {
           "storeId": "19526",
           "exceptions": 0.0519,
           "exceptionsCount": 19,
@@ -1179,11 +1155,39 @@
           "totalOrders": 467
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.2019,
-          "exceptionsCount": 189,
-          "delvOrders": 936,
-          "totalOrders": 1461
+          "storeId": "19515",
+          "exceptions": 0.1931,
+          "exceptionsCount": 124,
+          "delvOrders": 642,
+          "totalOrders": 884
+        },
+        {
+          "storeId": "19518",
+          "exceptions": 0.1206,
+          "exceptionsCount": 85,
+          "delvOrders": 705,
+          "totalOrders": 1084
+        },
+        {
+          "storeId": "19560",
+          "exceptions": 0.255,
+          "exceptionsCount": 180,
+          "delvOrders": 706,
+          "totalOrders": 953
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.2172,
+          "exceptionsCount": 154,
+          "delvOrders": 709,
+          "totalOrders": 830
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0304,
+          "exceptionsCount": 14,
+          "delvOrders": 460,
+          "totalOrders": 562
         },
         {
           "storeId": "19665",
@@ -1200,6 +1204,34 @@
           "totalOrders": 891
         },
         {
+          "storeId": "19511",
+          "exceptions": 0.0795,
+          "exceptionsCount": 41,
+          "delvOrders": 516,
+          "totalOrders": 744
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.1208,
+          "exceptionsCount": 40,
+          "delvOrders": 331,
+          "totalOrders": 560
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.3538,
+          "exceptionsCount": 92,
+          "delvOrders": 260,
+          "totalOrders": 342
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.2019,
+          "exceptionsCount": 189,
+          "delvOrders": 936,
+          "totalOrders": 1461
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.175,
           "exceptionsCount": 91,
@@ -1207,55 +1239,27 @@
           "totalOrders": 685
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0355,
-          "exceptionsCount": 14,
-          "delvOrders": 394,
-          "totalOrders": 553
+          "storeId": "19635",
+          "exceptions": 0.0407,
+          "exceptionsCount": 10,
+          "delvOrders": 246,
+          "totalOrders": 458
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0592,
-          "exceptionsCount": 18,
-          "delvOrders": 304,
-          "totalOrders": 424
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.255,
-          "exceptionsCount": 180,
-          "delvOrders": 706,
-          "totalOrders": 953
+          "storeId": "19714",
+          "exceptions": 0.1019,
+          "exceptionsCount": 55,
+          "delvOrders": 540,
+          "totalOrders": 698
         }
       ],
       "07 a 13": [
         {
-          "storeId": "19562",
-          "exceptions": 0.0593,
-          "exceptionsCount": 20,
-          "delvOrders": 337,
-          "totalOrders": 449
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.1472,
-          "exceptionsCount": 88,
-          "delvOrders": 598,
-          "totalOrders": 800
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.1338,
-          "exceptionsCount": 97,
-          "delvOrders": 725,
-          "totalOrders": 895
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.3117,
-          "exceptionsCount": 72,
-          "delvOrders": 231,
-          "totalOrders": 332
+          "storeId": "19512",
+          "exceptions": 0.0026,
+          "exceptionsCount": 1,
+          "delvOrders": 382,
+          "totalOrders": 581
         },
         {
           "storeId": "19504",
@@ -1265,32 +1269,18 @@
           "totalOrders": 600
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.1085,
-          "exceptionsCount": 65,
-          "delvOrders": 599,
-          "totalOrders": 1035
+          "storeId": "19562",
+          "exceptions": 0.0593,
+          "exceptionsCount": 20,
+          "delvOrders": 337,
+          "totalOrders": 449
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.1057,
-          "exceptionsCount": 35,
-          "delvOrders": 331,
-          "totalOrders": 581
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.043,
-          "exceptionsCount": 19,
-          "delvOrders": 442,
-          "totalOrders": 551
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.0798,
-          "exceptionsCount": 36,
-          "delvOrders": 451,
-          "totalOrders": 566
+          "storeId": "19561",
+          "exceptions": 0.0469,
+          "exceptionsCount": 15,
+          "delvOrders": 320,
+          "totalOrders": 439
         },
         {
           "storeId": "19505",
@@ -1300,18 +1290,11 @@
           "totalOrders": 650
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0283,
-          "exceptionsCount": 7,
-          "delvOrders": 247,
-          "totalOrders": 464
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.0893,
-          "exceptionsCount": 46,
-          "delvOrders": 515,
-          "totalOrders": 711
+          "storeId": "19748",
+          "exceptions": 0.0417,
+          "exceptionsCount": 10,
+          "delvOrders": 240,
+          "totalOrders": 434
         },
         {
           "storeId": "19526",
@@ -1321,18 +1304,39 @@
           "totalOrders": 470
         },
         {
-          "storeId": "19507",
-          "exceptions": 0.0425,
-          "exceptionsCount": 23,
-          "delvOrders": 541,
-          "totalOrders": 714
+          "storeId": "19515",
+          "exceptions": 0.1472,
+          "exceptionsCount": 88,
+          "delvOrders": 598,
+          "totalOrders": 800
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.2551,
-          "exceptionsCount": 224,
-          "delvOrders": 878,
-          "totalOrders": 1448
+          "storeId": "19518",
+          "exceptions": 0.1085,
+          "exceptionsCount": 65,
+          "delvOrders": 599,
+          "totalOrders": 1035
+        },
+        {
+          "storeId": "19560",
+          "exceptions": 0.3053,
+          "exceptionsCount": 207,
+          "delvOrders": 678,
+          "totalOrders": 933
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.1338,
+          "exceptionsCount": 97,
+          "delvOrders": 725,
+          "totalOrders": 895
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.043,
+          "exceptionsCount": 19,
+          "delvOrders": 442,
+          "totalOrders": 551
         },
         {
           "storeId": "19665",
@@ -1349,6 +1353,41 @@
           "totalOrders": 690
         },
         {
+          "storeId": "19507",
+          "exceptions": 0.0425,
+          "exceptionsCount": 23,
+          "delvOrders": 541,
+          "totalOrders": 714
+        },
+        {
+          "storeId": "19511",
+          "exceptions": 0.0893,
+          "exceptionsCount": 46,
+          "delvOrders": 515,
+          "totalOrders": 711
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.1057,
+          "exceptionsCount": 35,
+          "delvOrders": 331,
+          "totalOrders": 581
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.3117,
+          "exceptionsCount": 72,
+          "delvOrders": 231,
+          "totalOrders": 332
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.2551,
+          "exceptionsCount": 224,
+          "delvOrders": 878,
+          "totalOrders": 1448
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.2082,
           "exceptionsCount": 97,
@@ -1356,118 +1395,118 @@
           "totalOrders": 638
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0026,
-          "exceptionsCount": 1,
-          "delvOrders": 382,
-          "totalOrders": 581
-        },
-        {
-          "storeId": "19561",
-          "exceptions": 0.0469,
-          "exceptionsCount": 15,
-          "delvOrders": 320,
-          "totalOrders": 439
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.3053,
-          "exceptionsCount": 207,
-          "delvOrders": 678,
-          "totalOrders": 933
-        }
-      ],
-      "14 a 17": [
-        {
-          "storeId": "19562",
-          "exceptions": 0.1143,
-          "exceptionsCount": 20,
-          "delvOrders": 175,
-          "totalOrders": 239
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.2012,
-          "exceptionsCount": 67,
-          "delvOrders": 333,
-          "totalOrders": 429
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.1846,
-          "exceptionsCount": 55,
-          "delvOrders": 298,
-          "totalOrders": 371
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.4015,
-          "exceptionsCount": 53,
-          "delvOrders": 132,
-          "totalOrders": 178
-        },
-        {
-          "storeId": "19504",
-          "exceptions": 0.0833,
-          "exceptionsCount": 18,
-          "delvOrders": 216,
-          "totalOrders": 298
-        },
-        {
-          "storeId": "19518",
-          "exceptions": 0.1043,
-          "exceptionsCount": 34,
-          "delvOrders": 326,
-          "totalOrders": 546
-        },
-        {
-          "storeId": "19508",
-          "exceptions": 0.0902,
-          "exceptionsCount": 11,
-          "delvOrders": 122,
-          "totalOrders": 272
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0174,
-          "exceptionsCount": 4,
-          "delvOrders": 230,
-          "totalOrders": 300
+          "storeId": "19635",
+          "exceptions": 0.0283,
+          "exceptionsCount": 7,
+          "delvOrders": 247,
+          "totalOrders": 464
         },
         {
           "storeId": "19714",
-          "exceptions": 0.1136,
-          "exceptionsCount": 31,
-          "delvOrders": 273,
-          "totalOrders": 341
+          "exceptions": 0.0798,
+          "exceptionsCount": 36,
+          "delvOrders": 451,
+          "totalOrders": 566
+        }
+      ],
+      "14 a 18": [
+        {
+          "storeId": "19512",
+          "exceptions": 0.0375,
+          "exceptionsCount": 9,
+          "delvOrders": 240,
+          "totalOrders": 366
+        },
+        {
+          "storeId": "19504",
+          "exceptions": 0.081,
+          "exceptionsCount": 23,
+          "delvOrders": 284,
+          "totalOrders": 386
+        },
+        {
+          "storeId": "19562",
+          "exceptions": 0.1034,
+          "exceptionsCount": 27,
+          "delvOrders": 261,
+          "totalOrders": 338
+        },
+        {
+          "storeId": "19561",
+          "exceptions": 0.0868,
+          "exceptionsCount": 19,
+          "delvOrders": 219,
+          "totalOrders": 311
         },
         {
           "storeId": "19505",
-          "exceptions": 0.0309,
-          "exceptionsCount": 8,
-          "delvOrders": 259,
-          "totalOrders": 336
+          "exceptions": 0.0285,
+          "exceptionsCount": 10,
+          "delvOrders": 351,
+          "totalOrders": 451
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.042,
-          "exceptionsCount": 6,
-          "delvOrders": 143,
-          "totalOrders": 219
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.1094,
-          "exceptionsCount": 28,
-          "delvOrders": 256,
-          "totalOrders": 356
+          "storeId": "19748",
+          "exceptions": 0.045,
+          "exceptionsCount": 10,
+          "delvOrders": 222,
+          "totalOrders": 389
         },
         {
           "storeId": "19526",
-          "exceptions": 0.0588,
-          "exceptionsCount": 10,
-          "delvOrders": 170,
-          "totalOrders": 212
+          "exceptions": 0.0565,
+          "exceptionsCount": 13,
+          "delvOrders": 230,
+          "totalOrders": 288
+        },
+        {
+          "storeId": "19515",
+          "exceptions": 0.2217,
+          "exceptionsCount": 92,
+          "delvOrders": 415,
+          "totalOrders": 552
+        },
+        {
+          "storeId": "19518",
+          "exceptions": 0.0903,
+          "exceptionsCount": 38,
+          "delvOrders": 421,
+          "totalOrders": 700
+        },
+        {
+          "storeId": "19560",
+          "exceptions": 0.198,
+          "exceptionsCount": 97,
+          "delvOrders": 490,
+          "totalOrders": 637
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.1412,
+          "exceptionsCount": 62,
+          "delvOrders": 439,
+          "totalOrders": 545
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0159,
+          "exceptionsCount": 5,
+          "delvOrders": 314,
+          "totalOrders": 413
+        },
+        {
+          "storeId": "19665",
+          "exceptions": 0.0676,
+          "exceptionsCount": 15,
+          "delvOrders": 222,
+          "totalOrders": 292
+        },
+        {
+          "storeId": "19509",
+          "exceptions": 0.1455,
+          "exceptionsCount": 56,
+          "delvOrders": 385,
+          "totalOrders": 526
         },
         {
           "storeId": "19507",
@@ -1477,53 +1516,53 @@
           "totalOrders": 302
         },
         {
+          "storeId": "19511",
+          "exceptions": 0.103,
+          "exceptionsCount": 34,
+          "delvOrders": 330,
+          "totalOrders": 471
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.0736,
+          "exceptionsCount": 17,
+          "delvOrders": 231,
+          "totalOrders": 483
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.4239,
+          "exceptionsCount": 78,
+          "delvOrders": 184,
+          "totalOrders": 247
+        },
+        {
           "storeId": "19519",
-          "exceptions": 0.212,
-          "exceptionsCount": 106,
-          "delvOrders": 500,
-          "totalOrders": 756
-        },
-        {
-          "storeId": "19665",
-          "exceptions": 0.0769,
-          "exceptionsCount": 12,
-          "delvOrders": 156,
-          "totalOrders": 210
-        },
-        {
-          "storeId": "19509",
-          "exceptions": 0.1796,
-          "exceptionsCount": 51,
-          "delvOrders": 284,
-          "totalOrders": 375
+          "exceptions": 0.2285,
+          "exceptionsCount": 149,
+          "delvOrders": 652,
+          "totalOrders": 993
         },
         {
           "storeId": "19894",
-          "exceptions": 0.1356,
-          "exceptionsCount": 32,
-          "delvOrders": 236,
-          "totalOrders": 339
+          "exceptions": 0.1411,
+          "exceptionsCount": 47,
+          "delvOrders": 333,
+          "totalOrders": 454
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.052,
-          "exceptionsCount": 9,
-          "delvOrders": 173,
-          "totalOrders": 255
+          "storeId": "19635",
+          "exceptions": 0.0359,
+          "exceptionsCount": 7,
+          "delvOrders": 195,
+          "totalOrders": 314
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0993,
-          "exceptionsCount": 15,
-          "delvOrders": 151,
-          "totalOrders": 217
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.2238,
-          "exceptionsCount": 81,
-          "delvOrders": 362,
-          "totalOrders": 469
+          "storeId": "19714",
+          "exceptions": 0.1136,
+          "exceptionsCount": 31,
+          "delvOrders": 273,
+          "totalOrders": 341
         }
       ]
     }
@@ -2794,32 +2833,11 @@
       ],
       "set": [
         {
-          "storeId": "19562",
-          "exceptions": 0.1457,
-          "exceptionsCount": 119,
-          "delvOrders": 817,
-          "totalOrders": 1825
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.2127,
-          "exceptionsCount": 484,
-          "delvOrders": 2276,
-          "totalOrders": 3055
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.0968,
-          "exceptionsCount": 238,
-          "delvOrders": 2459,
-          "totalOrders": 3104
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.1713,
-          "exceptionsCount": 202,
-          "delvOrders": 1179,
-          "totalOrders": 1558
+          "storeId": "19512",
+          "exceptions": 0.0728,
+          "exceptionsCount": 109,
+          "delvOrders": 1497,
+          "totalOrders": 2186
         },
         {
           "storeId": "19504",
@@ -2829,32 +2847,18 @@
           "totalOrders": 2717
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.0694,
-          "exceptionsCount": 184,
-          "delvOrders": 2652,
-          "totalOrders": 4235
+          "storeId": "19562",
+          "exceptions": 0.1457,
+          "exceptionsCount": 119,
+          "delvOrders": 817,
+          "totalOrders": 1825
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.0689,
-          "exceptionsCount": 102,
-          "delvOrders": 1481,
-          "totalOrders": 2576
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0469,
-          "exceptionsCount": 80,
-          "delvOrders": 1704,
-          "totalOrders": 2102
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.092,
-          "exceptionsCount": 188,
-          "delvOrders": 2044,
-          "totalOrders": 2662
+          "storeId": "19561",
+          "exceptions": 0.0918,
+          "exceptionsCount": 96,
+          "delvOrders": 1046,
+          "totalOrders": 1448
         },
         {
           "storeId": "19505",
@@ -2864,18 +2868,11 @@
           "totalOrders": 2523
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.1592,
-          "exceptionsCount": 174,
-          "delvOrders": 1093,
-          "totalOrders": 1805
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.1045,
-          "exceptionsCount": 205,
-          "delvOrders": 1962,
-          "totalOrders": 2744
+          "storeId": "19748",
+          "exceptions": 0.0273,
+          "exceptionsCount": 28,
+          "delvOrders": 1027,
+          "totalOrders": 1988
         },
         {
           "storeId": "19526",
@@ -2885,25 +2882,39 @@
           "totalOrders": 1804
         },
         {
-          "storeId": "19507",
-          "exceptions": 0.0767,
-          "exceptionsCount": 173,
-          "delvOrders": 2256,
-          "totalOrders": 3668
+          "storeId": "19515",
+          "exceptions": 0.2127,
+          "exceptionsCount": 484,
+          "delvOrders": 2276,
+          "totalOrders": 3055
         },
         {
-          "storeId": "19748",
-          "exceptions": 0.0273,
-          "exceptionsCount": 28,
-          "delvOrders": 1027,
-          "totalOrders": 1988
+          "storeId": "19518",
+          "exceptions": 0.0694,
+          "exceptionsCount": 184,
+          "delvOrders": 2652,
+          "totalOrders": 4235
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.182,
-          "exceptionsCount": 649,
-          "delvOrders": 3565,
-          "totalOrders": 6206
+          "storeId": "19560",
+          "exceptions": 0.4369,
+          "exceptionsCount": 1311,
+          "delvOrders": 3001,
+          "totalOrders": 4023
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.0968,
+          "exceptionsCount": 238,
+          "delvOrders": 2459,
+          "totalOrders": 3104
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0469,
+          "exceptionsCount": 80,
+          "delvOrders": 1704,
+          "totalOrders": 2102
         },
         {
           "storeId": "19665",
@@ -2920,6 +2931,41 @@
           "totalOrders": 2821
         },
         {
+          "storeId": "19507",
+          "exceptions": 0.0767,
+          "exceptionsCount": 173,
+          "delvOrders": 2256,
+          "totalOrders": 3668
+        },
+        {
+          "storeId": "19511",
+          "exceptions": 0.1045,
+          "exceptionsCount": 205,
+          "delvOrders": 1962,
+          "totalOrders": 2744
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.0689,
+          "exceptionsCount": 102,
+          "delvOrders": 1481,
+          "totalOrders": 2576
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.1713,
+          "exceptionsCount": 202,
+          "delvOrders": 1179,
+          "totalOrders": 1558
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.182,
+          "exceptionsCount": 649,
+          "delvOrders": 3565,
+          "totalOrders": 6206
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.1461,
           "exceptionsCount": 265,
@@ -2927,55 +2973,27 @@
           "totalOrders": 2456
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0728,
-          "exceptionsCount": 109,
-          "delvOrders": 1497,
-          "totalOrders": 2186
+          "storeId": "19635",
+          "exceptions": 0.1592,
+          "exceptionsCount": 174,
+          "delvOrders": 1093,
+          "totalOrders": 1805
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0918,
-          "exceptionsCount": 96,
-          "delvOrders": 1046,
-          "totalOrders": 1448
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.4369,
-          "exceptionsCount": 1311,
-          "delvOrders": 3001,
-          "totalOrders": 4023
+          "storeId": "19714",
+          "exceptions": 0.092,
+          "exceptionsCount": 188,
+          "delvOrders": 2044,
+          "totalOrders": 2662
         }
       ],
       "out": [
         {
-          "storeId": "19562",
-          "exceptions": 0.1348,
-          "exceptionsCount": 202,
-          "delvOrders": 1498,
-          "totalOrders": 2029
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.141,
-          "exceptionsCount": 327,
-          "delvOrders": 2319,
-          "totalOrders": 3215
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.0949,
-          "exceptionsCount": 276,
-          "delvOrders": 2909,
-          "totalOrders": 3605
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.1182,
-          "exceptionsCount": 147,
-          "delvOrders": 1244,
-          "totalOrders": 1717
+          "storeId": "19512",
+          "exceptions": 0.0295,
+          "exceptionsCount": 50,
+          "delvOrders": 1693,
+          "totalOrders": 2422
         },
         {
           "storeId": "19504",
@@ -2985,32 +3003,18 @@
           "totalOrders": 2758
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.0913,
-          "exceptionsCount": 242,
-          "delvOrders": 2650,
-          "totalOrders": 4463
+          "storeId": "19562",
+          "exceptions": 0.1348,
+          "exceptionsCount": 202,
+          "delvOrders": 1498,
+          "totalOrders": 2029
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.0524,
-          "exceptionsCount": 75,
-          "delvOrders": 1432,
-          "totalOrders": 2547
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0559,
-          "exceptionsCount": 107,
-          "delvOrders": 1913,
-          "totalOrders": 2319
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.0732,
-          "exceptionsCount": 154,
-          "delvOrders": 2105,
-          "totalOrders": 2716
+          "storeId": "19561",
+          "exceptions": 0.0778,
+          "exceptionsCount": 91,
+          "delvOrders": 1169,
+          "totalOrders": 1625
         },
         {
           "storeId": "19505",
@@ -3020,18 +3024,11 @@
           "totalOrders": 2784
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0961,
-          "exceptionsCount": 107,
-          "delvOrders": 1114,
-          "totalOrders": 1907
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.0908,
-          "exceptionsCount": 193,
-          "delvOrders": 2126,
-          "totalOrders": 2951
+          "storeId": "19748",
+          "exceptions": 0.0245,
+          "exceptionsCount": 32,
+          "delvOrders": 1307,
+          "totalOrders": 2413
         },
         {
           "storeId": "19526",
@@ -3041,25 +3038,39 @@
           "totalOrders": 2018
         },
         {
-          "storeId": "19507",
-          "exceptions": 0.0535,
-          "exceptionsCount": 122,
-          "delvOrders": 2282,
-          "totalOrders": 2978
+          "storeId": "19515",
+          "exceptions": 0.141,
+          "exceptionsCount": 327,
+          "delvOrders": 2319,
+          "totalOrders": 3215
         },
         {
-          "storeId": "19748",
-          "exceptions": 0.0245,
-          "exceptionsCount": 32,
-          "delvOrders": 1307,
-          "totalOrders": 2413
+          "storeId": "19518",
+          "exceptions": 0.0913,
+          "exceptionsCount": 242,
+          "delvOrders": 2650,
+          "totalOrders": 4463
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.195,
-          "exceptionsCount": 703,
-          "delvOrders": 3606,
-          "totalOrders": 6238
+          "storeId": "19560",
+          "exceptions": 0.3242,
+          "exceptionsCount": 1071,
+          "delvOrders": 3304,
+          "totalOrders": 4465
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.0949,
+          "exceptionsCount": 276,
+          "delvOrders": 2909,
+          "totalOrders": 3605
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0559,
+          "exceptionsCount": 107,
+          "delvOrders": 1913,
+          "totalOrders": 2319
         },
         {
           "storeId": "19665",
@@ -3076,6 +3087,41 @@
           "totalOrders": 3268
         },
         {
+          "storeId": "19507",
+          "exceptions": 0.0535,
+          "exceptionsCount": 122,
+          "delvOrders": 2282,
+          "totalOrders": 2978
+        },
+        {
+          "storeId": "19511",
+          "exceptions": 0.0908,
+          "exceptionsCount": 193,
+          "delvOrders": 2126,
+          "totalOrders": 2951
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.0524,
+          "exceptionsCount": 75,
+          "delvOrders": 1432,
+          "totalOrders": 2547
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.1182,
+          "exceptionsCount": 147,
+          "delvOrders": 1244,
+          "totalOrders": 1717
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.195,
+          "exceptionsCount": 703,
+          "delvOrders": 3606,
+          "totalOrders": 6238
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.1383,
           "exceptionsCount": 279,
@@ -3083,55 +3129,27 @@
           "totalOrders": 2746
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0295,
-          "exceptionsCount": 50,
-          "delvOrders": 1693,
-          "totalOrders": 2422
+          "storeId": "19635",
+          "exceptions": 0.0961,
+          "exceptionsCount": 107,
+          "delvOrders": 1114,
+          "totalOrders": 1907
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0778,
-          "exceptionsCount": 91,
-          "delvOrders": 1169,
-          "totalOrders": 1625
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.3242,
-          "exceptionsCount": 1071,
-          "delvOrders": 3304,
-          "totalOrders": 4465
+          "storeId": "19714",
+          "exceptions": 0.0732,
+          "exceptionsCount": 154,
+          "delvOrders": 2105,
+          "totalOrders": 2716
         }
       ],
       "nov": [
         {
-          "storeId": "19562",
-          "exceptions": 0.1055,
-          "exceptionsCount": 175,
-          "delvOrders": 1659,
-          "totalOrders": 2099
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.1535,
-          "exceptionsCount": 374,
-          "delvOrders": 2437,
-          "totalOrders": 3277
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.1194,
-          "exceptionsCount": 350,
-          "delvOrders": 2931,
-          "totalOrders": 3635
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.3075,
-          "exceptionsCount": 322,
-          "delvOrders": 1047,
-          "totalOrders": 1473
+          "storeId": "19512",
+          "exceptions": 0.0236,
+          "exceptionsCount": 39,
+          "delvOrders": 1656,
+          "totalOrders": 2415
         },
         {
           "storeId": "19504",
@@ -3141,32 +3159,18 @@
           "totalOrders": 2447
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.1033,
-          "exceptionsCount": 265,
-          "delvOrders": 2566,
-          "totalOrders": 4082
+          "storeId": "19562",
+          "exceptions": 0.1055,
+          "exceptionsCount": 175,
+          "delvOrders": 1659,
+          "totalOrders": 2099
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.1061,
-          "exceptionsCount": 138,
-          "delvOrders": 1301,
-          "totalOrders": 2213
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0404,
-          "exceptionsCount": 73,
-          "delvOrders": 1805,
-          "totalOrders": 2227
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.0955,
-          "exceptionsCount": 212,
-          "delvOrders": 2221,
-          "totalOrders": 2803
+          "storeId": "19561",
+          "exceptions": 0.0375,
+          "exceptionsCount": 46,
+          "delvOrders": 1227,
+          "totalOrders": 1670
         },
         {
           "storeId": "19505",
@@ -3176,18 +3180,11 @@
           "totalOrders": 2692
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0791,
-          "exceptionsCount": 85,
-          "delvOrders": 1074,
-          "totalOrders": 1931
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.0897,
-          "exceptionsCount": 186,
-          "delvOrders": 2073,
-          "totalOrders": 2920
+          "storeId": "19748",
+          "exceptions": 0.0467,
+          "exceptionsCount": 30,
+          "delvOrders": 642,
+          "totalOrders": 1242
         },
         {
           "storeId": "19526",
@@ -3197,25 +3194,39 @@
           "totalOrders": 1865
         },
         {
-          "storeId": "19507",
-          "exceptions": 0.0518,
-          "exceptionsCount": 56,
-          "delvOrders": 1081,
-          "totalOrders": 1394
+          "storeId": "19515",
+          "exceptions": 0.1535,
+          "exceptionsCount": 374,
+          "delvOrders": 2437,
+          "totalOrders": 3277
         },
         {
-          "storeId": "19748",
-          "exceptions": 0.0467,
-          "exceptionsCount": 30,
-          "delvOrders": 642,
-          "totalOrders": 1242
+          "storeId": "19518",
+          "exceptions": 0.1033,
+          "exceptionsCount": 265,
+          "delvOrders": 2566,
+          "totalOrders": 4082
         },
         {
-          "storeId": "19519",
-          "exceptions": 0.2045,
-          "exceptionsCount": 705,
-          "delvOrders": 3448,
-          "totalOrders": 5845
+          "storeId": "19560",
+          "exceptions": 0.2918,
+          "exceptionsCount": 1030,
+          "delvOrders": 3530,
+          "totalOrders": 4660
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.1194,
+          "exceptionsCount": 350,
+          "delvOrders": 2931,
+          "totalOrders": 3635
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0404,
+          "exceptionsCount": 73,
+          "delvOrders": 1805,
+          "totalOrders": 2227
         },
         {
           "storeId": "19665",
@@ -3232,6 +3243,41 @@
           "totalOrders": 3419
         },
         {
+          "storeId": "19507",
+          "exceptions": 0.0518,
+          "exceptionsCount": 56,
+          "delvOrders": 1081,
+          "totalOrders": 1394
+        },
+        {
+          "storeId": "19511",
+          "exceptions": 0.0897,
+          "exceptionsCount": 186,
+          "delvOrders": 2073,
+          "totalOrders": 2920
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.1061,
+          "exceptionsCount": 138,
+          "delvOrders": 1301,
+          "totalOrders": 2213
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.3075,
+          "exceptionsCount": 322,
+          "delvOrders": 1047,
+          "totalOrders": 1473
+        },
+        {
+          "storeId": "19519",
+          "exceptions": 0.2045,
+          "exceptionsCount": 705,
+          "delvOrders": 3448,
+          "totalOrders": 5845
+        },
+        {
           "storeId": "19894",
           "exceptions": 0.2179,
           "exceptionsCount": 454,
@@ -3239,118 +3285,118 @@
           "totalOrders": 2822
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.0236,
-          "exceptionsCount": 39,
-          "delvOrders": 1656,
-          "totalOrders": 2415
+          "storeId": "19635",
+          "exceptions": 0.0791,
+          "exceptionsCount": 85,
+          "delvOrders": 1074,
+          "totalOrders": 1931
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0375,
-          "exceptionsCount": 46,
-          "delvOrders": 1227,
-          "totalOrders": 1670
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.2918,
-          "exceptionsCount": 1030,
-          "delvOrders": 3530,
-          "totalOrders": 4660
+          "storeId": "19714",
+          "exceptions": 0.0955,
+          "exceptionsCount": 212,
+          "delvOrders": 2221,
+          "totalOrders": 2803
         }
       ],
       "dez": [
         {
-          "storeId": "19562",
-          "exceptions": 0.1035,
-          "exceptionsCount": 86,
-          "delvOrders": 831,
-          "totalOrders": 1098
-        },
-        {
-          "storeId": "19515",
-          "exceptions": 0.1753,
-          "exceptionsCount": 267,
-          "delvOrders": 1523,
-          "totalOrders": 2043
-        },
-        {
-          "storeId": "19704",
-          "exceptions": 0.1654,
-          "exceptionsCount": 275,
-          "delvOrders": 1663,
-          "totalOrders": 2017
-        },
-        {
-          "storeId": "19720",
-          "exceptions": 0.3366,
-          "exceptionsCount": 204,
-          "delvOrders": 606,
-          "totalOrders": 828
+          "storeId": "19512",
+          "exceptions": 0.0224,
+          "exceptionsCount": 22,
+          "delvOrders": 982,
+          "totalOrders": 1455
         },
         {
           "storeId": "19504",
-          "exceptions": 0.0932,
-          "exceptionsCount": 98,
-          "delvOrders": 1051,
-          "totalOrders": 1471
+          "exceptions": 0.092,
+          "exceptionsCount": 103,
+          "delvOrders": 1119,
+          "totalOrders": 1559
         },
         {
-          "storeId": "19518",
-          "exceptions": 0.112,
-          "exceptionsCount": 177,
-          "delvOrders": 1581,
-          "totalOrders": 2574
+          "storeId": "19562",
+          "exceptions": 0.1014,
+          "exceptionsCount": 93,
+          "delvOrders": 917,
+          "totalOrders": 1197
         },
         {
-          "storeId": "19508",
-          "exceptions": 0.1117,
-          "exceptionsCount": 85,
-          "delvOrders": 761,
-          "totalOrders": 1367
-        },
-        {
-          "storeId": "19844",
-          "exceptions": 0.0317,
-          "exceptionsCount": 35,
-          "delvOrders": 1105,
-          "totalOrders": 1375
-        },
-        {
-          "storeId": "19714",
-          "exceptions": 0.0942,
-          "exceptionsCount": 115,
-          "delvOrders": 1221,
-          "totalOrders": 1545
+          "storeId": "19561",
+          "exceptions": 0.0588,
+          "exceptionsCount": 48,
+          "delvOrders": 817,
+          "totalOrders": 1141
         },
         {
           "storeId": "19505",
-          "exceptions": 0.0564,
-          "exceptionsCount": 70,
-          "delvOrders": 1241,
-          "totalOrders": 1595
+          "exceptions": 0.054,
+          "exceptionsCount": 72,
+          "delvOrders": 1333,
+          "totalOrders": 1710
         },
         {
-          "storeId": "19635",
-          "exceptions": 0.0357,
-          "exceptionsCount": 22,
-          "delvOrders": 617,
-          "totalOrders": 1108
-        },
-        {
-          "storeId": "19511",
-          "exceptions": 0.09,
-          "exceptionsCount": 113,
-          "delvOrders": 1255,
-          "totalOrders": 1765
+          "storeId": "19748",
+          "exceptions": 0.0433,
+          "exceptionsCount": 20,
+          "delvOrders": 462,
+          "totalOrders": 823
         },
         {
           "storeId": "19526",
-          "exceptions": 0.0592,
-          "exceptionsCount": 52,
-          "delvOrders": 879,
-          "totalOrders": 1113
+          "exceptions": 0.0586,
+          "exceptionsCount": 55,
+          "delvOrders": 939,
+          "totalOrders": 1189
+        },
+        {
+          "storeId": "19515",
+          "exceptions": 0.1819,
+          "exceptionsCount": 292,
+          "delvOrders": 1605,
+          "totalOrders": 2166
+        },
+        {
+          "storeId": "19518",
+          "exceptions": 0.108,
+          "exceptionsCount": 181,
+          "delvOrders": 1676,
+          "totalOrders": 2728
+        },
+        {
+          "storeId": "19560",
+          "exceptions": 0.2618,
+          "exceptionsCount": 466,
+          "delvOrders": 1780,
+          "totalOrders": 2401
+        },
+        {
+          "storeId": "19704",
+          "exceptions": 0.1563,
+          "exceptionsCount": 282,
+          "delvOrders": 1804,
+          "totalOrders": 2191
+        },
+        {
+          "storeId": "19844",
+          "exceptions": 0.0303,
+          "exceptionsCount": 36,
+          "delvOrders": 1189,
+          "totalOrders": 1488
+        },
+        {
+          "storeId": "19665",
+          "exceptions": 0.0564,
+          "exceptionsCount": 46,
+          "delvOrders": 816,
+          "totalOrders": 1122
+        },
+        {
+          "storeId": "19509",
+          "exceptions": 0.1453,
+          "exceptionsCount": 218,
+          "delvOrders": 1500,
+          "totalOrders": 2040
         },
         {
           "storeId": "19507",
@@ -3360,53 +3406,53 @@
           "totalOrders": 1016
         },
         {
+          "storeId": "19511",
+          "exceptions": 0.0895,
+          "exceptionsCount": 119,
+          "delvOrders": 1329,
+          "totalOrders": 1880
+        },
+        {
+          "storeId": "19508",
+          "exceptions": 0.1046,
+          "exceptionsCount": 91,
+          "delvOrders": 870,
+          "totalOrders": 1578
+        },
+        {
+          "storeId": "19720",
+          "exceptions": 0.348,
+          "exceptionsCount": 229,
+          "delvOrders": 658,
+          "totalOrders": 897
+        },
+        {
           "storeId": "19519",
-          "exceptions": 0.225,
-          "exceptionsCount": 510,
-          "delvOrders": 2267,
-          "totalOrders": 3579
-        },
-        {
-          "storeId": "19665",
-          "exceptions": 0.0573,
-          "exceptionsCount": 43,
-          "delvOrders": 750,
-          "totalOrders": 1040
-        },
-        {
-          "storeId": "19509",
-          "exceptions": 0.1523,
-          "exceptionsCount": 213,
-          "delvOrders": 1399,
-          "totalOrders": 1889
+          "exceptions": 0.2286,
+          "exceptionsCount": 553,
+          "delvOrders": 2419,
+          "totalOrders": 3816
         },
         {
           "storeId": "19894",
-          "exceptions": 0.1731,
-          "exceptionsCount": 206,
-          "delvOrders": 1190,
-          "totalOrders": 1622
+          "exceptions": 0.1717,
+          "exceptionsCount": 221,
+          "delvOrders": 1287,
+          "totalOrders": 1737
         },
         {
-          "storeId": "19512",
-          "exceptions": 0.024,
-          "exceptionsCount": 22,
-          "delvOrders": 915,
-          "totalOrders": 1344
+          "storeId": "19635",
+          "exceptions": 0.0344,
+          "exceptionsCount": 23,
+          "delvOrders": 669,
+          "totalOrders": 1203
         },
         {
-          "storeId": "19561",
-          "exceptions": 0.0587,
-          "exceptionsCount": 44,
-          "delvOrders": 749,
-          "totalOrders": 1047
-        },
-        {
-          "storeId": "19560",
-          "exceptions": 0.2724,
-          "exceptionsCount": 450,
-          "delvOrders": 1652,
-          "totalOrders": 2233
+          "storeId": "19714",
+          "exceptions": 0.0942,
+          "exceptionsCount": 115,
+          "delvOrders": 1221,
+          "totalOrders": 1545
         }
       ]
     },
@@ -4485,28 +4531,10 @@
       ],
       "set": [
         {
-          "storeId": "19562",
-          "adt": 34.73,
-          "extreme": 0.2357,
-          "orders": 1825
-        },
-        {
-          "storeId": "19515",
-          "adt": 34.93,
-          "extreme": 0.2615,
-          "orders": 3055
-        },
-        {
-          "storeId": "19704",
-          "adt": 22.1,
-          "extreme": 0.0077,
-          "orders": 3104
-        },
-        {
-          "storeId": "19720",
-          "adt": 30.76,
-          "extreme": 0.1595,
-          "orders": 1558
+          "storeId": "19512",
+          "adt": 23.55,
+          "extreme": 0.0114,
+          "orders": 2186
         },
         {
           "storeId": "19504",
@@ -4515,28 +4543,16 @@
           "orders": 2717
         },
         {
-          "storeId": "19518",
-          "adt": 26.59,
-          "extreme": 0.0675,
-          "orders": 4235
+          "storeId": "19562",
+          "adt": 34.73,
+          "extreme": 0.2357,
+          "orders": 1825
         },
         {
-          "storeId": "19508",
-          "adt": 25.85,
-          "extreme": 0.0311,
-          "orders": 2576
-        },
-        {
-          "storeId": "19844",
-          "adt": 21.47,
-          "extreme": 0.0053,
-          "orders": 2102
-        },
-        {
-          "storeId": "19714",
-          "adt": 26.2,
-          "extreme": 0.0627,
-          "orders": 2662
+          "storeId": "19561",
+          "adt": 33.48,
+          "extreme": 0.2001,
+          "orders": 1448
         },
         {
           "storeId": "19505",
@@ -4545,16 +4561,10 @@
           "orders": 2523
         },
         {
-          "storeId": "19635",
-          "adt": 23.67,
-          "extreme": 0.0247,
-          "orders": 1805
-        },
-        {
-          "storeId": "19511",
-          "adt": 22.86,
-          "extreme": 0.0245,
-          "orders": 2744
+          "storeId": "19748",
+          "adt": 22.92,
+          "extreme": 0.0156,
+          "orders": 1988
         },
         {
           "storeId": "19526",
@@ -4563,22 +4573,34 @@
           "orders": 1804
         },
         {
-          "storeId": "19507",
-          "adt": 23.14,
-          "extreme": 0.0121,
-          "orders": 3668
+          "storeId": "19515",
+          "adt": 34.93,
+          "extreme": 0.2615,
+          "orders": 3055
         },
         {
-          "storeId": "19748",
-          "adt": 22.92,
-          "extreme": 0.0156,
-          "orders": 1988
+          "storeId": "19518",
+          "adt": 26.59,
+          "extreme": 0.0675,
+          "orders": 4235
         },
         {
-          "storeId": "19519",
-          "adt": 25.75,
-          "extreme": 0.0749,
-          "orders": 6206
+          "storeId": "19560",
+          "adt": 23.69,
+          "extreme": 0.0643,
+          "orders": 4023
+        },
+        {
+          "storeId": "19704",
+          "adt": 22.1,
+          "extreme": 0.0077,
+          "orders": 3104
+        },
+        {
+          "storeId": "19844",
+          "adt": 21.47,
+          "extreme": 0.0053,
+          "orders": 2102
         },
         {
           "storeId": "19665",
@@ -4593,54 +4615,60 @@
           "orders": 2821
         },
         {
+          "storeId": "19507",
+          "adt": 23.14,
+          "extreme": 0.0121,
+          "orders": 3668
+        },
+        {
+          "storeId": "19511",
+          "adt": 22.86,
+          "extreme": 0.0245,
+          "orders": 2744
+        },
+        {
+          "storeId": "19508",
+          "adt": 25.85,
+          "extreme": 0.0311,
+          "orders": 2576
+        },
+        {
+          "storeId": "19720",
+          "adt": 30.76,
+          "extreme": 0.1595,
+          "orders": 1558
+        },
+        {
+          "storeId": "19519",
+          "adt": 25.75,
+          "extreme": 0.0749,
+          "orders": 6206
+        },
+        {
           "storeId": "19894",
           "adt": 24.56,
           "extreme": 0.0386,
           "orders": 2456
         },
         {
-          "storeId": "19512",
-          "adt": 23.55,
-          "extreme": 0.0114,
-          "orders": 2186
+          "storeId": "19635",
+          "adt": 23.67,
+          "extreme": 0.0247,
+          "orders": 1805
         },
         {
-          "storeId": "19561",
-          "adt": 33.48,
-          "extreme": 0.2001,
-          "orders": 1448
-        },
-        {
-          "storeId": "19560",
-          "adt": 23.69,
-          "extreme": 0.0643,
-          "orders": 4023
+          "storeId": "19714",
+          "adt": 26.2,
+          "extreme": 0.0627,
+          "orders": 2662
         }
       ],
       "out": [
         {
-          "storeId": "19562",
-          "adt": 36.71,
-          "extreme": 0.2179,
-          "orders": 2029
-        },
-        {
-          "storeId": "19515",
-          "adt": 33.9,
-          "extreme": 0.2247,
-          "orders": 3215
-        },
-        {
-          "storeId": "19704",
-          "adt": 24.05,
-          "extreme": 0.0254,
-          "orders": 3605
-        },
-        {
-          "storeId": "19720",
-          "adt": 25.28,
-          "extreme": 0.0844,
-          "orders": 1717
+          "storeId": "19512",
+          "adt": 23.2,
+          "extreme": 0.01,
+          "orders": 2422
         },
         {
           "storeId": "19504",
@@ -4649,28 +4677,16 @@
           "orders": 2758
         },
         {
-          "storeId": "19518",
-          "adt": 24.39,
-          "extreme": 0.054,
-          "orders": 4463
+          "storeId": "19562",
+          "adt": 36.71,
+          "extreme": 0.2179,
+          "orders": 2029
         },
         {
-          "storeId": "19508",
-          "adt": 26.47,
-          "extreme": 0.0609,
-          "orders": 2547
-        },
-        {
-          "storeId": "19844",
-          "adt": 21.91,
-          "extreme": 0.0241,
-          "orders": 2319
-        },
-        {
-          "storeId": "19714",
-          "adt": 25.14,
-          "extreme": 0.0719,
-          "orders": 2716
+          "storeId": "19561",
+          "adt": 28.87,
+          "extreme": 0.1155,
+          "orders": 1625
         },
         {
           "storeId": "19505",
@@ -4679,16 +4695,10 @@
           "orders": 2784
         },
         {
-          "storeId": "19635",
-          "adt": 23.91,
-          "extreme": 0.0315,
-          "orders": 1907
-        },
-        {
-          "storeId": "19511",
-          "adt": 23.8,
-          "extreme": 0.0602,
-          "orders": 2951
+          "storeId": "19748",
+          "adt": 23.21,
+          "extreme": 0.023,
+          "orders": 2413
         },
         {
           "storeId": "19526",
@@ -4697,22 +4707,34 @@
           "orders": 2018
         },
         {
-          "storeId": "19507",
-          "adt": 25.12,
-          "extreme": 0.0885,
-          "orders": 2978
+          "storeId": "19515",
+          "adt": 33.9,
+          "extreme": 0.2247,
+          "orders": 3215
         },
         {
-          "storeId": "19748",
-          "adt": 23.21,
-          "extreme": 0.023,
-          "orders": 2413
+          "storeId": "19518",
+          "adt": 24.39,
+          "extreme": 0.054,
+          "orders": 4463
         },
         {
-          "storeId": "19519",
-          "adt": 24.65,
-          "extreme": 0.0399,
-          "orders": 6238
+          "storeId": "19560",
+          "adt": 31.62,
+          "extreme": 0.2383,
+          "orders": 4465
+        },
+        {
+          "storeId": "19704",
+          "adt": 24.05,
+          "extreme": 0.0254,
+          "orders": 3605
+        },
+        {
+          "storeId": "19844",
+          "adt": 21.91,
+          "extreme": 0.0241,
+          "orders": 2319
         },
         {
           "storeId": "19665",
@@ -4727,54 +4749,60 @@
           "orders": 3268
         },
         {
+          "storeId": "19507",
+          "adt": 25.12,
+          "extreme": 0.0885,
+          "orders": 2978
+        },
+        {
+          "storeId": "19511",
+          "adt": 23.8,
+          "extreme": 0.0602,
+          "orders": 2951
+        },
+        {
+          "storeId": "19508",
+          "adt": 26.47,
+          "extreme": 0.0609,
+          "orders": 2547
+        },
+        {
+          "storeId": "19720",
+          "adt": 25.28,
+          "extreme": 0.0844,
+          "orders": 1717
+        },
+        {
+          "storeId": "19519",
+          "adt": 24.65,
+          "extreme": 0.0399,
+          "orders": 6238
+        },
+        {
           "storeId": "19894",
           "adt": 24.28,
           "extreme": 0.0233,
           "orders": 2746
         },
         {
-          "storeId": "19512",
-          "adt": 23.2,
-          "extreme": 0.01,
-          "orders": 2422
+          "storeId": "19635",
+          "adt": 23.91,
+          "extreme": 0.0315,
+          "orders": 1907
         },
         {
-          "storeId": "19561",
-          "adt": 28.87,
-          "extreme": 0.1155,
-          "orders": 1625
-        },
-        {
-          "storeId": "19560",
-          "adt": 31.62,
-          "extreme": 0.2383,
-          "orders": 4465
+          "storeId": "19714",
+          "adt": 25.14,
+          "extreme": 0.0719,
+          "orders": 2716
         }
       ],
       "nov": [
         {
-          "storeId": "19562",
-          "adt": 33.75,
-          "extreme": 0.2315,
-          "orders": 2099
-        },
-        {
-          "storeId": "19515",
-          "adt": 29.85,
-          "extreme": 0.1082,
-          "orders": 3277
-        },
-        {
-          "storeId": "19704",
-          "adt": 26.1,
-          "extreme": 0.0539,
-          "orders": 3635
-        },
-        {
-          "storeId": "19720",
-          "adt": 25.58,
-          "extreme": 0.0908,
-          "orders": 1473
+          "storeId": "19512",
+          "adt": 24.22,
+          "extreme": 0.0224,
+          "orders": 2415
         },
         {
           "storeId": "19504",
@@ -4783,28 +4811,16 @@
           "orders": 2447
         },
         {
-          "storeId": "19518",
-          "adt": 25.8,
-          "extreme": 0.0714,
-          "orders": 4082
+          "storeId": "19562",
+          "adt": 33.75,
+          "extreme": 0.2315,
+          "orders": 2099
         },
         {
-          "storeId": "19508",
-          "adt": 25.72,
-          "extreme": 0.027,
-          "orders": 2213
-        },
-        {
-          "storeId": "19844",
-          "adt": 23.24,
-          "extreme": 0.0416,
-          "orders": 2227
-        },
-        {
-          "storeId": "19714",
-          "adt": 22.95,
-          "extreme": 0.0334,
-          "orders": 2803
+          "storeId": "19561",
+          "adt": 26.75,
+          "extreme": 0.048,
+          "orders": 1670
         },
         {
           "storeId": "19505",
@@ -4813,16 +4829,10 @@
           "orders": 2692
         },
         {
-          "storeId": "19635",
-          "adt": 22.44,
-          "extreme": 0.0074,
-          "orders": 1931
-        },
-        {
-          "storeId": "19511",
-          "adt": 24.73,
-          "extreme": 0.0537,
-          "orders": 2920
+          "storeId": "19748",
+          "adt": 24.32,
+          "extreme": 0.0343,
+          "orders": 1242
         },
         {
           "storeId": "19526",
@@ -4831,22 +4841,34 @@
           "orders": 1865
         },
         {
-          "storeId": "19507",
-          "adt": 24.99,
-          "extreme": 0.0786,
-          "orders": 1394
+          "storeId": "19515",
+          "adt": 29.85,
+          "extreme": 0.1082,
+          "orders": 3277
         },
         {
-          "storeId": "19748",
-          "adt": 24.32,
-          "extreme": 0.0343,
-          "orders": 1242
+          "storeId": "19518",
+          "adt": 25.8,
+          "extreme": 0.0714,
+          "orders": 4082
         },
         {
-          "storeId": "19519",
-          "adt": 22.9,
-          "extreme": 0.0333,
-          "orders": 5845
+          "storeId": "19560",
+          "adt": 43.08,
+          "extreme": 0.365,
+          "orders": 4660
+        },
+        {
+          "storeId": "19704",
+          "adt": 26.1,
+          "extreme": 0.0539,
+          "orders": 3635
+        },
+        {
+          "storeId": "19844",
+          "adt": 23.24,
+          "extreme": 0.0416,
+          "orders": 2227
         },
         {
           "storeId": "19665",
@@ -4861,108 +4883,138 @@
           "orders": 3419
         },
         {
+          "storeId": "19507",
+          "adt": 24.99,
+          "extreme": 0.0786,
+          "orders": 1394
+        },
+        {
+          "storeId": "19511",
+          "adt": 24.73,
+          "extreme": 0.0537,
+          "orders": 2920
+        },
+        {
+          "storeId": "19508",
+          "adt": 25.72,
+          "extreme": 0.027,
+          "orders": 2213
+        },
+        {
+          "storeId": "19720",
+          "adt": 25.58,
+          "extreme": 0.0908,
+          "orders": 1473
+        },
+        {
+          "storeId": "19519",
+          "adt": 22.9,
+          "extreme": 0.0333,
+          "orders": 5845
+        },
+        {
           "storeId": "19894",
           "adt": 25.38,
           "extreme": 0.0676,
           "orders": 2822
         },
         {
-          "storeId": "19512",
-          "adt": 24.22,
-          "extreme": 0.0224,
-          "orders": 2415
+          "storeId": "19635",
+          "adt": 22.44,
+          "extreme": 0.0074,
+          "orders": 1931
         },
         {
-          "storeId": "19561",
-          "adt": 26.75,
-          "extreme": 0.048,
-          "orders": 1670
-        },
-        {
-          "storeId": "19560",
-          "adt": 43.08,
-          "extreme": 0.365,
-          "orders": 4660
+          "storeId": "19714",
+          "adt": 22.95,
+          "extreme": 0.0334,
+          "orders": 2803
         }
       ],
       "dez": [
         {
-          "storeId": "19562",
-          "adt": 33.14,
-          "extreme": 0.212,
-          "orders": 1098
-        },
-        {
-          "storeId": "19515",
-          "adt": 27.3,
-          "extreme": 0.0932,
-          "orders": 2043
-        },
-        {
-          "storeId": "19704",
-          "adt": 25.44,
-          "extreme": 0.0476,
-          "orders": 2017
-        },
-        {
-          "storeId": "19720",
-          "adt": 38.46,
-          "extreme": 0.2687,
-          "orders": 828
+          "storeId": "19512",
+          "adt": 24.31,
+          "extreme": 0.0255,
+          "orders": 1455
         },
         {
           "storeId": "19504",
-          "adt": 25.94,
-          "extreme": 0.0923,
-          "orders": 1471
+          "adt": 26.34,
+          "extreme": 0.1019,
+          "orders": 1559
         },
         {
-          "storeId": "19518",
-          "adt": 22.96,
-          "extreme": 0.019,
-          "orders": 2574
+          "storeId": "19562",
+          "adt": 33.06,
+          "extreme": 0.201,
+          "orders": 1197
         },
         {
-          "storeId": "19508",
-          "adt": 27.75,
-          "extreme": 0.0499,
-          "orders": 1367
-        },
-        {
-          "storeId": "19844",
-          "adt": 24.42,
-          "extreme": 0.0235,
-          "orders": 1375
-        },
-        {
-          "storeId": "19714",
-          "adt": 23.76,
-          "extreme": 0.059,
-          "orders": 1545
+          "storeId": "19561",
+          "adt": 25.59,
+          "extreme": 0.0503,
+          "orders": 1141
         },
         {
           "storeId": "19505",
-          "adt": 22.71,
-          "extreme": 0.0097,
-          "orders": 1595
+          "adt": 22.69,
+          "extreme": 0.009,
+          "orders": 1710
         },
         {
-          "storeId": "19635",
-          "adt": 23.63,
-          "extreme": 0.0049,
-          "orders": 1108
-        },
-        {
-          "storeId": "19511",
-          "adt": 23.85,
-          "extreme": 0.0407,
-          "orders": 1765
+          "storeId": "19748",
+          "adt": 20.13,
+          "extreme": 0.0,
+          "orders": 823
         },
         {
           "storeId": "19526",
-          "adt": 23.02,
-          "extreme": 0.0148,
-          "orders": 1113
+          "adt": 22.84,
+          "extreme": 0.0138,
+          "orders": 1189
+        },
+        {
+          "storeId": "19515",
+          "adt": 27.46,
+          "extreme": 0.0972,
+          "orders": 2166
+        },
+        {
+          "storeId": "19518",
+          "adt": 23.0,
+          "extreme": 0.0191,
+          "orders": 2728
+        },
+        {
+          "storeId": "19560",
+          "adt": 33.57,
+          "extreme": 0.2612,
+          "orders": 2401
+        },
+        {
+          "storeId": "19704",
+          "adt": 25.73,
+          "extreme": 0.0528,
+          "orders": 2191
+        },
+        {
+          "storeId": "19844",
+          "adt": 24.59,
+          "extreme": 0.0244,
+          "orders": 1488
+        },
+        {
+          "storeId": "19665",
+          "adt": 27.35,
+          "extreme": 0.1397,
+          "orders": 1122
+        },
+        {
+          "storeId": "19509",
+          "adt": 31.21,
+          "extreme": 0.132,
+          "orders": 2040
         },
         {
           "storeId": "19507",
@@ -4971,135 +5023,59 @@
           "orders": 1016
         },
         {
+          "storeId": "19511",
+          "adt": 23.67,
+          "extreme": 0.0384,
+          "orders": 1880
+        },
+        {
+          "storeId": "19508",
+          "adt": 27.88,
+          "extreme": 0.0554,
+          "orders": 1578
+        },
+        {
+          "storeId": "19720",
+          "adt": 39.3,
+          "extreme": 0.2718,
+          "orders": 897
+        },
+        {
           "storeId": "19519",
-          "adt": 23.14,
-          "extreme": 0.0296,
-          "orders": 3579
-        },
-        {
-          "storeId": "19665",
-          "adt": 26.08,
-          "extreme": 0.1067,
-          "orders": 1040
-        },
-        {
-          "storeId": "19509",
-          "adt": 31.67,
-          "extreme": 0.1408,
-          "orders": 1889
+          "adt": 22.82,
+          "extreme": 0.0278,
+          "orders": 3816
         },
         {
           "storeId": "19894",
-          "adt": 24.6,
-          "extreme": 0.0387,
-          "orders": 1622
+          "adt": 24.87,
+          "extreme": 0.0412,
+          "orders": 1737
         },
         {
-          "storeId": "19512",
-          "adt": 24.44,
-          "extreme": 0.0262,
-          "orders": 1344
+          "storeId": "19635",
+          "adt": 23.63,
+          "extreme": 0.0045,
+          "orders": 1203
         },
         {
-          "storeId": "19561",
-          "adt": 25.28,
-          "extreme": 0.0455,
-          "orders": 1047
-        },
-        {
-          "storeId": "19560",
-          "adt": 33.74,
-          "extreme": 0.2615,
-          "orders": 2233
+          "storeId": "19714",
+          "adt": 23.76,
+          "extreme": 0.059,
+          "orders": 1545
         }
       ]
     }
   },
-  "updatedAt": "2026-12-18 22:05:38",
+  "updatedAt": "2026-12-19 22:05:24",
   "backfill": [
-    {
-      "storeId": "19748",
-      "name": "PADRE EUSTAQUIO",
-      "consultant": "Silvanira",
-      "franchisee": "Domino's",
-      "type": "C",
-      "missingCount": 32,
-      "missingDays": [
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "formattedDays": [
-        "16/11",
-        "17/11",
-        "18/11",
-        "19/11",
-        "20/11",
-        "21/11",
-        "22/11",
-        "23/11",
-        "24/11",
-        "25/11",
-        "26/11",
-        "27/11",
-        "28/11",
-        "29/11",
-        "30/11",
-        "01/12",
-        "02/12",
-        "03/12",
-        "04/12",
-        "05/12",
-        "06/12",
-        "07/12",
-        "08/12",
-        "09/12",
-        "10/12",
-        "11/12",
-        "12/12",
-        "13/12",
-        "14/12",
-        "15/12",
-        "16/12",
-        "17/12"
-      ]
-    },
     {
       "storeId": "19507",
       "name": "FLAMENGO",
       "consultant": "Erick",
       "franchisee": "Domino's",
       "type": "C",
-      "missingCount": 31,
+      "missingCount": 32,
       "missingDays": [
         "2026-10-26",
         "2026-10-27",
@@ -5131,7 +5107,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "formattedDays": [
         "26/10",
@@ -5164,7 +5141,66 @@
         "05/12",
         "06/12",
         "07/12",
-        "17/12"
+        "17/12",
+        "18/12"
+      ]
+    },
+    {
+      "storeId": "19748",
+      "name": "PADRE EUSTAQUIO",
+      "consultant": "Silvanira",
+      "franchisee": "Domino's",
+      "type": "C",
+      "missingCount": 23,
+      "missingDays": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "formattedDays": [
+        "16/11",
+        "17/11",
+        "18/11",
+        "19/11",
+        "20/11",
+        "21/11",
+        "22/11",
+        "23/11",
+        "24/11",
+        "25/11",
+        "26/11",
+        "27/11",
+        "28/11",
+        "29/11",
+        "30/11",
+        "01/12",
+        "02/12",
+        "03/12",
+        "04/12",
+        "05/12",
+        "06/12",
+        "07/12",
+        "08/12"
       ]
     },
     {
@@ -5196,20 +5232,6 @@
       ]
     },
     {
-      "storeId": "19508",
-      "name": "DOWNTOWN",
-      "consultant": "Erick",
-      "franchisee": "Domino's",
-      "type": "C",
-      "missingCount": 1,
-      "missingDays": [
-        "2026-12-17"
-      ],
-      "formattedDays": [
-        "17/12"
-      ]
-    },
-    {
       "storeId": "19509",
       "name": "VILA ISABEL",
       "consultant": "Erick",
@@ -5222,14 +5244,28 @@
       "formattedDays": [
         "14/09"
       ]
+    },
+    {
+      "storeId": "19714",
+      "name": "BOTAFOGO",
+      "consultant": "Erick",
+      "franchisee": "Domino's",
+      "type": "C",
+      "missingCount": 1,
+      "missingDays": [
+        "2026-12-18"
+      ],
+      "formattedDays": [
+        "18/12"
+      ]
     }
   ],
   "backfillPeriod": {
     "startDate": "2026-08-17",
-    "endDate": "2026-12-17",
+    "endDate": "2026-12-18",
     "startFormatted": "17/08",
-    "endFormatted": "17/12",
-    "totalDays": 123,
-    "latestDate": "2026-12-17"
+    "endFormatted": "18/12",
+    "totalDays": 124,
+    "latestDate": "2026-12-18"
   }
 }
