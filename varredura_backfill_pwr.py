@@ -140,10 +140,27 @@ def apply_custom_date(page, iso_date):
 
     page.wait_for_function("""() => {
         const inCb = typeof ASPxGridViewMainReport !== 'undefined' && ASPxGridViewMainReport.InCallback && ASPxGridViewMainReport.InCallback();
-        const loadVisible = $('.dx-loadpanel:visible').length > 0;
+        const loadVisible = typeof $ !== 'undefined' && $('.dx-loadpanel:visible').length > 0;
         return !inCb && !loadVisible;
-    }""", timeout=35000)
+    }""", timeout=75000)
     time.sleep(1.5)
+
+def fetch_report_for_date(page, dt_str, dest_file, label, max_retries=2):
+    for attempt in range(1, max_retries + 1):
+        try:
+            apply_custom_date(page, dt_str)
+            ok = export_excel(page, dest_file)
+            if ok:
+                return True
+            log(f"  [AVISO] Falha ao exportar {label} de {dt_str} (tentativa {attempt}/{max_retries})")
+        except Exception as e:
+            log(f"  [AVISO] Erro durante {label} ({dt_str}, tentativa {attempt}/{max_retries}): {e}")
+            try:
+                page.keyboard.press("Escape")
+            except:
+                pass
+            time.sleep(3)
+    return False
 
 def export_excel(page, dest_file, max_retries=3):
     for attempt in range(1, max_retries + 1):
@@ -339,14 +356,8 @@ def run_backfill(target_dates=None):
 
             for idx, dt_str in enumerate(target_dates, 1):
                 log(f"[{idx}/{len(target_dates)}] Verificando Keys Summary para {dt_str}...")
-                try:
-                    apply_custom_date(page, dt_str)
-                    new_file = os.path.join(OUTPUT_DIR, f"Keys Summary - All Stores (Stores) ({dt_str}).new.xlsx")
-                    ok = export_excel(page, new_file)
-                    if not ok:
-                        log(f"  [AVISO] Falha ao exportar Keys Summary de {dt_str}")
-                except Exception as e:
-                    log(f"  [AVISO] Erro durante Keys Summary ({dt_str}): {e}")
+                new_file = os.path.join(OUTPUT_DIR, f"Keys Summary - All Stores (Stores) ({dt_str}).new.xlsx")
+                fetch_report_for_date(page, dt_str, new_file, "Keys Summary")
 
             # ---------------------------------------------------------
             # FASE 2: KEYS SERVICE EXCEPTIONS DAS DATAS ALVO
@@ -356,14 +367,8 @@ def run_backfill(target_dates=None):
 
             for idx, dt_str in enumerate(target_dates, 1):
                 log(f"[{idx}/{len(target_dates)}] Verificando Service Exceptions para {dt_str}...")
-                try:
-                    apply_custom_date(page, dt_str)
-                    new_file = os.path.join(OUTPUT_DIR, f"KEYS Service Exceptions - All Stores (Stores) ({dt_str}).new.xlsx")
-                    ok = export_excel(page, new_file)
-                    if not ok:
-                        log(f"  [AVISO] Falha ao exportar Service Exceptions de {dt_str}")
-                except Exception as e:
-                    log(f"  [AVISO] Erro durante Service Exceptions ({dt_str}): {e}")
+                new_file = os.path.join(OUTPUT_DIR, f"KEYS Service Exceptions - All Stores (Stores) ({dt_str}).new.xlsx")
+                fetch_report_for_date(page, dt_str, new_file, "Service Exceptions")
 
             browser.close()
             log("Navegador finalizado com sucesso.")
